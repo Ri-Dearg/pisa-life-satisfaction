@@ -1,0 +1,17 @@
+# CA1 combined paper: PISA 2025, low life satisfaction in Irish 15-year-olds
+# Versions match the sandbox the notebooks were executed in (Python 3.13).
+# Install into the project venv:  .venv/bin/pip install -r requirements.txt
+pandas==3.0.6
+numpy==2.5.3
+pyreadstat==1.3.6
+pyarrow==26.0.0
+scikit-learn==1.9.1
+imbalanced-learn==0.14.2
+statsmodels==0.15.0
+shap==0.54.1
+fairlearn==0.15.0
+interpret-core==0.7.8
+matplotlib==3.11.2
+seaborn==0.13.2
+ipykernel
+tabpfn==10.1.0
