@@ -221,3 +221,6 @@ __marimo__/
 
 # CA1: raw PISA data and extracts (too large)
 data/
+
+# VSCode settings
+.vscode/settings.json
