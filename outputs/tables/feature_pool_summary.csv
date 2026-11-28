@@ -1,0 +1,173 @@
+variable,kind,theme,label,n_valid,spearman_rho_with_LS,low_ls_min_band_pct,low_ls_max_band_pct,spread_pts,shape,n_bands,source_question,closest_variable,closest_rho,pct_missing,missing_gap_pts
+PV1MATH,plausible value,Achievement,Plausible Value 1 in Mathematics,4852,0.078,13.5,18.7,5.3,falling,5,,PV1SCIE,0.887,0.0,
+PV1READ,plausible value,Achievement,Plausible Value 1 in Reading,4852,0.031,14.8,17.4,2.7,flat,5,,PV1SCIE,0.875,0.0,
+PV1SCIE,plausible value,Achievement,Plausible Value 1 in Science,4852,0.029,15.0,17.6,2.6,flat,5,,PV1MATH,0.887,0.0,
+ST324Q11JA,item,Aspirations,To what extent do you agree or disagree with the following statements? - School has been a waste of time,4773,-0.253,8.8,35.0,26.2,rising,4,,ST324Q10JA,0.498,1.6,1.7
+ST324Q10JA,item,Aspirations,To what extent do you agree or disagree with the following statements? - School has done little to prepare me for adult life when I leave school,4782,-0.228,8.7,30.3,21.5,rising,4,,ST324Q11JA,0.498,1.4,6.4
+ST324Q13JA,item,Aspirations,To what extent do you agree or disagree with the following statements? - School has taught me things which could be useful in a job,4779,0.167,10.5,28.5,18.1,falling,4,,ST324Q11JA,-0.384,1.5,-0.5
+EXPECEDU,index,Aspirations,Highest expected educational level,4722,0.082,10.6,24.3,13.7,U-shape,8,ST327,ST528Q01DA,0.454,2.7,7.7
+ST528Q01DA,item,Aspirations,Which of the following qualifications do you think your <parents/guardians> expect or want you to complete?,4758,0.011,13.1,22.7,9.7,U-shape,8,,ST527Q01DA,0.512,1.9,0.2
+ST527Q01DA,item,Aspirations,"In your opinion, which level of education do most of your schoolmates expect to complete?",4741,0.044,13.5,19.6,6.1,U-shape,7,,ST528Q01DA,0.512,2.3,5.6
+BSMJ,index,Aspirations,Expected occupation status (ISEI),3848,0.019,13.2,17.0,3.8,flat,5,PA183,EXPECEDU,0.411,20.7,4.5
+SISCO,index,Aspirations,Clear idea about future job,4542,0.046,15.3,19.0,3.7,too few bands,2,ST327,EXPECEDU,0.109,6.4,4.7
+ST401Q04DA,item,Background and SES,"Do you do the following <things> regularly? - Attend leisure activities that cost money, such as sport events, cinema, or concert, etc.",4814,,14.2,49.7,35.5,nominal (no order),3,,,,0.8,-0.9
+ST401Q06DA,item,Background and SES,Do you do the following <things> regularly? - Participate in school trips and school events that cost money,4810,,15.2,44.6,29.4,nominal (no order),3,,,,0.9,-4.9
+ST488Q08DA,item,Background and SES,"Do you possess the following items for your own personal use? - Outdoor leisure equipment (e.g. <bicycle, roller skates, racket>)",4793,,14.3,43.4,29.2,nominal (no order),3,,,,1.2,2.7
+ST488Q09DA,item,Background and SES,"Do you possess the following items for your own personal use? - Indoor games (e.g. <board games, videogame console>)",4796,,15.5,36.1,20.6,nominal (no order),2,,,,1.2,2.9
+HISCED,index,Background and SES,Highest educational level of parent(s)/guardian(s),4546,0.087,11.7,29.8,18.1,falling,9,ST410,PAREDINT,0.907,6.3,2.6
+P2ISCED,index,Background and SES,Parent/guardian 2's level of education,4093,0.084,10.9,28.2,17.3,falling,9,ST410,HISCED,0.726,15.6,6.5
+ST488Q01DA,item,Background and SES,"Do you possess the following items for your own personal use? - Two pairs of properly fitting shoes, <including a pair of all-weather shoes>",4799,,15.4,32.2,16.9,nominal (no order),2,,,,1.1,8.2
+PAREDINT,index,Background and SES,Highest education of parents in years,4546,0.077,13.5,29.8,16.3,falling,5,ST410,HISCED,0.907,6.3,2.6
+ST403Q01DA,item,Background and SES,"Based on this definition, how many parents and/or guardians do you have?",4814,0.061,14.1,30.1,16.0,falling,4,,HOMEPOS,0.072,0.8,2.6
+ST250Q20DA,item,Background and SES,Which of the following are in your <home>? - A quiet place/room to study,4754,-0.153,13.6,28.5,14.9,too few bands,2,,HOMEPOS,-0.303,2.0,6.3
+P1ISCED,index,Background and SES,Parent/guardian 1 level of education,4465,0.07,12.6,27.2,14.6,falling,9,ST410,HISCED,0.891,8.0,2.5
+ST255Q01JA,item,Background and SES,How many books are there in your <home>?,4800,0.055,13.9,26.5,12.6,falling,7,,ESCS,0.483,1.1,1.5
+HOMEPOS,index,Background and SES,Home possessions (WLE),4839,0.143,11.2,23.0,11.8,falling,5,ST251,ESCS,0.709,0.3,
+ESCS,index,Background and SES,"Economic, Social and Cultural Status Index",4759,0.128,12.7,23.7,11.1,falling,5,ST410,HISEI,0.795,1.9,2.2
+LANGN,index,Background and SES,Language spoken at home,4831,,15.5,26.5,11.0,nominal (no order),3,ST022,,,0.4,
+ST250Q03JA,item,Background and SES,Which of the following are in your <home>? - Educational Software or Apps,4749,-0.085,14.9,25.0,10.1,too few bands,2,,HOMEPOS,-0.242,2.1,5.8
+ST488Q02DA,item,Background and SES,Do you possess the following items for your own personal use? - Some new (not second-hand) clothes,4791,,15.7,24.3,8.6,nominal (no order),2,,,,1.3,7.9
+ST250Q02JA,item,Background and SES,"Which of the following are in your <home>? - A computer (laptop, desktop, or tablet) that you can use for school work",4780,-0.064,15.3,23.8,8.5,too few bands,2,,HOMEPOS,-0.319,1.5,0.5
+IMMIG,index,Background and SES,Student immigration status,4740,,15.0,22.4,7.4,nominal (no order),3,ST414,,,2.3,2.1
+ISCEDP,index,Background and SES,Levels of education programmes (ISCED 2011),4852,,14.8,21.1,6.3,nominal (no order),3,ST001,,,0.0,
+GRADE,index,Background and SES,Grade compared to modal grade in country,4852,-0.005,14.8,21.0,6.2,rising,4,ST001,AGE,0.618,0.0,
+HISEI,index,Background and SES,Highest parental occupational status (ISEI),4555,0.074,13.3,19.4,6.1,falling,5,ST410,BP1MJ,0.812,6.1,6.6
+ST250Q10DA,item,Background and SES,"Which of the following are in your <home>? - Off-street parking (e.g. garage, private parking spot)",4732,-0.081,14.7,20.5,5.8,too few bands,2,,HOMEPOS,-0.385,2.5,3.8
+ST250Q22DA,item,Background and SES,"Which of the following are in your <home>? - A house security system (e.g. <alarm system, surveillance cameras>)",4717,-0.082,14.5,19.7,5.3,too few bands,2,,HOMEPOS,-0.331,2.8,1.8
+ST250Q24DA,item,Background and SES,Which of the following are in your <home>? - A dishwasher,4730,-0.058,15.3,20.3,5.0,too few bands,2,,HOMEPOS,-0.431,2.5,1.5
+BICT_P2,index,Background and SES,Parent/guardian 2 born in country of test,4422,0.069,13.6,18.1,4.5,too few bands,2,ST414,BICT_P1,0.6,8.9,12.0
+BP1MJ,index,Background and SES,Parent/guardian 1's occupational status (ISEI),4346,0.049,13.7,17.8,4.1,falling,5,ST410,HISEI,0.812,10.4,5.2
+ST250Q25DA,item,Background and SES,Which of the following are in your <home>? - Your own tablet,4701,-0.06,14.3,18.3,4.0,too few bands,2,,HOMEPOS,-0.337,3.1,1.0
+ST250Q19DA,item,Background and SES,Which of the following are in your <home>? - A guest room,4699,-0.091,14.2,17.5,3.3,too few bands,2,,HOMEPOS,-0.39,3.2,1.8
+MALE,index,Background and SES,Students' gender from sampling data (Male/Other),4852,0.063,14.5,17.7,3.2,too few bands,2,IC178,IC178Q01JA,0.351,0.0,
+BICT_P1,index,Background and SES,Parent/guardian 1 born in country of test,4733,0.059,15.1,18.3,3.1,too few bands,2,ST414,BICT_P2,0.6,2.5,2.6
+BP2MJ,index,Background and SES,Parent/guardian 2's occupational status (ISEI),3786,0.054,12.9,15.6,2.6,flat,5,ST410,HISEI,0.674,22.0,6.6
+ST250Q01JA,item,Background and SES,Which of the following are in your <home>? - A room of your own,4789,-0.034,15.8,18.3,2.5,too few bands,2,,ST250Q20DA,0.238,1.3,0.5
+ST333Q01DA,item,Background and SES,How many languages in total do you speak with people at home?,4828,-0.027,15.4,17.7,2.4,flat,3,,BICT_P1,-0.43,0.5,
+AGE,index,Background and SES,Students' age,4852,0.016,14.8,17.1,2.3,flat,5,ST003,GRADE,0.618,0.0,
+REPEAT,index,Background and SES,Grade repetition,4815,-0.014,16.1,18.1,2.0,too few bands,2,ST127,GRADE,-0.157,0.8,-5.7
+BICT_S,index,Background and SES,Student born in country of test,4709,0.002,15.3,16.2,0.9,too few bands,2,ST414,BICT_P1,0.458,2.9,1.5
+ST250Q04JA,item,Background and SES,Which of the following are in your <home>? - Your own <cell phone> with Internet access (e.g. smartphone),4774,-0.031,16.1,16.1,0.0,too few bands,1,,ST250Q05JA,0.368,1.6,0.1
+ST250Q05JA,item,Background and SES,Which of the following are in your <home>? - Internet access (e.g. Wi-fi) (excluding through smartphones),4783,-0.037,15.9,15.9,0.0,too few bands,1,,ST250Q04JA,0.368,1.4,2.4
+ST420Q01DA,item,Beliefs,"To what extent do you agree or disagree with the following statements? - You have a certain amount of intelligence, and you really can’t do much to change it",4761,-0.127,13.2,41.1,27.9,rising,4,,ST420Q02DA,0.708,1.9,-4.4
+ST493Q01DA,item,Beliefs,To what extent do you agree or disagree with the following statements? - Your status in society is something that you can’t really change very much,4746,-0.114,12.9,34.6,21.7,U-shape,4,,ST420Q01DA,0.344,2.2,-4.6
+ST420Q02DA,item,Beliefs,"To what extent do you agree or disagree with the following statements? - You have a certain amount of science ability, and you really can’t do much to change it",4727,-0.11,13.7,32.3,18.6,rising,4,,ST420Q01DA,0.708,2.6,-1.0
+IC178Q03JA,item,Digital,"During a typical weekend day, how much time do you spend doing the following leisure activities? - Browse the Internet (excluding social networks) for fun (e.g. reading news, listening to podcasts and music or watching videos)",4410,-0.112,12.3,33.5,21.2,rising,6,,ICTWKEND,0.691,9.1,0.5
+ST326Q05JA,item,Digital,"This school year, about how many hours a day do you usually use <digital resources> in the following situations? - For leisure before and after school",4662,-0.038,12.0,32.5,20.5,U-shape,9,,ST326Q06JA,0.78,3.9,0.9
+IC178Q06JA,item,Digital,"During a typical weekend day, how much time do you spend doing the following leisure activities? - Read, listen to or view informational materials to learn how to do something (e.g. tutorial, podcast)",4320,-0.041,13.5,33.2,19.7,rising,5,,IC177Q06JA,0.672,11.0,-0.9
+IC178Q07JA,item,Digital,"During a typical weekend day, how much time do you spend doing the following leisure activities? - Create or edit my own digital content (pictures, videos, music, computer programs)",4290,-0.053,14.5,34.2,19.7,rising,6,,IC177Q07JA,0.772,11.6,-0.9
+IC177Q01JA,item,Digital,"During a typical weekday, how much time do you spend doing the following leisure activities? - Play video-games (using my smartphone, a gaming console or an online platform or Apps)",4549,-0.082,13.3,32.2,19.0,rising,6,,IC178Q01JA,0.762,6.2,-2.4
+IC178Q05JA,item,Digital,"During a typical weekend day, how much time do you spend doing the following leisure activities? - Communicate and share digital content on social networks or any communication platform (e.g. <TikTok®>, <Instagram®>, <Twitter®>, emails, chat)",4366,-0.066,13.1,32.0,18.8,U-shape,6,,ICTWKEND,0.784,10.0,-0.5
+ST326Q06JA,item,Digital,"This school year, about how many hours a day do you usually use <digital resources> in the following situations? - For leisure on weekends",4665,-0.08,10.7,28.9,18.2,U-shape,9,,ST326Q05JA,0.78,3.9,0.7
+IC178Q02JA,item,Digital,"During a typical weekend day, how much time do you spend doing the following leisure activities? - Browse social networks (e.g. <Instagram®>, <TikTok®>)",4437,-0.12,12.6,30.6,17.9,U-shape,6,,IC177Q02JA,0.749,8.6,0.1
+IC178Q01JA,item,Digital,"During a typical weekend day, how much time do you spend doing the following leisure activities? - Play video-games (using my smartphone, a gaming console or an online platform or Apps)",4457,-0.075,13.6,31.2,17.7,rising,6,,IC177Q01JA,0.762,8.1,-0.5
+IC177Q03JA,item,Digital,"During a typical weekday, how much time do you spend doing the following leisure activities? - Browse the Internet (excluding social networks) for fun (e.g. reading news, listening to podcasts and music or watching videos)",4523,-0.106,13.0,30.4,17.4,rising,6,,ICTWKDY,0.691,6.8,-1.5
+IC177Q06JA,item,Digital,"During a typical weekday, how much time do you spend doing the following leisure activities? - Read, listen to or view informational materials to learn how to do something (e.g. tutorial, podcast)",4416,-0.038,14.0,31.2,17.2,rising,5,,IC178Q06JA,0.672,9.0,-2.7
+IC177Q07JA,item,Digital,"During a typical weekday, how much time do you spend doing the following leisure activities? - Create or edit my own digital content (pictures, videos, music, computer programs)",4411,-0.059,14.4,31.3,17.0,rising,6,,IC178Q07JA,0.772,9.1,-1.9
+IC177Q02JA,item,Digital,"During a typical weekday, how much time do you spend doing the following leisure activities? - Browse social networks (e.g. <Instagram®>, <TikTok®>)",4528,-0.111,13.8,30.7,16.9,U-shape,6,,IC178Q02JA,0.749,6.7,-2.6
+IC177Q05JA,item,Digital,"During a typical weekday, how much time do you spend doing the following leisure activities? - Communicate and share digital content on social networks or any communication platform (e.g. <TikTok®>, <Instagram®>, <Twitter®>, emails, chat)",4474,-0.091,13.9,29.8,15.9,U-shape,6,,IC178Q05JA,0.736,7.8,-2.6
+ST322Q07JA,item,Digital,Think about your use of <digital devices>. How often do you feel or act the following ways? - I feel nervous/anxious when I don’t have my <digital device> near me,4641,-0.171,12.9,26.9,14.1,rising,5,,ST322Q06JA,0.351,4.3,-0.6
+IC178Q04JA,item,Digital,"During a typical weekend day, how much time do you spend doing the following leisure activities? - Look for practical information online (e.g. find a place, book a train ticket, buy a product)",4388,-0.038,15.0,28.2,13.3,rising,5,,IC177Q04JA,0.649,9.6,0.0
+ICTQUAL,index,Digital,Quality of access to ICT (WLE),4611,0.187,11.1,23.3,12.2,falling,5,IC172,ICTOUT,0.244,5.0,0.8
+ST437Q01DA,item,Digital,Think about the use of <digital resources> for your schoolwork. How much do you agree or disagree with the following statements? - <Digital resources> help me learn complex things,4765,0.019,13.8,25.9,12.0,U-shape,4,,ST437Q02DA,0.624,1.8,-1.7
+ICTWKEND,index,Digital,Frequency of ICT activity – Weekend (WLE),4443,-0.115,12.3,23.1,10.8,rising,5,IC178,IC178Q05JA,0.784,8.4,-0.3
+ICTREG,index,Digital,Views of regulated ICT use in school (WLE),4537,0.093,12.0,22.6,10.7,falling,5,IC179,ICTINFO,0.232,6.5,-0.7
+ICTFEED,index,Digital,Support or feedback via ICT (WLE),4555,0.091,13.4,23.5,10.1,falling,5,IC175,ICTOUT,0.492,6.1,-0.7
+ICTDISTR,index,Digital,Distress from online content and cyberbullying,3627,-0.134,11.8,21.8,10.1,rising,4,IC181,BULLIED,0.267,25.2,-4.9
+ICTINFO,index,Digital,Students’ practices regarding online information (WLE),4461,0.085,11.5,21.4,9.8,falling,5,IC180,ICTOUT,0.371,8.1,0.7
+ICTWKDY,index,Digital,Frequency of ICT activity – Weekday (WLE),4554,-0.118,12.0,21.8,9.7,rising,5,IC177,ICTWKEND,0.78,6.1,-2.0
+IC177Q04JA,item,Digital,"During a typical weekday, how much time do you spend doing the following leisure activities? - Look for practical information online (e.g. find a place, book a train ticket, buy a product)",4492,-0.048,15.2,24.6,9.4,inverted U,5,,ICTWKDY,0.682,7.4,-2.3
+ST437Q02DA,item,Digital,Think about the use of <digital resources> for your schoolwork. How much do you agree or disagree with the following statements? - <Digital resources> make the content that I am learning more interesting,4751,0.004,14.9,24.2,9.3,falling,4,,ST437Q01DA,0.624,2.1,-0.5
+IC173Q08DA,item,Digital,"How often do you use <digital resources> during the lessons in the following subjects? - <Practical or vocational subjects> (e.g., <mechanics and repair>, <healthcare occupations>, <construction trades>)",3637,0.01,12.2,21.4,9.1,U-shape,5,,IC173Q02JA,0.466,25.0,-0.6
+IC173Q06DA,item,Digital,"How often do you use <digital resources> during the lessons in the following subjects? - Creative arts (e.g., visual arts, music, dance, drama)",3934,-0.033,14.0,22.8,8.8,rising,5,,IC173Q05DA,0.41,18.9,-1.0
+ICTAVHOME,index,Digital,Availability and usage of ICT outside school,4625,0.059,14.7,23.1,8.4,inverted U,7,IC171,ICTHOME,0.99,4.7,1.4
+SOIAICT,index,Digital,ICT as a topic in social interaction (WLE),4488,0.02,12.6,20.8,8.3,U-shape,5,IC401,DIGINTLRN,0.408,7.5,-1.7
+ICTOUT,index,Digital,Use of ICT for school activities outside of the classroom (WLE),4551,0.089,12.9,21.1,8.2,falling,5,IC176,ICTFEED,0.492,6.2,-1.1
+INTICT,index,Digital,Interest in ICT (WLE),4462,-0.069,13.0,21.1,8.2,U-shape,5,IC400,SOIAICT,0.273,8.0,-2.2
+DIGINTLRN,index,Digital,Interest in learing about digital resources (WLE),4477,0.049,13.4,20.8,7.3,falling,5,IC182,SOIAICT,0.408,7.7,-1.2
+ICTHOME,index,Digital,ICT availability outside school (WLE),4607,0.061,13.3,20.3,7.0,falling,5,IC171,ICTAVHOME,0.99,5.0,2.5
+ICTDISTR_nothing_happened,flag,Digital,ICTDISTR: nothing happened,4852,0.129,10.5,17.3,6.8,too few bands,2,,BULLIED,-0.215,0.0,
+ST322Q02JA,item,Digital,Think about your use of <digital devices>. How often do you feel or act the following ways? - I turn off notifications from social networks and apps on my <digital devices> when I go to sleep,4632,0.058,14.3,21.1,6.7,falling,5,,ST322Q01JA,0.477,4.5,1.6
+ST326Q01JA,item,Digital,"This school year, about how many hours a day do you usually use <digital resources> in the following situations? - For learning activities at school",4736,0.02,14.0,20.6,6.6,falling,8,,IC173Q03JA,0.378,2.4,-3.1
+ST322Q06JA,item,Digital,Think about your use of <digital devices>. How often do you feel or act the following ways? - I feel pressured to be online and answer messages when I am in class,4530,-0.078,14.9,21.2,6.4,rising,5,,ST322Q07JA,0.351,6.6,0.7
+ST322Q01JA,item,Digital,Think about your use of <digital devices>. How often do you feel or act the following ways? - I turn off notifications from social networks and apps on my <digital devices> during class,4523,0.061,14.8,20.9,6.1,falling,5,,ST322Q02JA,0.477,6.8,2.4
+ICTSCH,index,Digital,ICT availability at school (WLE),4671,0.038,13.3,18.8,5.5,falling,5,IC170,ICTAVSCH,0.987,3.7,-1.5
+ICTAVSCH,index,Digital,Availability and usage of ICT at school,4698,0.042,14.4,19.4,5.0,inverted U,7,IC170,ICTSCH,0.987,3.2,-3.3
+ST326Q04JA,item,Digital,"This school year, about how many hours a day do you usually use <digital resources> in the following situations? - For leisure at school",4675,-0.005,13.6,18.2,4.6,flat,5,,ST326Q01JA,0.275,3.6,-0.1
+IC173Q01JA,item,Digital,How often do you use <digital resources> during the lessons in the following subjects? - <Test language>,4711,0.016,13.2,17.7,4.6,U-shape,5,,IC173Q02JA,0.599,2.9,-1.5
+IC173Q07DA_not_applicable,flag,Digital,IC173Q07DA = not applicable,4852,-0.03,15.9,20.5,4.6,too few bands,2,,IC173Q08DA_not_applicable,0.21,0.0,
+IC173Q05DA,item,Digital,"How often do you use <digital resources> during the lessons in the following subjects? - Human sciences/Humanities /Social studies (e.g., history, geography, civics, law, economics)",4434,0.024,13.6,18.1,4.5,U-shape,5,,IC173Q03JA,0.601,8.6,1.8
+IC173Q02JA,item,Digital,How often do you use <digital resources> during the lessons in the following subjects? - Mathematics,4743,0.017,13.4,17.7,4.4,U-shape,5,,IC173Q01JA,0.599,2.2,-4.1
+ST322Q07JA_not_applicable,flag,Digital,ST322Q07JA = not applicable,4852,0.024,11.9,16.2,4.3,too few bands,2,,ST322Q02JA_not_applicable,0.508,0.0,
+ST326Q02JA,item,Digital,"This school year, about how many hours a day do you usually use <digital resources> in the following situations? - For learning activities before and after school",4712,0.024,14.5,18.6,4.2,flat,5,,ST326Q03JA,0.538,2.9,-2.7
+IC173Q05DA_not_applicable,flag,Digital,IC173Q05DA = not applicable,4852,-0.029,15.9,20.0,4.1,too few bands,2,,IC173Q08DA_not_applicable,0.302,0.0,
+IC173Q03JA,item,Digital,How often do you use <digital resources> during the lessons in the following subjects? - <Science>,4668,0.027,14.5,18.5,4.0,flat,5,,IC173Q05DA,0.601,3.8,-2.9
+ST326Q03JA,item,Digital,"This school year, about how many hours a day do you usually use <digital resources> in the following situations? - For learning activities on weekends",4705,0.042,14.3,18.0,3.6,U-shape,6,,ST326Q02JA,0.538,3.0,0.6
+IC173Q07DA,item,Digital,How often do you use <digital resources> during the lessons in the following subjects? - <Foreign language(s)>,4487,0.021,14.4,17.6,3.3,flat,5,,IC173Q05DA,0.569,7.5,1.3
+AIUSESCH,index,Digital,Students' AI use at school (WLE),4737,-0.035,14.8,17.6,2.8,flat,5,ST438,ICTOUT,0.188,2.4,0.4
+ST322Q01JA_not_applicable,flag,Digital,ST322Q01JA = not applicable,4852,-0.001,16.0,18.3,2.3,too few bands,2,,ST322Q06JA_not_applicable,0.634,0.0,
+IC173Q03JA_not_applicable,flag,Digital,IC173Q03JA = not applicable,4852,-0.011,14.2,16.2,2.0,too few bands,2,,IC173Q05DA_not_applicable,0.177,0.0,
+ST322Q02JA_not_applicable,flag,Digital,ST322Q02JA = not applicable,4852,-0.01,16.1,17.9,1.8,too few bands,2,,ST322Q01JA_not_applicable,0.512,0.0,
+ST322Q06JA_not_applicable,flag,Digital,ST322Q06JA = not applicable,4852,-0.013,16.1,17.8,1.8,too few bands,2,,ST322Q01JA_not_applicable,0.634,0.0,
+IC173Q08DA_not_applicable,flag,Digital,IC173Q08DA = not applicable,4852,-0.014,16.1,16.3,0.2,too few bands,2,,IC173Q06DA_not_applicable,0.4,0.0,
+IC173Q06DA_not_applicable,flag,Digital,IC173Q06DA = not applicable,4852,0.013,16.1,16.3,0.1,too few bands,2,,IC173Q08DA_not_applicable,0.4,0.0,
+IC173Q01JA_not_applicable,flag,Digital,IC173Q01JA = not applicable,4852,-0.006,16.1,16.1,0.0,too few bands,1,,IC173Q02JA_not_applicable,0.632,0.0,
+IC173Q02JA_not_applicable,flag,Digital,IC173Q02JA = not applicable,4852,-0.013,16.1,16.1,0.0,too few bands,1,,IC173Q01JA_not_applicable,0.632,0.0,
+ENVCAPCH,index,Environment,Students' beliefs in their capacity to generate environmental change (WLE),4756,0.103,11.2,23.2,11.9,falling,5,ST500,COLLENEFF,0.527,2.0,-1.4
+COLLENEFF,index,Environment,Collective environmental efficacy (WLE),4771,0.123,13.0,23.9,10.9,falling,5,ST499,ENVCAPCH,0.527,1.7,-0.7
+ST498Q11DA,item,Environment,In the past 12 months how often have you done the following activities? - Enter a science competition,4788,0.014,12.7,23.1,10.3,U-shape,4,,ST498Q09DA,0.355,1.3,3.1
+ST498Q13DA,item,Environment,In the past 12 months how often have you done the following activities? - Conduct a science experiment at home,4781,-0.009,14.1,21.6,7.5,rising,6,,ST498Q01DA,0.351,1.5,3.1
+ST533Q01DA,item,Environment,To what extent are you interested in contributing towards protecting the environment in your future job?,4753,0.029,14.7,21.7,7.1,falling,4,,ENVAPART,0.361,2.0,7.2
+ST498Q09DA,item,Environment,In the past 12 months how often have you done the following activities? - Attend a science club,4784,-0.029,15.6,21.7,6.1,rising,4,,ST498Q11DA,0.355,1.4,5.5
+ENVAPART,index,Environment,Students' participation in environment-related activities (WLE),4772,-0.003,14.9,18.8,3.9,falling,5,ST495,ENVCAPCH,0.409,1.6,-1.5
+ST498Q01DA,item,Environment,"In the past 12 months how often have you done the following activities? - Watch science-related documentaries (e.g. about animals, health)",4787,-0.006,15.0,17.4,2.4,flat,6,,ENVAWARE,0.372,1.3,4.0
+ENVAWARE,index,Environment,Students' environmental awareness (WLE),4781,0.04,15.5,16.8,1.3,flat,5,ST092,EFFSCIE,0.564,1.5,-0.4
+FAMSUP,index,Family,Students' perceptions of family support (WLE),4773,0.235,9.6,29.4,19.8,falling,5,ST300,FGENSUP,0.291,1.6,4.8
+EXERPRAC,index,Life outside school,Excersice or practise sport before or after school,4807,0.118,9.6,26.1,16.5,U-shape,11,ST294,WORKPAY,0.171,0.9,1.2
+WORKPAY,index,Life outside school,Working for pay before or after school,4761,0.023,9.8,23.5,13.7,U-shape,9,ST295,PV1READ,-0.226,1.9,-3.0
+PAREXPT,index,Parent questionnaire,Parents’ expectations in child’s future educational career,4329,0.059,13.6,24.2,10.5,inverted U,8,PA183,EXPECEDU,0.428,10.8,3.2
+PQSELFREG,index,Parent questionnaire,Parents'perceptions of students' self-regulated learning skills (WLE),4321,0.119,11.1,21.4,10.2,falling,5,PA204,PV1SCIE,0.341,10.9,2.6
+PQSCHOOL,index,Parent questionnaire,Parents' views of school quality (WLE),4326,0.098,12.2,20.4,8.2,falling,5,PA007,PQSELFREG,0.275,10.8,2.9
+PARINVOL,index,Parent questionnaire,Parental involvement (WLE),4323,-0.082,12.8,19.2,6.4,rising,5,PA008,FSCISUP,0.243,10.9,1.9
+PQGENSCI,index,Parent questionnaire,Parents' views on broad science (WLE),4320,0.017,13.3,18.5,5.2,falling,5,PA033,PQSCAR,0.4,11.0,2.0
+FSCISUP,index,Parent questionnaire,Family support for science learning (WLE),4334,0.048,13.3,17.5,4.2,falling,5,PA003,PRESUPP,0.488,10.7,1.8
+PQDIGEFF,index,Parent questionnaire,Parents' digital self-efficacy (WLE),4319,0.013,14.0,18.2,4.2,flat,5,PA205,ESCS,0.257,11.0,3.0
+PQFEED,index,Parent questionnaire,Positive parental feedback (WLE),4321,0.03,13.4,17.6,4.1,flat,5,PA401,PQSELFREG,0.264,10.9,2.4
+FGENSUP,index,Parent questionnaire,Family support for general learning (WLE),4345,0.01,13.7,17.7,4.0,flat,5,PA003,FSCISUP,0.361,10.4,2.0
+PQENVOPT,index,Parent questionnaire,Parents’ view on future environmental topics (WLE),4323,-0.049,14.0,17.3,3.3,flat,5,PA036,PQENPERC,0.17,10.9,2.4
+PQSCAR,index,Parent questionnaire,Science-related career (WLE),4297,0.052,14.5,17.5,3.0,flat,5,PA032,PQGENSCI,0.4,11.4,2.1
+PVDRSCUSE,index,Parent questionnaire,Parental views of digital resource use at school (WLE),4318,0.003,14.9,17.2,2.3,flat,5,PA203,PQGENSCI,0.367,11.0,2.5
+PRESUPP,index,Parent questionnaire,Child’s past science activities (WLE),4331,-0.007,14.6,16.8,2.2,flat,5,PA002,FSCISUP,0.488,10.7,1.5
+PQENPERC,index,Parent questionnaire,Parents concerns regarding environmental topics  (WLE),4315,0.009,14.5,16.7,2.2,flat,5,PA035,PQENVOPT,0.17,11.1,1.9
+BELONG,index,School climate and relationships,Sense of belonging (WLE),4803,0.472,3.4,41.2,37.8,falling,5,ST034,FEELSAFE,0.372,1.0,3.0
+BULLIED,index,School climate and relationships,Student reports on being bullied (WLE),4803,-0.271,10.0,29.5,19.4,rising,5,ST038,BELONG,-0.331,1.0,6.7
+FEELSAFE,index,School climate and relationships,Student reports on feeling safe (WLE),4821,0.267,9.6,28.6,19.0,falling,5,ST265,BELONG,0.372,0.6,10.1
+DISCLISCI,index,School climate and relationships,Disciplinary climate in school science (WLE),4770,0.186,10.3,25.6,15.3,falling,5,ST097,TEACHSUP,0.256,1.7,1.5
+TEACHSUP,index,School climate and relationships,Teacher support in science classes (WLE),4774,0.205,10.8,25.6,14.8,falling,5,ST100,COGACSC,0.411,1.6,2.6
+TARDYSD,index,School climate and relationships,Arriving late for school,4753,-0.145,13.7,25.5,11.8,rising,3,ST062,PV1MATH,-0.18,2.0,2.2
+SKIPPING,index,School climate and relationships,Skipping of classes or days of school,4792,-0.105,13.2,18.8,5.7,too few bands,2,ST062,TARDYSD,0.168,1.2,1.3
+ST125Q01NA,item,Schooling history,How old were you when you started <ISCED 0>?,4824,-0.022,14.8,26.6,11.8,U-shape,9,,ESCS,-0.152,0.6,
+ST226Q01JA,item,Schooling history,How long have you been enrolled at this school?,4815,0.014,15.6,23.6,8.0,inverted U,4,,GRADE,-0.57,0.8,6.2
+OPENVLRN,index,Science learning,Opportunities for environmental learning in class (WLE),4744,0.13,11.0,25.1,14.1,falling,5,ST501,SCIECOLLR,0.433,2.2,-2.6
+ST531Q02DA,item,Science learning,"When learning <school science> topics at school, how often do the following activities occur? - The teacher showed us how science can be useful in our everyday lives",4726,-0.117,13.1,24.8,11.7,rising,4,,ST531Q11DA,0.557,2.6,0.0
+JOYSCIE,index,Science learning,Students' enjoyment of science (WLE),4772,0.1,11.8,22.3,10.4,U-shape,5,ST094,EFFSCIE,0.385,1.6,-5.2
+ST104Q03NA,item,Science learning,How often do these things happen in your lessons for this <school science> course? - The teacher tells me in which areas I can still improve,4765,0.078,14.0,22.0,8.1,falling,4,,ST104Q04NA,0.796,1.8,-1.4
+ST531Q11DA,item,Science learning,"When learning <school science> topics at school, how often do the following activities occur? - The teacher asks us to think of solutions to environmental issues",4723,-0.086,13.3,21.3,8.0,rising,4,,ST531Q02DA,0.557,2.7,0.4
+ST104Q04NA,item,Science learning,How often do these things happen in your lessons for this <school science> course? - The teacher tells me how I can improve my performance,4755,0.079,14.5,22.5,7.9,falling,4,,ST104Q03NA,0.796,2.0,-4.0
+SCIECOLLR,index,Science learning,Science collaborative reasoning (WLE),4724,0.075,13.3,21.1,7.8,falling,5,ST468,COGACSC,0.521,2.6,0.6
+COGACSC,index,Science learning,Cognitive activation in science classes (WLE),4727,0.075,13.0,20.2,7.3,falling,5,ST469,SCIECOLLR,0.521,2.6,-2.5
+ENGSCIPR,index,Science learning,Students' engagement with science practices (WLE),4620,0.071,14.6,21.6,6.9,falling,5,ST515,SCIECOLLR,0.408,4.8,-4.8
+EFFSCIE,index,Science learning,Science self-efficacy (WLE),4769,0.073,14.4,20.3,5.9,falling,5,ST129,ENVAWARE,0.564,1.7,-1.4
+STBELSCIE,index,Science learning,Students' beliefs about the nature of science (WLE),4745,0.047,13.3,17.4,4.1,U-shape,5,ST131,PV1SCIE,0.398,2.2,-2.2
+SELFREG,index,Social-emotional and learning skills,Self-regulation (WLE),4652,0.264,9.1,32.6,23.5,falling,5,ST433,BELONG,0.287,4.1,1.1
+PERSEV,index,Social-emotional and learning skills,Students' perseverance (WLE),4745,0.252,10.5,29.3,18.8,falling,5,ST307,ENPROBS,0.415,2.2,3.3
+GOALSET,index,Social-emotional and learning skills,Goal setting (WLE),4646,0.154,10.5,27.8,17.3,falling,5,ST432,ST434Q02DA,0.45,4.2,-2.2
+ST434Q03DA,item,Social-emotional and learning skills,"To what extent do you agree or disagree with the following statements? - I ask for feedback on my work from someone who is more capable than me (e.g., my teacher).",4632,0.144,12.6,29.2,16.6,falling,4,,ST434Q02DA,0.403,4.5,0.5
+ST434Q02DA,item,Social-emotional and learning skills,To what extent do you agree or disagree with the following statements? - I evaluate what I've learned each time I finish studying material.,4636,0.141,12.1,26.9,14.9,falling,4,,GOALSET,0.45,4.5,0.4
+ENPROBS,index,Social-emotional and learning skills,Enjoyment of problem-solving (WLE),4712,0.131,12.7,25.0,12.2,falling,5,ST435,CURIO,0.429,2.9,2.1
+COGABIL,index,Social-emotional and learning skills,Cognitive adaptability (WLE),4683,0.123,12.1,23.1,11.0,U-shape,5,ST216,CURIO,0.297,3.5,-0.8
+CURIO,index,Social-emotional and learning skills,Students' curiousity (WLE),4732,0.038,12.1,20.6,8.5,U-shape,5,ST301,ENPROBS,0.429,2.5,2.3
+ST296Q04JA,item,Study time,"In a typical school week, approximately how much time do you spend on homework in the following subjects? - Total time for all homework in all subjects, including subjects not listed above",4651,-0.014,12.9,26.7,13.9,U-shape,6,,ST296Q03JA,0.465,4.1,1.1
+ST071Q06DA,item,Study time,"This school year, approximately how many hours per week do you spend learning in addition to your required school schedule in the following subjects? - Learning in addition (how many hours) - Other subjects",4050,0.02,12.4,19.0,6.6,U-shape,5,,ST071Q01NA,0.719,16.5,-0.3
+ST071Q01NA,item,Study time,"This school year, approximately how many hours per week do you spend learning in addition to your required school schedule in the following subjects? - Learning in addition (how many hours) - Science",4287,0.041,14.0,18.6,4.7,flat,5,,ST071Q06DA,0.719,11.6,0.1
+ST296Q03JA,item,Study time,"In a typical school week, approximately how much time do you spend on homework in the following subjects? - <School science> homework",4529,-0.03,15.6,19.7,4.1,rising,3,,ST296Q04JA,0.465,6.7,2.5
