@@ -1,0 +1,886 @@
+variable,label,role,stem,ireland_valid_n,ireland_pct_valid,n_unique,wle_scale,missing: invalid,missing: no response,missing: not administered,missing: system missing,missing: valid skip
+CNT,Country code 3-character,ID / admin,,6356,100.0,1,False,0,0,0,0,0
+CNTRYID,3-digit country code,ID / admin,,6356,100.0,1,False,0,0,0,0,0
+CNTSCHID,Intl. School ID,ID / admin,,6356,100.0,172,False,0,0,0,0,0
+CNTSTUID,Intl. Student ID,ID / admin,,6356,100.0,6356,False,0,0,0,0,0
+CYC,PISA Assessment Cycle (2 digits + 2 character Assessment type - MS/FT),ID / admin,,6356,100.0,1,False,0,0,0,0,0
+NatCen,National Centre 6-digit Code,ID / admin,,6356,100.0,1,False,0,0,0,0,0
+STRATUM,Stratum ID 5-character (cnt + original stratum ID),ID / admin,,6356,100.0,8,False,0,0,0,0,0
+SUBNATIO,Adjudicated sub-region code 7-digit code (3-digit country code + region ID + stratum ID),ID / admin,,6356,100.0,1,False,0,0,0,0,0
+REGION,REGION,ID / admin,,6356,100.0,1,False,0,0,0,0,0
+OECD,OECD country,ID / admin,,6356,100.0,1,False,0,0,0,0,0
+ADMINMODE,Mode of Respondent,ID / admin,,6356,100.0,1,False,0,0,0,0,0
+LANGTEST_COG,Language of Assessment,ID / admin,,6356,100.0,4,False,0,0,0,0,0
+LANGTEST_QQQ,Language Questionnaire,ID / admin,,6343,99.8,2,False,0,0,0,0,0
+Option_LDW,Learning in the Digital World Option,ID / admin,,6356,100.0,1,False,0,0,0,0,0
+Option_FLA,FLA Option,ID / admin,,6356,100.0,1,False,0,0,0,0,0
+Option_ICTQ,ICT Questionnaire Option,ID / admin,,6356,100.0,1,False,0,0,0,0,0
+Option_PQ,Parent Questionnaire Option,ID / admin,,6356,100.0,1,False,0,0,0,0,0
+Option_UH,Une Heure Option,ID / admin,,6356,100.0,1,False,0,0,0,0,0
+BOOKID,Form Identifier,ID / admin,,6356,100.0,12,False,0,0,0,0,0
+ST001D01T,Student International Grade (Derived),student questionnaire item,ST001,0,0.0,0,False,0,0,6356,0,0
+ST001D01T_4,"Student International Grade (Derived, 4 categories)",student questionnaire item,ST001,6356,100.0,4,False,0,0,0,0,0
+ST001D01T_3,"Student International Grade (Derived, 3 categories)",student questionnaire item,ST001,0,0.0,0,False,0,0,6356,0,0
+ST003D02T,Student (Standardized) Birth - Month,student questionnaire item,ST003,6356,100.0,12,False,0,0,0,0,0
+ST003D03T,Student (Standardized) Birth -Year,student questionnaire item,ST003,6356,100.0,1,False,0,0,0,0,0
+ST004D01T,Students' gender from sampling data (Female/Male),student questionnaire item,ST004,0,0.0,0,False,0,6356,0,0,0
+MALE,Students' gender from sampling data (Male/Other),derived variable / index,,6356,100.0,2,False,0,0,0,0,0
+ISCEDP,Levels of education programmes (ISCED 2011),derived variable / index,,6356,100.0,4,False,0,0,0,0,0
+ST250Q01JA,Which of the following are in your <home>? - A room of your own,student questionnaire item,ST250,6223,97.9,2,False,0,90,43,0,0
+ST250Q02JA,"Which of the following are in your <home>? - A computer (laptop, desktop, or tablet) that you can use for school work",student questionnaire item,ST250,6214,97.8,2,False,0,99,43,0,0
+ST250Q03JA,Which of the following are in your <home>? - Educational Software or Apps,student questionnaire item,ST250,6173,97.1,2,False,0,140,43,0,0
+ST250Q04JA,Which of the following are in your <home>? - Your own <cell phone> with Internet access (e.g. smartphone),student questionnaire item,ST250,6207,97.7,2,False,0,106,43,0,0
+ST250Q05JA,Which of the following are in your <home>? - Internet access (e.g. Wi-fi) (excluding through smartphones),student questionnaire item,ST250,6215,97.8,2,False,0,98,43,0,0
+ST250Q08DA,Which of the following are in your <home>? - Electric lighting,student questionnaire item,ST250,0,0.0,0,False,0,0,6356,0,0
+ST250Q09DA,Which of the following are in your <home>? - < Plumbed water > for consumption,student questionnaire item,ST250,0,0.0,0,False,0,0,6356,0,0
+ST250Q10DA,"Which of the following are in your <home>? - Off-street parking (e.g. garage, private parking spot)",student questionnaire item,ST250,6139,96.6,2,False,0,174,43,0,0
+ST250Q11DA,Which of the following are in your <home>? - A garbage-collection service,student questionnaire item,ST250,0,0.0,0,False,0,0,6356,0,0
+ST250Q12DA,Which of the following are in your <home>? - A stove or burner for cooking,student questionnaire item,ST250,0,0.0,0,False,0,0,6356,0,0
+ST250Q13DA,Which of the following are in your <home>? - A table to have meals,student questionnaire item,ST250,0,0.0,0,False,0,0,6356,0,0
+ST250Q14DA,Which of the following are in your <home>? - A vacuum cleaner,student questionnaire item,ST250,0,0.0,0,False,0,0,6356,0,0
+ST250Q15DA,Which of the following are in your <home>? - A refrigerator or freezer,student questionnaire item,ST250,0,0.0,0,False,0,0,6356,0,0
+ST250Q16DA,Which of the following are in your <home>? - A sewer connection,student questionnaire item,ST250,0,0.0,0,False,0,0,6356,0,0
+ST250Q18DA,Which of the following are in your <home>? - Air conditioner and/or heating devices,student questionnaire item,ST250,0,0.0,0,False,0,0,6356,0,0
+ST250Q19DA,Which of the following are in your <home>? - A guest room,student questionnaire item,ST250,6087,95.8,2,False,0,226,43,0,0
+ST250Q20DA,Which of the following are in your <home>? - A quiet place/room to study,student questionnaire item,ST250,6175,97.2,2,False,0,138,43,0,0
+ST250Q21DA,Which of the following are in your <home>? - A swimming pool or outdoor spa/bath/jacuzzi,student questionnaire item,ST250,0,0.0,0,False,0,0,6356,0,0
+ST250Q22DA,"Which of the following are in your <home>? - A house security system (e.g. <alarm system, surveillance cameras>)",student questionnaire item,ST250,6117,96.2,2,False,0,196,43,0,0
+ST250Q23DA,Which of the following are in your <home>? - A smart TV,student questionnaire item,ST250,0,0.0,0,False,0,0,6356,0,0
+ST250Q24DA,Which of the following are in your <home>? - A dishwasher,student questionnaire item,ST250,6135,96.5,2,False,0,178,43,0,0
+ST250Q25DA,Which of the following are in your <home>? - Your own tablet,student questionnaire item,ST250,6092,95.8,2,False,0,221,43,0,0
+ST250Q26DA,"Which of the following are in your <home>? - A subscription to TV or streaming services (e.g. <Cable TV, Satellite TV, Netflix, Disney+, national examples>)",student questionnaire item,ST250,0,0.0,0,False,0,0,6356,0,0
+ST250Q27DA,"Which of the following are in your <home>? - Domestic workers (e.g. <maid, gardener, drivers, national examples>)",student questionnaire item,ST250,0,0.0,0,False,0,0,6356,0,0
+ST250Q28DA,Which of the following are in your <home>? - A subscription to a newspaper,student questionnaire item,ST250,0,0.0,0,False,0,0,6356,0,0
+ST251Q01JA,"How many of these items are there at your <home>? - Cars, vans, or trucks",student questionnaire item,ST251,6237,98.1,4,False,0,76,43,0,0
+ST251Q03JA,How many of these items are there at your <home>? - Rooms with a bath or shower,student questionnaire item,ST251,6195,97.5,4,False,0,118,43,0,0
+ST251Q04JA,How many of these items are there at your <home>? - Rooms with a <flush toilet>,student questionnaire item,ST251,6123,96.3,4,False,0,190,43,0,0
+ST251Q06JA,"How many of these items are there at your <home>? - Musical instruments (e.g. guitar, piano, <country-specific example>)",student questionnaire item,ST251,6202,97.6,4,False,0,111,43,0,0
+ST251Q07JA,"How many of these items are there at your <home>? - Works of art (e.g. paintings, sculptures, <country-specific example>)",student questionnaire item,ST251,6180,97.2,4,False,0,133,43,0,0
+ST251D08JA,How many of these items are there at your <home>? - <country-specific>,student questionnaire item,ST251,6356,100.0,6,False,0,0,0,0,0
+ST251D09JA,How many of these items are there at your <home>? - <country-specific>,student questionnaire item,ST251,6356,100.0,1,False,0,0,0,0,0
+ST254Q01JA,How many of the following <digital devices> are in your <home>? - Televisions,student questionnaire item,ST254,6002,94.4,5,False,0,311,43,0,0
+ST254Q02JA,How many of the following <digital devices> are in your <home>? - Desktop computers,student questionnaire item,ST254,6086,95.8,5,False,0,227,43,0,0
+ST254Q03JA,How many of the following <digital devices> are in your <home>? - Laptop computers or notebooks,student questionnaire item,ST254,6170,97.1,5,False,0,143,43,0,0
+ST254Q04JA,"How many of the following <digital devices> are in your <home>? - Tablets (e.g. <iPad®>, <BlackBerry® PlayBook™>",student questionnaire item,ST254,6210,97.7,5,False,0,103,43,0,0
+ST254Q05JA,"How many of the following <digital devices> are in your <home>? - E-book readers (e.g. <Kindle™>, <Kobo>, <Bookeen>)",student questionnaire item,ST254,6216,97.8,5,False,0,97,43,0,0
+ST255Q01JA,How many books are there in your <home>?,student questionnaire item,ST255,6239,98.2,7,False,0,74,43,0,0
+ST488Q01DA,"Do you possess the following items for your own personal use? - Two pairs of properly fitting shoes, <including a pair of all-weather shoes>",student questionnaire item,ST488,6233,98.1,3,False,0,79,43,1,0
+ST488Q02DA,Do you possess the following items for your own personal use? - Some new (not second-hand) clothes,student questionnaire item,ST488,6220,97.9,3,False,0,92,43,1,0
+ST488Q08DA,"Do you possess the following items for your own personal use? - Outdoor leisure equipment (e.g. <bicycle, roller skates, racket>)",student questionnaire item,ST488,6223,97.9,3,False,0,89,43,1,0
+ST488Q09DA,"Do you possess the following items for your own personal use? - Indoor games (e.g. <board games, videogame console>)",student questionnaire item,ST488,6225,97.9,3,False,0,87,43,1,0
+ST401Q03DA,Do you do the following <things> regularly? - Hold celebrations on special occasions,student questionnaire item,ST401,0,0.0,0,False,0,0,6356,0,0
+ST401Q04DA,"Do you do the following <things> regularly? - Attend leisure activities that cost money, such as sport events, cinema, or concert, etc.",student questionnaire item,ST401,6247,98.3,3,False,0,66,43,0,0
+ST401Q05DA,Do you do the following <things> regularly? - Invite friends to play and eat from time to time,student questionnaire item,ST401,0,0.0,0,False,0,0,6356,0,0
+ST401Q06DA,Do you do the following <things> regularly? - Participate in school trips and school events that cost money,student questionnaire item,ST401,6243,98.2,3,False,0,70,43,0,0
+ST401Q07DA,Do you do the following <things> regularly? - Spend at least one-week away from home on holiday every year,student questionnaire item,ST401,0,0.0,0,False,0,0,6356,0,0
+ST403Q01DA,"Based on this definition, how many parents and/or guardians do you have?",student questionnaire item,ST403,6257,98.4,5,False,0,56,43,0,0
+ST405Q01DA,Which of the following qualifications does your parent or guardian have? - Parent - <ISCED level 2>,student questionnaire item,ST405,412,6.5,2,False,0,20,43,0,5881
+ST405Q02DA,Which of the following qualifications does your parent or guardian have? - Parent - <ISCED level 3.3>,student questionnaire item,ST405,412,6.5,2,False,0,20,43,0,5881
+ST405Q03DA,Which of the following qualifications does your parent or guardian have? - Parent - <ISCED level 3.4>,student questionnaire item,ST405,412,6.5,2,False,0,20,43,0,5881
+ST405Q04DA,Which of the following qualifications does your parent or guardian have? - Parent - <ISCED level 4>,student questionnaire item,ST405,412,6.5,2,False,0,20,43,0,5881
+ST405Q05DA,Which of the following qualifications does your parent or guardian have? - Parent - <ISCED level 5>,student questionnaire item,ST405,412,6.5,2,False,0,20,43,0,5881
+ST405Q06DA,Which of the following qualifications does your parent or guardian have? - Parent - <ISCED level 6>,student questionnaire item,ST405,412,6.5,2,False,0,20,43,0,5881
+ST405Q07DA,Which of the following qualifications does your parent or guardian have? - Parent - <ISCED level 7>,student questionnaire item,ST405,412,6.5,2,False,0,20,43,0,5881
+ST405Q08DA,Which of the following qualifications does your parent or guardian have? - Parent - <ISCED level 8>,student questionnaire item,ST405,412,6.5,2,False,0,20,43,0,5881
+ST405Q09DA,Which of the following qualifications does your parent or guardian have? - My parent or guardian does not have any of these qualifications.,student questionnaire item,ST405,412,6.5,2,False,0,20,43,0,5881
+ST413AQ01D,In what country were you and your parent or guardian born? - You,student questionnaire item,ST413,429,6.7,2,False,0,3,43,0,5881
+ST413BQ01D,In what country were you and your parent or guardian born? - Parent or guardian #1,student questionnaire item,ST413,425,6.7,3,False,0,7,43,0,5881
+ST410Q01DA_A,Which of the following qualifications do your parents or guardians have? - Parent #1 - <ISCED level 2>,student questionnaire item,ST410,5583,87.8,2,False,0,224,43,1,505
+ST410Q01DA_B,Which of the following qualifications do your parents or guardians have? - Parent #2 - <ISCED level 2>,student questionnaire item,ST410,5583,87.8,2,False,0,224,43,1,505
+ST410Q02DA_A,Which of the following qualifications do your parents or guardians have? - Parent #1 - <ISCED level 3.3>,student questionnaire item,ST410,5583,87.8,2,False,0,224,43,1,505
+ST410Q02DA_B,Which of the following qualifications do your parents or guardians have? - Parent #2 - <ISCED level 3.3>,student questionnaire item,ST410,5583,87.8,2,False,0,224,43,1,505
+ST410Q03DA_A,Which of the following qualifications do your parents or guardians have? - Parent #1 - <ISCED level 3.4>,student questionnaire item,ST410,5583,87.8,2,False,0,224,43,1,505
+ST410Q03DA_B,Which of the following qualifications do your parents or guardians have? - Parent #2 - <ISCED level 3.4>,student questionnaire item,ST410,5583,87.8,2,False,0,224,43,1,505
+ST410Q04DA_A,Which of the following qualifications do your parents or guardians have? - Parent #1 - <ISCED level 4>,student questionnaire item,ST410,5583,87.8,2,False,0,224,43,1,505
+ST410Q04DA_B,Which of the following qualifications do your parents or guardians have? - Parent #2 - <ISCED level 4>,student questionnaire item,ST410,5583,87.8,2,False,0,224,43,1,505
+ST410Q05DA_A,Which of the following qualifications do your parents or guardians have? - Parent #1 - <ISCED level 5>,student questionnaire item,ST410,5583,87.8,2,False,0,224,43,1,505
+ST410Q05DA_B,Which of the following qualifications do your parents or guardians have? - Parent #2 - <ISCED level 5>,student questionnaire item,ST410,5583,87.8,2,False,0,224,43,1,505
+ST410Q06DA_A,Which of the following qualifications do your parents or guardians have? - Parent #1 - <ISCED level 6>,student questionnaire item,ST410,5583,87.8,2,False,0,224,43,1,505
+ST410Q06DA_B,Which of the following qualifications do your parents or guardians have? - Parent #2 - <ISCED level 6>,student questionnaire item,ST410,5583,87.8,2,False,0,224,43,1,505
+ST410Q07DA_A,Which of the following qualifications do your parents or guardians have? - Parent #1 - <ISCED level 7>,student questionnaire item,ST410,5583,87.8,2,False,0,224,43,1,505
+ST410Q07DA_B,Which of the following qualifications do your parents or guardians have? - Parent #2 - <ISCED level 7>,student questionnaire item,ST410,5583,87.8,2,False,0,224,43,1,505
+ST410Q08DA_A,Which of the following qualifications do your parents or guardians have? - Parent #1 - <ISCED level 8>,student questionnaire item,ST410,5583,87.8,2,False,0,224,43,1,505
+ST410Q08DA_B,Which of the following qualifications do your parents or guardians have? - Parent #2 - <ISCED level 8>,student questionnaire item,ST410,5583,87.8,2,False,0,224,43,1,505
+ST410Q09DA_A,Which of the following qualifications do your parents or guardians have? - Parent #1 - This parent or guardian does not have any of these qualifications.,student questionnaire item,ST410,5583,87.8,2,False,0,224,43,1,505
+ST410Q09DA_B,Which of the following qualifications do your parents or guardians have? - Parent #2 - This parent or guardian does not have any of these qualifications.,student questionnaire item,ST410,5583,87.8,2,False,0,224,43,1,505
+ST414AQ01D,In what country were you and your parents or guardians born? - You,student questionnaire item,ST414,5692,89.6,3,False,0,116,43,0,505
+ST414BQ01D,In what country were you and your parents or guardians born? - Parent or guardian #1,student questionnaire item,ST414,5734,90.2,3,False,0,74,43,0,505
+ST414CQ01D,In what country were you and your parents or guardians born? - Parent or guardian #2,student questionnaire item,ST414,5736,90.2,3,False,0,72,43,0,505
+ST021Q01TA,How old were you when you arrived in <country of test>?,student questionnaire item,ST021,830,13.1,3,False,1,9,43,0,5473
+ST022Q01TA,What language do you speak at home most of the time?,student questionnaire item,ST022,6279,98.8,2,False,0,34,43,0,0
+ST333Q01DA,How many languages in total do you speak with people at home?,student questionnaire item,ST333,6271,98.7,4,False,0,41,43,1,0
+ST125Q01NA,How old were you when you started <ISCED 0>?,student questionnaire item,ST125,6259,98.5,9,False,0,53,43,1,0
+ST127Q01TA,Have you ever repeated a <grade>? - Repeated at <ISCED 1>,student questionnaire item,ST127,6231,98.0,3,False,0,82,43,0,0
+ST127Q02TA,Have you ever repeated a <grade>? - Repeated at <ISCED 2>,student questionnaire item,ST127,6006,94.5,3,False,0,307,43,0,0
+ST127Q03TA,Have you ever repeated a <grade>? - Repeated at <ISCED 3>,student questionnaire item,ST127,5601,88.1,3,False,11,701,43,0,0
+ST226Q01JA,How long have you been enrolled at this school?,student questionnaire item,ST226,6252,98.4,5,False,0,61,43,0,0
+ST062Q01TA,"In the last two full weeks of school, how often did the following things occur? - I <skipped> a whole school day",student questionnaire item,ST062,6177,97.2,4,False,0,136,43,0,0
+ST062Q02TA,"In the last two full weeks of school, how often did the following things occur? - I <skipped> some classes",student questionnaire item,ST062,6096,95.9,4,False,0,217,43,0,0
+ST062Q03TA,"In the last two full weeks of school, how often did the following things occur? - I arrived late for school",student questionnaire item,ST062,6156,96.9,4,False,0,157,43,0,0
+ST034Q01TA,Thinking about your school: to what extent do you agree with the following statements? - I feel like an outsider (or left out of things) at school.,student questionnaire item,ST034,6206,97.6,4,False,0,107,43,0,0
+ST034Q02TA,Thinking about your school: to what extent do you agree with the following statements? - I make friends easily at school.,student questionnaire item,ST034,6218,97.8,4,False,0,95,43,0,0
+ST034Q03TA,Thinking about your school: to what extent do you agree with the following statements? - I feel like I belong at school.,student questionnaire item,ST034,6177,97.2,4,False,0,136,43,0,0
+ST034Q04TA,Thinking about your school: to what extent do you agree with the following statements? - I feel awkward and out of place in my school.,student questionnaire item,ST034,6179,97.2,4,False,0,134,43,0,0
+ST034Q05TA,Thinking about your school: to what extent do you agree with the following statements? - Other students seem to like me.,student questionnaire item,ST034,6172,97.1,4,False,0,141,43,0,0
+ST034Q06TA,Thinking about your school: to what extent do you agree with the following statements? - I feel lonely at school.,student questionnaire item,ST034,6190,97.4,4,False,0,123,43,0,0
+ST038Q04NA,"During the past 12 months, how often have you had the following experiences in school? - Other students made fun of me.",student questionnaire item,ST038,6219,97.8,4,False,0,94,43,0,0
+ST038Q05NA,"During the past 12 months, how often have you had the following experiences in school? - I was threatened by other students.",student questionnaire item,ST038,6211,97.7,4,False,0,102,43,0,0
+ST038Q07NA,"During the past 12 months, how often have you had the following experiences in school? - I got hit or pushed around by other students.",student questionnaire item,ST038,6216,97.8,4,False,0,97,43,0,0
+ST038Q08NA,"During the past 12 months, how often have you had the following experiences in school? - Other students spread nasty rumours about me.",student questionnaire item,ST038,6217,97.8,4,False,0,96,43,0,0
+ST038Q12DA,"During the past 12 months, how often have you had the following experiences in school? - Information about me that was upsetting was published online without my consent.",student questionnaire item,ST038,6209,97.7,4,False,0,104,43,0,0
+ST265Q01JA,To what extent do you agree or disagree with the following statements? - I feel safe on my way to school,student questionnaire item,ST265,6251,98.3,4,False,0,61,43,1,0
+ST265Q02JA,To what extent do you agree or disagree with the following statements? - I feel safe on my way home from school,student questionnaire item,ST265,6251,98.3,4,False,0,61,43,1,0
+ST265Q03JA,To what extent do you agree or disagree with the following statements? - I feel safe in my classrooms at school,student questionnaire item,ST265,6239,98.2,4,False,0,73,43,1,0
+ST265Q04JA,"To what extent do you agree or disagree with the following statements? - I feel safe at other places at school (e.g. hallway, cafeteria, restroom)",student questionnaire item,ST265,6255,98.4,4,False,0,57,43,1,0
+ST097Q01TA,How often do these things happen in your <school science> lessons? - Students do not listen to what the teacher said,student questionnaire item,ST097,6167,97.0,4,False,0,145,43,1,0
+ST097Q02TA,How often do these things happen in your <school science> lessons? - There is noise and disorder,student questionnaire item,ST097,6145,96.7,4,False,0,167,43,1,0
+ST097Q03TA,How often do these things happen in your <school science> lessons? - The teacher has to wait a long time for students to quiet down,student questionnaire item,ST097,6152,96.8,4,False,0,160,43,1,0
+ST097Q04TA,How often do these things happen in your <school science> lessons? - Students cannot work well,student questionnaire item,ST097,6105,96.1,4,False,0,207,43,1,0
+ST097Q05TA,How often do these things happen in your <school science> lessons? - Students do not start working for a long time after the lesson begins,student questionnaire item,ST097,6116,96.2,4,False,0,196,43,1,0
+ST097Q06DA,"How often do these things happen in your <school science> lessons? - Students get distracted by using <digital resources> (e.g. smartphones, websites, apps)",student questionnaire item,ST097,6134,96.5,4,False,0,178,43,1,0
+ST100Q01TA,How often do these things happen in your <school science> lessons? - The teacher shows an interest in every student’s learning,student questionnaire item,ST100,6165,97.0,4,False,0,147,43,1,0
+ST100Q02TA,How often do these things happen in your <school science> lessons? - The teacher gives extra help when students need it,student questionnaire item,ST100,6162,96.9,4,False,0,150,43,1,0
+ST100Q03TA,How often do these things happen in your <school science> lessons? - The teacher helps students with their learning,student questionnaire item,ST100,6136,96.5,4,False,0,176,43,1,0
+ST100Q04TA,How often do these things happen in your <school science> lessons? - The teacher continues teaching until the students understand,student questionnaire item,ST100,6148,96.7,4,False,0,164,43,1,0
+ST100Q05TA,How often do these things happen in your <school science> lessons? - The teacher gives students an opportunity to express opinions,student questionnaire item,ST100,6150,96.8,4,False,0,162,43,1,0
+ST104Q03NA,How often do these things happen in your lessons for this <school science> course? - The teacher tells me in which areas I can still improve,student questionnaire item,ST104,6155,96.8,4,False,0,157,43,1,0
+ST104Q04NA,How often do these things happen in your lessons for this <school science> course? - The teacher tells me how I can improve my performance,student questionnaire item,ST104,6146,96.7,4,False,0,166,43,1,0
+ST469Q06DA,"This school year, how often did your teacher do the following things in your <school science> lessons? - The teacher asked us to think about how new and old scientific topics were related",student questionnaire item,ST469,6068,95.5,5,False,0,244,43,1,0
+ST469Q08DA,"This school year, how often did your teacher do the following things in your <school science> lessons? - The teacher told us to keep trying even when we face difficulties with a science task",student questionnaire item,ST469,6053,95.2,5,False,0,259,43,1,0
+ST469Q09DA,"This school year, how often did your teacher do the following things in your <school science> lessons? - The teacher taught us to memorize scientific facts",student questionnaire item,ST469,6035,94.9,5,False,0,277,43,1,0
+ST469Q10DA,"This school year, how often did your teacher do the following things in your <school science> lessons? - The teacher asked us to explain a scientific principle",student questionnaire item,ST469,6035,94.9,5,False,0,277,43,1,0
+ST469Q11DA,"This school year, how often did your teacher do the following things in your <school science> lessons? - The teacher asked us to explain how we would design an experiment to address a scientific problem",student questionnaire item,ST469,5987,94.2,5,False,0,325,43,1,0
+ST468Q09DA,"This school year, how often did your teacher do the following things in your <school science> lessons? - The teacher asked us to debate scientific topics with other members of the class",student questionnaire item,ST468,6082,95.7,5,False,0,229,43,2,0
+ST468Q08DA,"This school year, how often did your teacher do the following things in your <school science> lessons? - The teacher asked us to discuss with each other what we learned",student questionnaire item,ST468,6068,95.5,5,False,0,243,43,2,0
+ST468Q10DA,"This school year, how often did your teacher do the following things in your <school science> lessons? - The teacher asked us to explain a scientific principle to the class",student questionnaire item,ST468,6044,95.1,5,False,0,267,43,2,0
+ST468Q11DA,"This school year, how often did your teacher do the following things in your <school science> lessons? - The teacher asked us to work on a class project in small groups",student questionnaire item,ST468,6069,95.5,5,False,0,242,43,2,0
+ST531Q02DA,"When learning <school science> topics at school, how often do the following activities occur? - The teacher showed us how science can be useful in our everyday lives",student questionnaire item,ST531,6091,95.8,4,False,0,221,43,1,0
+ST531Q11DA,"When learning <school science> topics at school, how often do the following activities occur? - The teacher asks us to think of solutions to environmental issues",student questionnaire item,ST531,6081,95.7,4,False,0,231,43,1,0
+ST094Q01NA,How much do you disagree or agree with the statements about yourself below? - I generally have fun when I am learning <broad science> topics,student questionnaire item,ST094,6162,96.9,4,False,0,150,43,1,0
+ST094Q03NA,How much do you disagree or agree with the statements about yourself below? - I am happy working on <broad science> topics,student questionnaire item,ST094,6156,96.9,4,False,0,156,43,1,0
+ST094Q04NA,How much do you disagree or agree with the statements about yourself below? - I enjoy acquiring new knowledge in <broad science>,student questionnaire item,ST094,6152,96.8,4,False,0,160,43,1,0
+ST094Q05NA,How much do you disagree or agree with the statements about yourself below? - I am interested in learning about <broad science>,student questionnaire item,ST094,6145,96.7,4,False,0,167,43,1,0
+ST129Q03TA,How easy do you think it would be for you to perform the following tasks on your own? - Describe the role of antibiotics in the treatment of disease,student questionnaire item,ST129,6144,96.7,4,False,0,168,43,1,0
+ST129Q05TA,How easy do you think it would be for you to perform the following tasks on your own? - Predict how changes to an environment will affect the survival of certain species,student questionnaire item,ST129,6133,96.5,4,False,0,179,43,1,0
+ST129Q08DA,How easy do you think it would be for you to perform the following tasks on your own? - Identify the better of two explanations for the causes of climate change,student questionnaire item,ST129,6125,96.4,4,False,0,187,43,1,0
+ST129Q11DA,How easy do you think it would be for you to perform the following tasks on your own? - Identify the reliability of scientific information,student questionnaire item,ST129,6096,95.9,4,False,0,216,43,1,0
+ST129Q12DA,How easy do you think it would be for you to perform the following tasks on your own? - Investigate the sustainability of a practice or product,student questionnaire item,ST129,6095,95.9,4,False,0,217,43,1,0
+ST129Q14DA,How easy do you think it would be for you to perform the following tasks on your own? - Explain how carbon-dioxide emissions affect global climate change,student questionnaire item,ST129,6049,95.2,4,False,0,263,43,1,0
+ST131Q04NA,How much do you disagree or agree with the statements below? - Good answers are based on evidence from many different experiments,student questionnaire item,ST131,6120,96.3,4,False,0,191,43,2,0
+ST131Q10DA,How much do you disagree or agree with the statements below? - One important part of <broad science> is doing experiments to come up with ideas about how things work,student questionnaire item,ST131,6105,96.1,4,False,0,206,43,2,0
+ST131Q12DA,How much do you disagree or agree with the statements below? - Information from one source should be checked from a range of other reliable sources before it is accepted,student questionnaire item,ST131,6081,95.7,4,False,0,230,43,2,0
+ST131Q05DA,How much do you disagree or agree with the statements below? - There are some questions that scientists cannot answer,student questionnaire item,ST131,6081,95.7,4,False,0,230,43,2,0
+ST131Q13DA,How much do you disagree or agree with the statements below? - New discoveries can change what scientists think is true,student questionnaire item,ST131,6007,94.5,4,False,0,304,43,2,0
+ST131Q17DA,How much do you disagree or agree with the statements below? - We should rely more on common sense and less on scientific studies,student questionnaire item,ST131,5995,94.3,4,False,0,316,43,2,0
+ST501Q03DA,How much do you agree or disagree with the following statements? - My teacher takes us on field trips to investigate environmental issues,student questionnaire item,ST501,6129,96.4,4,False,0,182,43,2,0
+ST501Q05DA,How much do you agree or disagree with the following statements? - My class discusses solutions to environmental issues,student questionnaire item,ST501,6118,96.3,4,False,0,193,43,2,0
+ST501Q06DA,How much do you agree or disagree with the following statements? - My teacher provides opportunities to research environmental issues,student questionnaire item,ST501,6113,96.2,4,False,0,198,43,2,0
+ST501Q07DA,How much do you agree or disagree with the following statements? - I am assessed on my environmental knowledge,student questionnaire item,ST501,6099,96.0,4,False,0,212,43,2,0
+ST495Q03DA,How often have you been involved with the following activities in the last 12 months? - Joining a peaceful march or rally related to an environmental issue,student questionnaire item,ST495,6150,96.8,4,False,0,160,43,3,0
+ST495Q05DA,How often have you been involved with the following activities in the last 12 months? - Posting concerns about an environmental issue on social media,student questionnaire item,ST495,6146,96.7,4,False,0,164,43,3,0
+ST495Q09DA,How often have you been involved with the following activities in the last 12 months? - Making purchases based on how sustainable the products are,student questionnaire item,ST495,6136,96.5,4,False,0,174,43,3,0
+ST495Q13DA,How often have you been involved with the following activities in the last 12 months? - Stop eating certain foods to minimize some impacts on the environment,student questionnaire item,ST495,6120,96.3,4,False,0,190,43,3,0
+ST495Q15DA,How often have you been involved with the following activities in the last 12 months? - Discuss with friends and family how to have a positive impact on the environment,student questionnaire item,ST495,6133,96.5,4,False,0,177,43,3,0
+ST496Q03DA,Below are possible reasons why you would not have participated to activities that positively impact the environment last year. How much do you agree or disagree with these reasons? - I did not know how,student questionnaire item,ST496,1971,31.0,4,False,0,69,43,3,4270
+ST496Q05DA,Below are possible reasons why you would not have participated to activities that positively impact the environment last year. How much do you agree or disagree with these reasons? - No one I knew was participating in activities to benefit the environment,student questionnaire item,ST496,1969,31.0,4,False,0,71,43,3,4270
+ST496Q07DA,Below are possible reasons why you would not have participated to activities that positively impact the environment last year. How much do you agree or disagree with these reasons? - I did not believe my actions will make a difference,student questionnaire item,ST496,1974,31.1,4,False,0,66,43,3,4270
+ST496Q08DA,Below are possible reasons why you would not have participated to activities that positively impact the environment last year. How much do you agree or disagree with these reasons? - Someone else will take care of the problem,student questionnaire item,ST496,1975,31.1,4,False,0,65,43,3,4270
+ST499Q02DA,"How strongly do you agree with the following statements? - I believe that my school and local community can contribute to positively impacting global environmental issues (e.g. climate change, habitat restoration)",student questionnaire item,ST499,6159,96.9,4,False,0,152,43,2,0
+ST499Q04DA,How strongly do you agree with the following statements? - I believe that by working with my local community we can play an important role in positively impacting the environment,student questionnaire item,ST499,6146,96.7,4,False,0,165,43,2,0
+ST499Q05DA,How strongly do you agree with the following statements? - I believe that by working with my local community we can reduce the use of fossil fuels,student questionnaire item,ST499,6138,96.6,4,False,0,173,43,2,0
+ST499Q06DA,How strongly do you agree with the following statements? - I believe that by working with my school we can reduce their energy consumption,student questionnaire item,ST499,6128,96.4,4,False,0,183,43,2,0
+ST500Q03DA,How much do you agree with the following statements about environmental issues? - I know how to work with others to positively impact the environment,student questionnaire item,ST500,6148,96.7,4,False,0,163,43,2,0
+ST500Q05DA,How much do you agree with the following statements about environmental issues? - I know that there are things that I can do to positively impact the environment,student questionnaire item,ST500,6136,96.5,4,False,0,175,43,2,0
+ST500Q06DA,"How much do you agree with the following statements about environmental issues? - If people work together, we can resolve environmental issues",student questionnaire item,ST500,6118,96.3,4,False,0,193,43,2,0
+ST500Q09DA,How much do you agree with the following statements about environmental issues? - Looking after the global environment is important to me,student questionnaire item,ST500,6126,96.4,4,False,0,185,43,2,0
+ST498Q01DA,"In the past 12 months how often have you done the following activities? - Watch science-related documentaries (e.g. about animals, health)",student questionnaire item,ST498,6172,97.1,6,False,0,139,43,2,0
+ST498Q09DA,In the past 12 months how often have you done the following activities? - Attend a science club,student questionnaire item,ST498,6167,97.0,6,False,0,144,43,2,0
+ST498Q11DA,In the past 12 months how often have you done the following activities? - Enter a science competition,student questionnaire item,ST498,6170,97.1,6,False,0,141,43,2,0
+ST498Q13DA,In the past 12 months how often have you done the following activities? - Conduct a science experiment at home,student questionnaire item,ST498,6162,96.9,6,False,0,149,43,2,0
+ST092Q01TA,How informed are you about the following environmental issues? - The increase of greenhouse gases in the atmosphere,student questionnaire item,ST092,6146,96.7,4,False,0,164,43,3,0
+ST092Q04TA,How informed are you about the following environmental issues? - Nuclear waste,student questionnaire item,ST092,6130,96.4,4,False,0,180,43,3,0
+ST092Q05TA,How informed are you about the following environmental issues? - The consequences of clearing forests for other land use,student questionnaire item,ST092,6128,96.4,4,False,0,182,43,3,0
+ST092Q08NA,How informed are you about the following environmental issues? - Extinction of plants and animals,student questionnaire item,ST092,6128,96.4,4,False,0,182,43,3,0
+ST092Q09NA,How informed are you about the following environmental issues? - Water shortages,student questionnaire item,ST092,6120,96.3,4,False,0,190,43,3,0
+ST092Q14DA,How informed are you about the following environmental issues? - Effects of plastic pollution,student questionnaire item,ST092,6138,96.6,4,False,0,172,43,3,0
+ST071Q01NA,"This school year, approximately how many hours per week do you spend learning in addition to your required school schedule in the following subjects? - Learning in addition (how many hours) - Science",student questionnaire item,ST071,5494,86.4,22,False,43,773,43,3,0
+ST071Q06DA,"This school year, approximately how many hours per week do you spend learning in addition to your required school schedule in the following subjects? - Learning in addition (how many hours) - Other subjects",student questionnaire item,ST071,5193,81.7,46,False,52,1065,43,3,0
+ST502Q01DA,"This school year, which types of additional <School science> instruction do you participate in? - Individual tutoring with a person in the same room",student questionnaire item,ST502,3680,57.9,2,False,0,161,43,3,2469
+ST502Q06DA,"This school year, which types of additional <School science> instruction do you participate in? - Large group study or practice (8 or more students) where the tutor and the students are in the same room",student questionnaire item,ST502,3679,57.9,2,False,0,162,43,3,2469
+ST502Q04DA,"This school year, which types of additional <School science> instruction do you participate in? - Group real-time lessons given by a tutor on a video communication program (e.g. <ZoomTM>, <SkypeTM>, <Google® Meet™>, <Microsoft® Teams>)",student questionnaire item,ST502,3666,57.7,2,False,0,175,43,3,2469
+ST502Q03DA,"This school year, which types of additional <School science> instruction do you participate in? - Internet, computer program or application or video-recorded lessons",student questionnaire item,ST502,3670,57.7,2,False,0,171,43,3,2469
+ST296Q03JA,"In a typical school week, approximately how much time do you spend on homework in the following subjects? - <School science> homework",student questionnaire item,ST296,5794,91.2,6,False,0,516,43,3,0
+ST296Q04JA,"In a typical school week, approximately how much time do you spend on homework in the following subjects? - Total time for all homework in all subjects, including subjects not listed above",student questionnaire item,ST296,5980,94.1,6,False,39,291,43,3,0
+ST294Q04JA,"During a typical school week, on how many days do you do each of the following before going to school? - Work for pay",student questionnaire item,ST294,6008,94.5,6,False,0,301,43,4,0
+ST294Q05JA,"During a typical school week, on how many days do you do each of the following before going to school? - Exercise or practise a sport (e.g. running, cycling, aerobics, soccer, skating, <country-specific>)",student questionnaire item,ST294,6089,95.8,6,False,0,220,43,4,0
+ST295Q04JA,"During a typical school week, on how many days do you do each of the following after leaving school? - Work for pay",student questionnaire item,ST295,5942,93.5,6,False,0,368,43,3,0
+ST295Q05JA,"During a typical school week, on how many days do you do each of the following after leaving school? - Exercise or practise a sport (e.g. running, cycling, aerobics, soccer, skating, <country-specific>)",student questionnaire item,ST295,6106,96.1,6,False,0,204,43,3,0
+ST326Q01JA,"This school year, about how many hours a day do you usually use <digital resources> in the following situations? - For learning activities at school",student questionnaire item,ST326,6085,95.7,9,False,0,225,43,3,0
+ST326Q02JA,"This school year, about how many hours a day do you usually use <digital resources> in the following situations? - For learning activities before and after school",student questionnaire item,ST326,6045,95.1,9,False,0,265,43,3,0
+ST326Q03JA,"This school year, about how many hours a day do you usually use <digital resources> in the following situations? - For learning activities on weekends",student questionnaire item,ST326,6032,94.9,9,False,0,278,43,3,0
+ST326Q04JA,"This school year, about how many hours a day do you usually use <digital resources> in the following situations? - For leisure at school",student questionnaire item,ST326,5990,94.2,9,False,0,320,43,3,0
+ST326Q05JA,"This school year, about how many hours a day do you usually use <digital resources> in the following situations? - For leisure before and after school",student questionnaire item,ST326,5974,94.0,9,False,0,336,43,3,0
+ST326Q06JA,"This school year, about how many hours a day do you usually use <digital resources> in the following situations? - For leisure on weekends",student questionnaire item,ST326,5975,94.0,9,False,0,335,43,3,0
+IC173Q03JA,How often do you use <digital resources> during the lessons in the following subjects? - <Science>,ICT questionnaire item,IC173,6093,95.9,6,False,0,217,43,3,0
+IC173Q02JA,How often do you use <digital resources> during the lessons in the following subjects? - Mathematics,ICT questionnaire item,IC173,6085,95.7,6,False,0,225,43,3,0
+IC173Q01JA,How often do you use <digital resources> during the lessons in the following subjects? - <Test language>,ICT questionnaire item,IC173,6042,95.1,6,False,0,268,43,3,0
+IC173Q05DA,"How often do you use <digital resources> during the lessons in the following subjects? - Human sciences/Humanities /Social studies (e.g., history, geography, civics, law, economics)",ICT questionnaire item,IC173,6055,95.3,6,False,0,255,43,3,0
+IC173Q06DA,"How often do you use <digital resources> during the lessons in the following subjects? - Creative arts (e.g., visual arts, music, dance, drama)",ICT questionnaire item,IC173,5996,94.3,6,False,0,314,43,3,0
+IC173Q07DA,How often do you use <digital resources> during the lessons in the following subjects? - <Foreign language(s)>,ICT questionnaire item,IC173,6027,94.8,6,False,0,283,43,3,0
+IC173Q08DA,"How often do you use <digital resources> during the lessons in the following subjects? - <Practical or vocational subjects> (e.g., <mechanics and repair>, <healthcare occupations>, <construction trades>)",ICT questionnaire item,IC173,5987,94.2,6,False,0,323,43,3,0
+ST436Q01DA,"This school year, how often did you do the following tasks using <digital resources> in your school lessons? - Search for and find relevant information online",student questionnaire item,ST436,6048,95.2,4,False,0,262,43,3,0
+ST436Q02DA,"This school year, how often did you do the following tasks using <digital resources> in your school lessons? - Assess the quality of information you found online",student questionnaire item,ST436,5995,94.3,4,False,0,315,43,3,0
+ST436Q03DA,"This school year, how often did you do the following tasks using <digital resources> in your school lessons? - Write or edit text for a school assignment (e.g. using <Google® Docs™>, <Microsoft® Word>)",student questionnaire item,ST436,6011,94.6,4,False,0,299,43,3,0
+ST436Q04DA,"This school year, how often did you do the following tasks using <digital resources> in your school lessons? - Create a multi-media presentation (with sound, pictures, or video)",student questionnaire item,ST436,5987,94.2,4,False,0,323,43,3,0
+ST436Q05DA,"This school year, how often did you do the following tasks using <digital resources> in your school lessons? - Create and edit videos (e.g., <iMovie, Final Cut Pro, InShot>)",student questionnaire item,ST436,5960,93.8,4,False,0,350,43,3,0
+ST436Q06DA,"This school year, how often did you do the following tasks using <digital resources> in your school lessons? - Create and edit music (e.g. <Audacity, GarageBand>)",student questionnaire item,ST436,5953,93.7,4,False,0,357,43,3,0
+ST436Q07DA,"This school year, how often did you do the following tasks using <digital resources> in your school lessons? - Create a computer program, macro or app e.g. in <Scratch>, <Logo>, <VBA>,<Java>",student questionnaire item,ST436,5918,93.1,4,False,0,392,43,3,0
+ST436Q08DA,"This school year, how often did you do the following tasks using <digital resources> in your school lessons? - Collect and record data (e.g., using data loggers, <Microsoft® Access™>, <Google® Form>, <Excel>)",student questionnaire item,ST436,5870,92.4,4,False,0,440,43,3,0
+ST436Q09DA,"This school year, how often did you do the following tasks using <digital resources> in your school lessons? - Build or edit a webpage (e.g. using <WordPress>)",student questionnaire item,ST436,5718,90.0,4,False,0,592,43,3,0
+ST436Q10DA,"This school year, how often did you do the following tasks using <digital resources> in your school lessons? - Play digital learning games (e.g. <Atlantis Remixed>, <Duolingo®>)",student questionnaire item,ST436,5741,90.3,4,False,0,569,43,3,0
+ST436Q11DA,"This school year, how often did you do the following tasks using <digital resources> in your school lessons? - Create shared documents online for collaborative work with others (e.g. using <Google Docs, Dropbox>)",student questionnaire item,ST436,5693,89.6,4,False,0,617,43,3,0
+ST436Q12DA,"This school year, how often did you do the following tasks using <digital resources> in your school lessons? - Do <science> exercises online",student questionnaire item,ST436,5695,89.6,4,False,0,615,43,3,0
+ST436Q13DA,"This school year, how often did you do the following tasks using <digital resources> in your school lessons? - Program robots",student questionnaire item,ST436,5663,89.1,4,False,0,647,43,3,0
+ST436Q14DA,"This school year, how often did you do the following tasks using <digital resources> in your school lessons? - Use virtual or augmented reality",student questionnaire item,ST436,5665,89.1,4,False,0,645,43,3,0
+ST436Q16DA,"This school year, how often did you do the following tasks using <digital resources> in your school lessons? - Assess the quality of information generated by Artificial Intelligence chatbots (e.g. <ChatGPT>, <Google Bard>)",student questionnaire item,ST436,5685,89.4,4,False,0,625,43,3,0
+ST437Q01DA,Think about the use of <digital resources> for your schoolwork. How much do you agree or disagree with the following statements? - <Digital resources> help me learn complex things,student questionnaire item,ST437,6113,96.2,4,False,0,196,43,4,0
+ST437Q02DA,Think about the use of <digital resources> for your schoolwork. How much do you agree or disagree with the following statements? - <Digital resources> make the content that I am learning more interesting,student questionnaire item,ST437,6095,95.9,4,False,0,214,43,4,0
+ST438Q01DA,How often do you use Artificial Intelligence chatbots (e.g. <ChatGPT>) for your school work to do the following activities? - To summarize a text I had to read,student questionnaire item,ST438,6077,95.6,5,False,0,232,43,4,0
+ST438Q02DA,How often do you use Artificial Intelligence chatbots (e.g. <ChatGPT>) for your school work to do the following activities? - To conduct preliminary research on a new topic,student questionnaire item,ST438,6052,95.2,5,False,0,257,43,4,0
+ST438Q03DA,How often do you use Artificial Intelligence chatbots (e.g. <ChatGPT>) for your school work to do the following activities? - To draft texts for writing assignments,student questionnaire item,ST438,6060,95.3,5,False,0,249,43,4,0
+ST438Q04DA,How often do you use Artificial Intelligence chatbots (e.g. <ChatGPT>) for your school work to do the following activities? - To help me learn,student questionnaire item,ST438,6042,95.1,5,False,0,267,43,4,0
+ST322Q01JA,Think about your use of <digital devices>. How often do you feel or act the following ways? - I turn off notifications from social networks and apps on my <digital devices> during class,student questionnaire item,ST322,6075,95.6,6,False,0,234,43,4,0
+ST322Q02JA,Think about your use of <digital devices>. How often do you feel or act the following ways? - I turn off notifications from social networks and apps on my <digital devices> when I go to sleep,student questionnaire item,ST322,6061,95.4,6,False,0,248,43,4,0
+ST322Q06JA,Think about your use of <digital devices>. How often do you feel or act the following ways? - I feel pressured to be online and answer messages when I am in class,student questionnaire item,ST322,6061,95.4,6,False,0,248,43,4,0
+ST322Q07JA,Think about your use of <digital devices>. How often do you feel or act the following ways? - I feel nervous/anxious when I don’t have my <digital device> near me,student questionnaire item,ST322,6043,95.1,6,False,0,266,43,4,0
+ST300Q01JA,How often do your parents or someone in your family do the following things with you? - Discuss how well you are doing at school,student questionnaire item,ST300,6111,96.1,5,False,0,197,43,5,0
+ST300Q05JA,How often do your parents or someone in your family do the following things with you? - Talk to you about any problems you might have at school,student questionnaire item,ST300,6104,96.0,5,False,0,204,43,5,0
+ST300Q08JA,How often do your parents or someone in your family do the following things with you? - Take an interest in what you are learning at school,student questionnaire item,ST300,6080,95.7,5,False,0,228,43,5,0
+ST300Q09JA,How often do your parents or someone in your family do the following things with you? - Talk to you about your future education,student questionnaire item,ST300,6074,95.6,5,False,0,234,43,5,0
+ST300Q10JA,How often do your parents or someone in your family do the following things with you? - Ask you what you did in school that day,student questionnaire item,ST300,6080,95.7,5,False,0,228,43,5,0
+ST327Q01JA,Which of the following qualifications do you expect to complete? - <ISCED level 2>,student questionnaire item,ST327,5915,93.1,3,False,60,333,43,5,0
+ST327Q02JA,Which of the following qualifications do you expect to complete? - <ISCED level 3.3>,student questionnaire item,ST327,4593,72.3,3,False,0,1715,43,5,0
+ST327Q03JA,Which of the following qualifications do you expect to complete? - <ISCED level 3.4>,student questionnaire item,ST327,5633,88.6,3,False,0,675,43,5,0
+ST327Q04JA,Which of the following qualifications do you expect to complete? - <ISCED level 4>,student questionnaire item,ST327,4737,74.5,3,False,0,1571,43,5,0
+ST327Q05JA,Which of the following qualifications do you expect to complete? - <ISCED level 5>,student questionnaire item,ST327,5082,80.0,3,False,0,1226,43,5,0
+ST327Q06JA,Which of the following qualifications do you expect to complete? - <ISCED level 6>,student questionnaire item,ST327,5351,84.2,3,False,0,957,43,5,0
+ST327Q07JA,Which of the following qualifications do you expect to complete? - <ISCED level 7>,student questionnaire item,ST327,5044,79.4,3,False,0,1264,43,5,0
+ST327Q08JA,Which of the following qualifications do you expect to complete? - <ISCED level 8>,student questionnaire item,ST327,4454,70.1,3,False,0,1854,43,5,0
+ST516Q01DA,What are the reasons you do not expect to continue with <further education>? - <Further education> is not required for my chosen career,student questionnaire item,ST516,1824,28.7,2,False,0,347,43,5,4137
+ST516Q03DA,What are the reasons you do not expect to continue with <further education>? - I cannot afford tuition fees,student questionnaire item,ST516,1772,27.9,2,False,0,399,43,5,4137
+ST516Q09DA,What are the reasons you do not expect to continue with <further education>? - I am not doing very well at school,student questionnaire item,ST516,1817,28.6,2,False,0,354,43,5,4137
+ST516Q10DA,What are the reasons you do not expect to continue with <further education>? - I am unsure if <further education> will be needed for my career,student questionnaire item,ST516,1826,28.7,2,False,0,345,43,5,4137
+ST516Q11DA,What are the reasons you do not expect to continue with <further education>? - I plan to start work immediately after finishing school,student questionnaire item,ST516,1839,28.9,2,False,0,332,43,5,4137
+ST324Q10JA,To what extent do you agree or disagree with the following statements? - School has done little to prepare me for adult life when I leave school,student questionnaire item,ST324,6081,95.7,4,False,0,226,43,6,0
+ST324Q11JA,To what extent do you agree or disagree with the following statements? - School has been a waste of time,student questionnaire item,ST324,6069,95.5,4,False,0,238,43,6,0
+ST324Q13JA,To what extent do you agree or disagree with the following statements? - School has taught me things which could be useful in a job,student questionnaire item,ST324,6072,95.5,4,False,0,235,43,6,0
+ST527Q01DA,"In your opinion, which level of education do most of your schoolmates expect to complete?",student questionnaire item,ST527,6016,94.7,8,False,0,291,43,6,0
+ST528Q01DA,Which of the following qualifications do you think your <parents/guardians> expect or want you to complete?,student questionnaire item,ST528,6034,94.9,8,False,0,274,43,5,0
+ST533Q01DA,To what extent are you interested in contributing towards protecting the environment in your future job?,student questionnaire item,ST533,6030,94.9,4,False,0,278,43,5,0
+ST515Q02DA,How often do the following things happen to students in your <school science> courses? - develop models or simulations to help explain natural phenomena e.g. earthquakes,student questionnaire item,ST515,5810,91.4,4,False,0,494,43,9,0
+ST515Q04DA,How often do the following things happen to students in your <school science> courses? - carry out an experiment to investigate a scientific question,student questionnaire item,ST515,5799,91.2,4,False,0,505,43,9,0
+ST515Q05DA,How often do the following things happen to students in your <school science> courses? - analyse and interpret data,student questionnaire item,ST515,5737,90.3,4,False,0,567,43,9,0
+ST515Q08DA,How often do the following things happen to students in your <school science> courses? - develop explanations of phenomena (e.g. climate change) based on scientific evidence or models,student questionnaire item,ST515,5784,91.0,4,False,0,520,43,9,0
+ST515Q09DA,How often do the following things happen to students in your <school science> courses? - develop scientific arguments using evidence to support a claim,student questionnaire item,ST515,5767,90.7,4,False,0,537,43,9,0
+ST515Q11DA,How often do the following things happen to students in your <school science> courses? - critically evaluate the credibility and trustworthiness of online information,student questionnaire item,ST515,5702,89.7,4,False,0,602,43,9,0
+ST016Q01NA,"Overall, how satisfied are you with your life as a whole these days?",student questionnaire item,ST016,6063,95.4,11,False,0,243,43,7,0
+ST493Q01DA,To what extent do you agree or disagree with the following statements? - Your status in society is something that you can’t really change very much,student questionnaire item,ST493,5995,94.3,4,False,0,311,43,7,0
+ST420Q01DA,"To what extent do you agree or disagree with the following statements? - You have a certain amount of intelligence, and you really can’t do much to change it",student questionnaire item,ST420,6017,94.7,4,False,0,289,43,7,0
+ST420Q02DA,"To what extent do you agree or disagree with the following statements? - You have a certain amount of science ability, and you really can’t do much to change it",student questionnaire item,ST420,5973,94.0,4,False,0,333,43,7,0
+ST307Q01JA,To what extent do you agree or disagree with the following statements? - I keep working on a task until it is finished,student questionnaire item,ST307,5997,94.4,5,False,0,309,43,7,0
+ST307Q02JA,To what extent do you agree or disagree with the following statements? - I apply additional effort when work becomes challenging,student questionnaire item,ST307,5977,94.0,5,False,0,329,43,7,0
+ST307Q03JA,To what extent do you agree or disagree with the following statements? - I finish tasks that I started even when they become boring,student questionnaire item,ST307,5965,93.8,5,False,0,341,43,7,0
+ST307Q07JA,To what extent do you agree or disagree with the following statements? - I quit doing homework if it is too long,student questionnaire item,ST307,5976,94.0,5,False,0,330,43,7,0
+ST307Q09JA,To what extent do you agree or disagree with the following statements? - I finish what I start,student questionnaire item,ST307,5955,93.7,5,False,0,351,43,7,0
+ST307Q10JA,To what extent do you agree or disagree with the following statements? - I give up easily,student questionnaire item,ST307,5953,93.7,5,False,0,353,43,7,0
+ST301Q01JA,To what extent do you agree or disagree with the following statements? - I am curious about many different things,student questionnaire item,ST301,5986,94.2,5,False,0,319,43,8,0
+ST301Q04JA,To what extent do you agree or disagree with the following statements? - I like to know how things work,student questionnaire item,ST301,5970,93.9,5,False,0,335,43,8,0
+ST301Q06JA,To what extent do you agree or disagree with the following statements? - I am more curious than most people I know,student questionnaire item,ST301,5946,93.5,5,False,0,359,43,8,0
+ST301Q08JA,To what extent do you agree or disagree with the following statements? - I find learning new things to be boring,student questionnaire item,ST301,5976,94.0,5,False,0,329,43,8,0
+ST301Q10JA,To what extent do you agree or disagree with the following statements? - I like learning new things,student questionnaire item,ST301,5963,93.8,5,False,0,342,43,8,0
+ST435Q01DA,To what extent do you agree or disagree with the following statements? - I enjoy finding solutions to problems.,student questionnaire item,ST435,5969,93.9,4,False,0,336,43,8,0
+ST435Q03DA,To what extent do you agree or disagree with the following statements? - I like situations where I have to think hard about something.,student questionnaire item,ST435,5969,93.9,4,False,0,336,43,8,0
+ST435Q04DA,To what extent do you agree or disagree with the following statements? - I like complicated problems more than simple problems.,student questionnaire item,ST435,5954,93.7,4,False,0,351,43,8,0
+ST435Q05DA,To what extent do you agree or disagree with the following statements? - I keep working on a problem even if I might not be able to solve it.,student questionnaire item,ST435,5940,93.5,4,False,0,365,43,8,0
+ST216Q01HA,How well does each of the following statements below describe you? - I can handle unusual situations.,student questionnaire item,ST216,5936,93.4,5,False,0,368,43,9,0
+ST216Q03HA,How well does each of the following statements below describe you? - I can adapt to different situations even when under stress or pressure.,student questionnaire item,ST216,5916,93.1,5,False,0,388,43,9,0
+ST216Q04HA,How well does each of the following statements below describe you? - I can adapt easily to a new culture.,student questionnaire item,ST216,5908,93.0,5,False,0,396,43,9,0
+ST216Q05HA,"How well does each of the following statements below describe you? - When encountering difficult situations with other people, I can find a way to resolve the situation.",student questionnaire item,ST216,5899,92.8,5,False,0,405,43,9,0
+ST432Q02DA,"For each way of learning, please indicate how often you use it. - I plan my approach to studying.",student questionnaire item,ST432,5862,92.2,4,False,0,443,43,8,0
+ST432Q03DA,"For each way of learning, please indicate how often you use it. - In order to identify gaps in my knowledge, I make a summary of the most important points without using my documents.",student questionnaire item,ST432,5864,92.3,4,False,0,441,43,8,0
+ST432Q04DA,"For each way of learning, please indicate how often you use it. - I ask myself questions about the content to check if I have understood everything.",student questionnaire item,ST432,5860,92.2,4,False,0,445,43,8,0
+ST432Q06DA,"For each way of learning, please indicate how often you use it. - If I notice that my approach to learning is not successful, I change it.",student questionnaire item,ST432,5848,92.0,4,False,0,457,43,8,0
+ST433Q01DA,"We would like to learn more about how you learn. To what extent do you agree or disagree with the following statements about you? - When I do not fully understand something, I ask my classmates.",student questionnaire item,ST433,5896,92.8,4,False,0,409,43,8,0
+ST433Q02DA,We would like to learn more about how you learn. To what extent do you agree or disagree with the following statements about you? - I ask my teachers for help when I need it.,student questionnaire item,ST433,5890,92.7,4,False,0,415,43,8,0
+ST433Q04DA,"We would like to learn more about how you learn. To what extent do you agree or disagree with the following statements about you? - When I have trouble learning, I ask for help.",student questionnaire item,ST433,5878,92.5,4,False,0,427,43,8,0
+ST433Q06DA,We would like to learn more about how you learn. To what extent do you agree or disagree with the following statements about you? - I only ask for help after trying hard to find the solution on my own.,student questionnaire item,ST433,5870,92.4,4,False,0,435,43,8,0
+ST434Q02DA,To what extent do you agree or disagree with the following statements? - I evaluate what I've learned each time I finish studying material.,student questionnaire item,ST434,5876,92.4,4,False,0,429,43,8,0
+ST434Q03DA,"To what extent do you agree or disagree with the following statements? - I ask for feedback on my work from someone who is more capable than me (e.g., my teacher).",student questionnaire item,ST434,5869,92.3,4,False,0,436,43,8,0
+ST331Q01JA,Now think about the effort you put into completing the PISA test and questionnaire. - How much effort did you put into doing well on the PISA test?,student questionnaire item,ST331,6047,95.1,10,False,0,258,43,8,0
+ST331Q02JA,Now think about the effort you put into completing the PISA test and questionnaire. - How much effort would you have invested if your results from the PISA test were going to be counted in your <school marks>?,student questionnaire item,ST331,6029,94.9,10,False,0,276,43,8,0
+ST331Q03JA,Now think about the effort you put into completing the PISA test and questionnaire. - Now think about the PISA questionnaire you just answered. How much effort did you put into giving accurate answers?,student questionnaire item,ST331,5859,92.2,10,False,0,446,43,8,0
+ST253Q01JA,How many <digital devices> with screens are there in your <home>?,student questionnaire item,ST253,0,0.0,0,False,0,0,6356,0,0
+IC170Q01JA,"This school year, how often did you use the following <digital resources> at school? - Desktop or laptop computer",ICT questionnaire item,IC170,6010,94.6,6,False,0,275,67,4,0
+IC170Q02JA,"This school year, how often did you use the following <digital resources> at school? - Smartphone (i.e. mobile phone with Internet access)",ICT questionnaire item,IC170,6008,94.5,6,False,0,277,67,4,0
+IC170Q03JA,"This school year, how often did you use the following <digital resources> at school? - <Tablet device> (e.g.<iPad®>, < Galaxy Tablet®>,) or <e-book reader> (e.g. <Amazon® Kindle™>, <Kobo®>)",ICT questionnaire item,IC170,5951,93.6,6,False,0,334,67,4,0
+IC170Q04JA,"This school year, how often did you use the following <digital resources> at school? - Internet access (except on smartphones)",ICT questionnaire item,IC170,5932,93.3,6,False,0,353,67,4,0
+IC170Q05JA,"This school year, how often did you use the following <digital resources> at school? - School portal (to consult timetable, absences, etc.)",ICT questionnaire item,IC170,5836,91.8,6,False,0,449,67,4,0
+IC170Q06JA,"This school year, how often did you use the following <digital resources> at school? - Educational software, games or Apps, other learning tools (e.g. <CK-12™>, <Lucidchart>, or <Mathalicious®> online support)",ICT questionnaire item,IC170,5856,92.1,6,False,0,429,67,4,0
+IC170Q07JA,"This school year, how often did you use the following <digital resources> at school? - A learning management system or school learning platform (e.g. <Blackboard®>, <Edmodo®>, <Moodle®>, <Google® Classroom™>)",ICT questionnaire item,IC170,5764,90.7,6,False,0,521,67,4,0
+IC170Q08DA,"This school year, how often did you use the following <digital resources> at school? - <Virtual reality (VR) hardware> (e.g. <Google Cardboard®>, <Oculus>, <Class VR>)",ICT questionnaire item,IC170,5710,89.8,6,False,0,575,67,4,0
+IC170Q09DA,"This school year, how often did you use the following <digital resources> at school? - Robotic devices (e.g <3D printers>, <laser cutters>, <drones>)",ICT questionnaire item,IC170,5693,89.6,6,False,0,592,67,4,0
+IC170Q10DA,"This school year, how often did you use the following <digital resources> at school? - <Artificial Intelligence (AI)> tools or software (e.g. <ChatGPT>, <MidJourney>, <Stable Diffusion>)",ICT questionnaire item,IC170,5674,89.3,6,False,0,611,67,4,0
+IC171Q01JA,"This school year, how often did you use the following <digital resources> outside of school (e.g., at home or where you usually access <digital resources>)? - Desktop or laptop computer",ICT questionnaire item,IC171,5902,92.9,6,False,0,382,67,5,0
+IC171Q02JA,"This school year, how often did you use the following <digital resources> outside of school (e.g., at home or where you usually access <digital resources>)? - Smartphone (i.e. mobile phone with Internet access)",ICT questionnaire item,IC171,5889,92.7,6,False,0,395,67,5,0
+IC171Q03JA,"This school year, how often did you use the following <digital resources> outside of school (e.g., at home or where you usually access <digital resources>)? - <Tablet device> (e.g.<iPad®>, <Galaxy Tablet®>,) or <e-book reader> (e.g., <Amazon® Kindle™>",ICT questionnaire item,IC171,5854,92.1,6,False,0,430,67,5,0
+IC171Q04JA,"This school year, how often did you use the following <digital resources> outside of school (e.g., at home or where you usually access <digital resources>)? - Internet access (except on smartphones)",ICT questionnaire item,IC171,5828,91.7,6,False,0,456,67,5,0
+IC171Q05JA,"This school year, how often did you use the following <digital resources> outside of school (e.g., at home or where you usually access <digital resources>)? - Educational software, games or Apps, other learning tools (e.g. <CK-12™> ™>, <Lucidchart>, or",ICT questionnaire item,IC171,5782,91.0,6,False,0,502,67,5,0
+IC171Q06JA,"This school year, how often did you use the following <digital resources> outside of school (e.g., at home or where you usually access <digital resources>)? - Video or online games (e.g. used with game consoles such as a < Play Station 5®> or <Nintendo Sw",ICT questionnaire item,IC171,5755,90.5,6,False,0,529,67,5,0
+IC171Q07DA,"This school year, how often did you use the following <digital resources> outside of school (e.g., at home or where you usually access <digital resources>)? - Smartwatch (e.g. <Apple Watch®>, <Samsung Galaxy Watch®> or fitness tracker (e.g. <FitBit®>)",ICT questionnaire item,IC171,5666,89.1,6,False,0,618,67,5,0
+IC171Q08DA,"This school year, how often did you use the following <digital resources> outside of school (e.g., at home or where you usually access <digital resources>)? - <Virtual reality (VR)> hardware (e.g. <Google Cardboard®>, <Oculus>, <Class VR>)",ICT questionnaire item,IC171,5648,88.9,6,False,0,636,67,5,0
+IC171Q09DA,"This school year, how often did you use the following <digital resources> outside of school (e.g., at home or where you usually access <digital resources>)? - Robotic devices (e.g <3D printers>, <laser cutters>, <drones>)",ICT questionnaire item,IC171,5620,88.4,6,False,0,664,67,5,0
+IC171Q10DA,"This school year, how often did you use the following <digital resources> outside of school (e.g., at home or where you usually access <digital resources>)? - <Artificial Intelligence (AI)> tools or software (e.g. <ChatGPT>, <MidJourney>, <Stable Diffusion",ICT questionnaire item,IC171,5603,88.2,6,False,0,681,67,5,0
+IC172Q01JA,To what extent do you agree or disagree with the following statements? - There are enough <digital resources> for every student at my school.,ICT questionnaire item,IC172,5906,92.9,4,False,0,373,67,10,0
+IC172Q02JA,To what extent do you agree or disagree with the following statements? - There are enough digital devices with access to the Internet at my school.,ICT questionnaire item,IC172,5888,92.6,4,False,0,391,67,10,0
+IC172Q10DA,To what extent do you agree or disagree with the following statements? - The school’s Internet is stable.,ICT questionnaire item,IC172,5878,92.5,4,False,0,401,67,10,0
+IC172Q03JA,To what extent do you agree or disagree with the following statements? - The school’s Internet speed is sufficient.,ICT questionnaire item,IC172,5857,92.1,4,False,0,422,67,10,0
+IC172Q04JA,To what extent do you agree or disagree with the following statements? - <Digital resources> function properly at my school.,ICT questionnaire item,IC172,5838,91.9,4,False,0,441,67,10,0
+IC172Q07JA,To what extent do you agree or disagree with the following statements? - The school provides sufficient technical support to help students in their use of <digital resources>.,ICT questionnaire item,IC172,5813,91.5,4,False,0,466,67,10,0
+IC172Q08JA,To what extent do you agree or disagree with the following statements? - Teachers at my school have the necessary skills to use digital devices during instruction.,ICT questionnaire item,IC172,5777,90.9,4,False,0,502,67,10,0
+IC175Q01JA,"This school year, how often did you use <digital resources> for the following activities? - Read or listen to feedback sent by my teachers regarding my work or academic results",ICT questionnaire item,IC175,5854,92.1,5,False,0,424,67,11,0
+IC175Q02JA,"This school year, how often did you use <digital resources> for the following activities? - Read or listen to feedback sent by other students on my work",ICT questionnaire item,IC175,5831,91.7,5,False,0,447,67,11,0
+IC175Q03JA,"This school year, how often did you use <digital resources> for the following activities? - Read or listen to feedback automatically selected for me by an educational software or App",ICT questionnaire item,IC175,5811,91.4,5,False,0,467,67,11,0
+IC175Q05JA,"This school year, how often did you use <digital resources> for the following activities? - Work on drill and practice exercises using an educational software or App",ICT questionnaire item,IC175,5784,91.0,5,False,0,494,67,11,0
+IC176Q01JA,"This school year, how often did you use <digital resources> for the following activities? - See my grades or results from specific assignments (e.g. homework or tests)",ICT questionnaire item,IC176,5828,91.7,5,False,0,450,67,11,0
+IC176Q02JA,"This school year, how often did you use <digital resources> for the following activities? - Browse the Internet for schoolwork (e.g. for preparing an essay or presentation)",ICT questionnaire item,IC176,5818,91.5,5,False,0,460,67,11,0
+IC176Q03JA,"This school year, how often did you use <digital resources> for the following activities? - Browse the Internet to follow up lessons (e.g. for finding explanations)",ICT questionnaire item,IC176,5774,90.8,5,False,0,504,67,11,0
+IC176Q04JA,"This school year, how often did you use <digital resources> for the following activities? - Receive or download assignments or instructions (via <digital resources>) from my teacher",ICT questionnaire item,IC176,5748,90.4,5,False,0,530,67,11,0
+IC176Q05JA,"This school year, how often did you use <digital resources> for the following activities? - Upload my work (e.g. documents or presentations) to a school portal or another platform to share materials with my teacher and/or students",ICT questionnaire item,IC176,5681,89.4,5,False,0,597,67,11,0
+IC176Q06JA,"This school year, how often did you use <digital resources> for the following activities? - Communicate with my teacher",ICT questionnaire item,IC176,5609,88.2,5,False,0,669,67,11,0
+IC176Q07JA,"This school year, how often did you use <digital resources> for the following activities? - Communicate with other students about schoolwork",ICT questionnaire item,IC176,5586,87.9,5,False,0,692,67,11,0
+IC176Q08JA,"This school year, how often did you use <digital resources> for the following activities? - Search for information on school-related activities or assignments",ICT questionnaire item,IC176,5568,87.6,5,False,0,710,67,11,0
+IC177Q01JA,"During a typical weekday, how much time do you spend doing the following leisure activities? - Play video-games (using my smartphone, a gaming console or an online platform or Apps)",ICT questionnaire item,IC177,5835,91.8,6,False,0,442,67,12,0
+IC177Q02JA,"During a typical weekday, how much time do you spend doing the following leisure activities? - Browse social networks (e.g. <Instagram®>, <TikTok®>)",ICT questionnaire item,IC177,5814,91.5,6,False,0,463,67,12,0
+IC177Q03JA,"During a typical weekday, how much time do you spend doing the following leisure activities? - Browse the Internet (excluding social networks) for fun (e.g. reading news, listening to podcasts and music or watching videos)",ICT questionnaire item,IC177,5794,91.2,6,False,0,483,67,12,0
+IC177Q04JA,"During a typical weekday, how much time do you spend doing the following leisure activities? - Look for practical information online (e.g. find a place, book a train ticket, buy a product)",ICT questionnaire item,IC177,5747,90.4,6,False,0,530,67,12,0
+IC177Q05JA,"During a typical weekday, how much time do you spend doing the following leisure activities? - Communicate and share digital content on social networks or any communication platform (e.g. <TikTok®>, <Instagram®>, <Twitter®>, emails, chat)",ICT questionnaire item,IC177,5727,90.1,6,False,0,550,67,12,0
+IC177Q06JA,"During a typical weekday, how much time do you spend doing the following leisure activities? - Read, listen to or view informational materials to learn how to do something (e.g. tutorial, podcast)",ICT questionnaire item,IC177,5654,89.0,6,False,0,623,67,12,0
+IC177Q07JA,"During a typical weekday, how much time do you spend doing the following leisure activities? - Create or edit my own digital content (pictures, videos, music, computer programs)",ICT questionnaire item,IC177,5644,88.8,6,False,0,633,67,12,0
+IC178Q01JA,"During a typical weekend day, how much time do you spend doing the following leisure activities? - Play video-games (using my smartphone, a gaming console or an online platform or Apps)",ICT questionnaire item,IC178,5716,89.9,6,False,0,560,67,13,0
+IC178Q02JA,"During a typical weekend day, how much time do you spend doing the following leisure activities? - Browse social networks (e.g. <Instagram®>, <TikTok®>)",ICT questionnaire item,IC178,5690,89.5,6,False,0,586,67,13,0
+IC178Q03JA,"During a typical weekend day, how much time do you spend doing the following leisure activities? - Browse the Internet (excluding social networks) for fun (e.g. reading news, listening to podcasts and music or watching videos)",ICT questionnaire item,IC178,5659,89.0,6,False,0,617,67,13,0
+IC178Q04JA,"During a typical weekend day, how much time do you spend doing the following leisure activities? - Look for practical information online (e.g. find a place, book a train ticket, buy a product)",ICT questionnaire item,IC178,5624,88.5,6,False,0,652,67,13,0
+IC178Q05JA,"During a typical weekend day, how much time do you spend doing the following leisure activities? - Communicate and share digital content on social networks or any communication platform (e.g. <TikTok®>, <Instagram®>, <Twitter®>, emails, chat)",ICT questionnaire item,IC178,5595,88.0,6,False,0,681,67,13,0
+IC178Q06JA,"During a typical weekend day, how much time do you spend doing the following leisure activities? - Read, listen to or view informational materials to learn how to do something (e.g. tutorial, podcast)",ICT questionnaire item,IC178,5538,87.1,6,False,0,738,67,13,0
+IC178Q07JA,"During a typical weekend day, how much time do you spend doing the following leisure activities? - Create or edit my own digital content (pictures, videos, music, computer programs)",ICT questionnaire item,IC178,5504,86.6,6,False,0,772,67,13,0
+IC179Q01JA,To what extent do you agree or disagree with the following statements? - Students should not be allowed to bring mobile phones to class.,ICT questionnaire item,IC179,5831,91.7,4,False,0,445,67,13,0
+IC179Q02JA,To what extent do you agree or disagree with the following statements? - Students should not be allowed to bring their own laptop (or tablet device) to class.,ICT questionnaire item,IC179,5825,91.6,4,False,0,451,67,13,0
+IC179Q03JA,To what extent do you agree or disagree with the following statements? - Students should collaborate with teachers to decide on the rules regarding the use of digital devices during lessons.,ICT questionnaire item,IC179,5791,91.1,4,False,0,485,67,13,0
+IC179Q04JA,To what extent do you agree or disagree with the following statements? - The school should set up filters to prevent students from going on social media.,ICT questionnaire item,IC179,5752,90.5,4,False,0,524,67,13,0
+IC179Q05JA,To what extent do you agree or disagree with the following statements? - The school should set up filters to prevent students from playing games online.,ICT questionnaire item,IC179,5739,90.3,4,False,0,537,67,13,0
+IC179Q06JA,To what extent do you agree or disagree with the following statements? - Teachers should monitor what students do on their laptop or tablet device.,ICT questionnaire item,IC179,5711,89.9,4,False,0,565,67,13,0
+IC180Q02JA,To what extent do you agree or disagree with the following statements? - When searching for information online I compare different sources.,ICT questionnaire item,IC180,5733,90.2,4,False,0,543,67,13,0
+IC180Q03JA,To what extent do you agree or disagree with the following statements? - I check the accuracy of online information before sharing it on social networks.,ICT questionnaire item,IC180,5696,89.6,4,False,0,580,67,13,0
+IC180Q04JA,To what extent do you agree or disagree with the following statements? - I discuss the accuracy of online information with my teachers or in class.,ICT questionnaire item,IC180,5683,89.4,4,False,0,593,67,13,0
+IC180Q05JA,To what extent do you agree or disagree with the following statements? - I discuss the accuracy of online information with friends or other students.,ICT questionnaire item,IC180,5689,89.5,4,False,0,587,67,13,0
+IC180Q06JA,To what extent do you agree or disagree with the following statements? - I discuss the accuracy of online information with my parents (or family).,ICT questionnaire item,IC180,5641,88.8,4,False,0,635,67,13,0
+IC180Q07JA,To what extent do you agree or disagree with the following statements? - I try to flag wrong information when I encounter it online.,ICT questionnaire item,IC180,5569,87.6,4,False,0,707,67,13,0
+IC181Q01JA,How upset were you the last time the following situations occurred? - Encountering content online that was inappropriate for my age,ICT questionnaire item,IC181,5713,89.9,5,False,0,563,67,13,0
+IC181Q02JA,"How upset were you the last time the following situations occurred? - Encountering discriminatory content online (e.g. about race, gender, sexual orientation or physical appearance)",ICT questionnaire item,IC181,5700,89.7,5,False,0,576,67,13,0
+IC181Q03JA,"How upset were you the last time the following situations occurred? - Receiving unkind, vulgar or offending messages, comments or videos",ICT questionnaire item,IC181,5688,89.5,5,False,0,588,67,13,0
+IC181Q05DA,"How upset were you the last time the following situations occurred? - Encountering unkind, vulgar or offending messages, comments or videos about someone I know",ICT questionnaire item,IC181,5683,89.4,5,False,0,593,67,13,0
+IC181Q04JA,How upset were you the last time the following situations occurred? - Information about me was publicly displayed online without my consent,ICT questionnaire item,IC181,5637,88.7,5,False,0,639,67,13,0
+IC182Q01JA,To what extent do you agree or disagree with the following statements? - I am interested in learning more about <digital resources>.,ICT questionnaire item,IC182,5731,90.2,4,False,0,544,67,14,0
+IC182Q02JA,To what extent do you agree or disagree with the following statements? - I am interested in learning <computer programming>.,ICT questionnaire item,IC182,5725,90.1,4,False,0,550,67,14,0
+IC182Q03JA,To what extent do you agree or disagree with the following statements? - I am interested in learning about <digital resources> because it could be useful in a job.,ICT questionnaire item,IC182,5714,89.9,4,False,0,561,67,14,0
+IC182Q04DA,To what extent do you agree or disagree with the following statements? - I like using <digital resources> to find new ways to do things.,ICT questionnaire item,IC182,5696,89.6,4,False,0,579,67,14,0
+IC182Q05DA,To what extent do you agree or disagree with the following statements? - I am interested in learning about <machine learning> and <artificial intelligence>.,ICT questionnaire item,IC182,5690,89.5,4,False,0,585,67,14,0
+IC400Q01DA,Thinking about your experience with <digital resources>: to what extent do you disagree or agree with the following statements? - I forget about time when I'm using digital devices.,ICT questionnaire item,IC400,5729,90.1,4,False,0,545,67,15,0
+IC400Q02DA,"Thinking about your experience with <digital resources>: to what extent do you disagree or agree with the following statements? - The Internet is a great resource for obtaining information I am interested in (e.g., news, sports, dictionary).",ICT questionnaire item,IC400,5714,89.9,4,False,0,560,67,15,0
+IC400Q03DA,Thinking about your experience with <digital resources>: to what extent do you disagree or agree with the following statements? - It is very useful to have social networks on the Internet.,ICT questionnaire item,IC400,5692,89.6,4,False,0,582,67,15,0
+IC400Q04DA,Thinking about your experience with <digital resources>: to what extent do you disagree or agree with the following statements? - I am really excited discovering new digital devices or applications.,ICT questionnaire item,IC400,5640,88.7,4,False,0,634,67,15,0
+IC400Q05DA,Thinking about your experience with <digital resources>: to what extent do you disagree or agree with the following statements? - I really feel bad if no Internet connection is possible.,ICT questionnaire item,IC400,5669,89.2,4,False,0,605,67,15,0
+IC400Q06DA,Thinking about your experience with <digital resources>: to what extent do you disagree or agree with the following statements? - I like using digital devices.,ICT questionnaire item,IC400,5611,88.3,4,False,0,663,67,15,0
+IC401Q01DA,"Thinking about your experience with <digital resources>: to what extent do you disagree or agree with the following statements? - To learn something new about digital devices, I like to talk about them with my friends.",ICT questionnaire item,IC401,5769,90.8,4,False,0,505,67,15,0
+IC401Q02DA,Thinking about your experience with <digital resources>: to what extent do you disagree or agree with the following statements? - I like to exchange solutions to problems with digital devices with others on the Internet.,ICT questionnaire item,IC401,5737,90.3,4,False,0,537,67,15,0
+IC401Q03DA,Thinking about your experience with <digital resources>: to what extent do you disagree or agree with the following statements? - I like to meet friends and play computer and video games with them.,ICT questionnaire item,IC401,5734,90.2,4,False,0,540,67,15,0
+IC401Q04DA,Thinking about your experience with <digital resources>: to what extent do you disagree or agree with the following statements? - I like to share information about digital devices with my friends.,ICT questionnaire item,IC401,5715,89.9,4,False,0,559,67,15,0
+IC401Q05DA,Thinking about your experience with <digital resources>: to what extent do you disagree or agree with the following statements? - I learn a lot about digital media by discussing with my friends and relatives.,ICT questionnaire item,IC401,5682,89.4,4,False,0,592,67,15,0
+PA001Q01TA,Who will complete this questionnaire? - Mother or other female guardian,parent questionnaire item,PA001,5498,86.5,2,False,1,217,640,0,0
+PA001Q02TA,Who will complete this questionnaire? - Father or other male guardian,parent questionnaire item,PA001,5498,86.5,2,False,1,217,640,0,0
+PA001Q03TA,Who will complete this questionnaire? - Other,parent questionnaire item,PA001,5498,86.5,2,False,1,217,640,0,0
+PA002Q01TA,"Thinking back to when your child was about 10 years old, how often would your child have done these things? - Watched TV programmes about science",parent questionnaire item,PA002,5668,89.2,4,False,2,43,643,0,0
+PA002Q02TA,"Thinking back to when your child was about 10 years old, how often would your child have done these things? - Read books on scientific discoveries",parent questionnaire item,PA002,5663,89.1,4,False,3,47,643,0,0
+PA002Q03TA,"Thinking back to when your child was about 10 years old, how often would your child have done these things? - Watched, read or listened to science fiction",parent questionnaire item,PA002,5640,88.7,4,False,3,70,643,0,0
+PA002Q04TA,"Thinking back to when your child was about 10 years old, how often would your child have done these things? - Visited web sites about science topics",parent questionnaire item,PA002,5655,89.0,4,False,6,52,643,0,0
+PA002Q05TA,"Thinking back to when your child was about 10 years old, how often would your child have done these things? - Attended a science club",parent questionnaire item,PA002,5646,88.8,4,False,3,64,643,0,0
+PA002Q06NA,"Thinking back to when your child was about 10 years old, how often would your child have done these things? - Construction play, e.g.<Lego bricks>",parent questionnaire item,PA002,5670,89.2,4,False,6,37,643,0,0
+PA002Q07NA,"Thinking back to when your child was about 10 years old, how often would your child have done these things? - Took apart technical devices",parent questionnaire item,PA002,5653,88.9,4,False,3,57,643,0,0
+PA002Q08NA,"Thinking back to when your child was about 10 years old, how often would your child have done these things? - Fixed broken objects or items, e.g. broken electronic toys",parent questionnaire item,PA002,5662,89.1,4,False,6,45,643,0,0
+PA002Q09NA,"Thinking back to when your child was about 10 years old, how often would your child have done these things? - Experimented with a science kit, electronics kit, or chemistry set, used a microscope or telescope",parent questionnaire item,PA002,5666,89.1,4,False,7,40,643,0,0
+PA002Q10NA,"Thinking back to when your child was about 10 years old, how often would your child have done these things? - Played computer games with a science content",parent questionnaire item,PA002,5661,89.1,4,False,2,50,643,0,0
+PA002Q11DA,"Thinking back to when your child was about 10 years old, how often would your child have done these things? - Observed animal behaviour (e.g. bird watching)",parent questionnaire item,PA002,5657,89.0,4,False,4,52,643,0,0
+PA002Q12DA,"Thinking back to when your child was about 10 years old, how often would your child have done these things? - Participated in gardening activities",parent questionnaire item,PA002,5663,89.1,4,False,3,47,643,0,0
+PA002Q13DA,"Thinking back to when your child was about 10 years old, how often would your child have done these things? - Visited a science museum",parent questionnaire item,PA002,5664,89.1,4,False,3,46,643,0,0
+PA003Q04NA,How often do you or someone else in your home do the following things with your child? - Help my child with his/her science homework,parent questionnaire item,PA003,5673,89.3,5,False,3,37,643,0,0
+PA003Q06NA,"How often do you or someone else in your home do the following things with your child? - Obtain science-related materials (e.g. applications, software, study guides etc.) for my child",parent questionnaire item,PA003,5652,88.9,5,False,2,60,642,0,0
+PA003Q21DA,How often do you or someone else in your home do the following things with your child? - Discuss with my child how science can be applied in everyday life,parent questionnaire item,PA003,5665,89.1,5,False,4,45,642,0,0
+PA003Q11JA,How often do you or someone else in your home do the following things with your child? - Talk to my child about the importance of <completing ISCED 3>,parent questionnaire item,PA003,5683,89.4,5,False,8,23,642,0,0
+PA003Q12JA,How often do you or someone else in your home do the following things with your child? - Talk to my child about any problems he/she may have at school,parent questionnaire item,PA003,5686,89.5,5,False,8,20,642,0,0
+PA003Q13JA,How often do you or someone else in your home do the following things with your child? - Ask my child about how he/she is getting along with other students at school,parent questionnaire item,PA003,5679,89.3,5,False,15,20,642,0,0
+PA003Q14JA,How often do you or someone else in your home do the following things with your child? - Encourage my child to get good <marks>,parent questionnaire item,PA003,5681,89.4,5,False,10,23,642,0,0
+PA003Q15JA,How often do you or someone else in your home do the following things with your child? - Take an interest in what my child is learning at school,parent questionnaire item,PA003,5678,89.3,5,False,9,27,642,0,0
+PA003Q16JA,How often do you or someone else in your home do the following things with your child? - Talk to my child about his/her future education,parent questionnaire item,PA003,5677,89.3,5,False,11,26,642,0,0
+PA003Q17JA,How often do you or someone else in your home do the following things with your child? - Ask my child what he/she did in school that day,parent questionnaire item,PA003,5682,89.4,5,False,7,25,642,0,0
+PA003Q08NA,How often do you or someone else in your home do the following things with your child? - Discuss <science related career> options with my child,parent questionnaire item,PA003,5681,89.4,5,False,4,29,642,0,0
+PA034Q02NA,To what extent do you agree or disagree with the following statements? - Employers generally appreciate strong scientific knowledge and skills among their employees.,parent questionnaire item,PA034,5657,89.0,4,False,2,57,640,0,0
+PA034Q04NA,To what extent do you agree or disagree with the following statements? - It is an advantage in the job market to have good scientific knowledge and skills.,parent questionnaire item,PA034,5662,89.1,4,False,8,46,640,0,0
+PA032Q01TA,Please answer the questions below. - Does anybody in your family (including you) work in a <science-related career>?,parent questionnaire item,PA032,5656,89.0,2,False,2,57,641,0,0
+PA032Q02TA,Please answer the questions below. - Does your child show an interest in working in a <science-related career>?,parent questionnaire item,PA032,5646,88.8,2,False,6,63,641,0,0
+PA032Q03TA,Please answer the questions below. - Do you expect your child will go into a <science-related career>?,parent questionnaire item,PA032,5608,88.2,2,False,10,96,642,0,0
+PA032Q04TA,Please answer the questions below. - Has your child shown interest in studying science after completing <secondary school>?,parent questionnaire item,PA032,5622,88.5,2,False,4,88,642,0,0
+PA032Q05TA,Please answer the questions below. - Do you expect your child will study science after completing <secondary school>?,parent questionnaire item,PA032,5601,88.1,2,False,6,106,643,0,0
+PA033Q02TA,How much do you agree with the following statements? - <Broad science> is important to help us to understand the natural world.,parent questionnaire item,PA033,5662,89.1,4,False,3,51,640,0,0
+PA033Q06TA,How much do you agree with the following statements? - <Broad science> is valuable to society.,parent questionnaire item,PA033,5664,89.1,4,False,3,49,640,0,0
+PA033Q07TA,How much do you agree with the following statements? - <Broad science> is very relevant to me.,parent questionnaire item,PA033,5642,88.8,4,False,5,69,640,0,0
+PA033Q08TA,How much do you agree with the following statements? - I find that <broad science> helps me to understand the things around me.,parent questionnaire item,PA033,5659,89.0,4,False,0,57,640,0,0
+PA033Q09TA,How much do you agree with the following statements? - Advances in <broad science> usually bring social benefits.,parent questionnaire item,PA033,5661,89.1,4,False,4,51,640,0,0
+PA035Q01TA,Do you see the environmental issues below as a serious concern for yourself and/or others? - Air pollution,parent questionnaire item,PA035,5656,89.0,4,False,7,52,641,0,0
+PA035Q02TA,Do you see the environmental issues below as a serious concern for yourself and/or others? - Energy shortages,parent questionnaire item,PA035,5619,88.4,4,False,3,93,641,0,0
+PA035Q03TA,Do you see the environmental issues below as a serious concern for yourself and/or others? - Extinction of plants and animals,parent questionnaire item,PA035,5600,88.1,4,False,5,110,641,0,0
+PA035Q04TA,Do you see the environmental issues below as a serious concern for yourself and/or others? - Clearing of forests for other land use,parent questionnaire item,PA035,5632,88.6,4,False,10,73,641,0,0
+PA035Q05TA,Do you see the environmental issues below as a serious concern for yourself and/or others? - Water shortages,parent questionnaire item,PA035,5636,88.7,4,False,9,70,641,0,0
+PA035Q06TA,Do you see the environmental issues below as a serious concern for yourself and/or others? - Nuclear waste,parent questionnaire item,PA035,5632,88.6,4,False,15,68,641,0,0
+PA035Q07NA,Do you see the environmental issues below as a serious concern for yourself and/or others? - Extreme weather conditions,parent questionnaire item,PA035,5643,88.8,4,False,8,64,641,0,0
+PA035Q12DA,Do you see the environmental issues below as a serious concern for yourself and/or others? - Contact with diseases that can pass from other animals to humans,parent questionnaire item,PA035,5642,88.8,4,False,12,61,641,0,0
+PA035Q09DA,Do you see the environmental issues below as a serious concern for yourself and/or others? - The causes of climate change,parent questionnaire item,PA035,5652,88.9,4,False,4,58,642,0,0
+PA035Q10DA,Do you see the environmental issues below as a serious concern for yourself and/or others? - The effects of climate change,parent questionnaire item,PA035,5650,88.9,4,False,3,61,642,0,0
+PA035Q11DA,Do you see the environmental issues below as a serious concern for yourself and/or others? - Water pollution,parent questionnaire item,PA035,5658,89.0,4,False,7,50,641,0,0
+PA036Q01TA,Do you think problems associated with the environmental aspects below will improve or get worse over the next 20 years? - Air pollution,parent questionnaire item,PA036,5672,89.2,3,False,6,37,641,0,0
+PA036Q03TA,Do you think problems associated with the environmental aspects below will improve or get worse over the next 20 years? - Extinction of plants and animals,parent questionnaire item,PA036,5664,89.1,3,False,6,45,641,0,0
+PA036Q04TA,Do you think problems associated with the environmental aspects below will improve or get worse over the next 20 years? - Clearing of forests for other land use,parent questionnaire item,PA036,5664,89.1,3,False,1,50,641,0,0
+PA036Q05TA,Do you think problems associated with the environmental aspects below will improve or get worse over the next 20 years? - Water shortages,parent questionnaire item,PA036,5665,89.1,3,False,3,47,641,0,0
+PA036Q06TA,Do you think problems associated with the environmental aspects below will improve or get worse over the next 20 years? - Nuclear waste,parent questionnaire item,PA036,5665,89.1,3,False,2,48,641,0,0
+PA008Q01TA,"During <the last academic year>, have you participated in any of the following school-related activities? - Discussed my child’s behaviour with a teacher on my own initiative",parent questionnaire item,PA008,5651,88.9,3,False,5,59,641,0,0
+PA008Q02TA,"During <the last academic year>, have you participated in any of the following school-related activities? - Discussed my child’s behaviour on the initiative of one of his/her teachers",parent questionnaire item,PA008,5638,88.7,3,False,6,71,641,0,0
+PA008Q03TA,"During <the last academic year>, have you participated in any of the following school-related activities? - Discussed my child’s progress with a teacher on my own initiative",parent questionnaire item,PA008,5630,88.6,3,False,7,78,641,0,0
+PA008Q04TA,"During <the last academic year>, have you participated in any of the following school-related activities? - Discussed my child’s progress on the initiative of one of their teachers",parent questionnaire item,PA008,5620,88.4,3,False,2,93,641,0,0
+PA008Q05TA,"During <the last academic year>, have you participated in any of the following school-related activities? - Participated in local school government, e.g. parent council or school management committee",parent questionnaire item,PA008,5650,88.9,3,False,5,59,642,0,0
+PA008Q06NA,"During <the last academic year>, have you participated in any of the following school-related activities? - Volunteered in physical or extra-curricular activities (e.g. building maintenance, carpentry, gardening or yard work, school play, sports, field tri",parent questionnaire item,PA008,5652,88.9,3,False,11,51,642,0,0
+PA008Q07NA,"During <the last academic year>, have you participated in any of the following school-related activities? - Volunteered to support school activities (volunteered in the school library, media centre, or canteen, assisted a teacher, appeared as a guest speak",parent questionnaire item,PA008,5660,89.0,3,False,4,50,642,0,0
+PA008Q09NA,"During <the last academic year>, have you participated in any of the following school-related activities? - Talked about how to support learning at home and homework with my child’s teachers",parent questionnaire item,PA008,5657,89.0,3,False,5,53,641,0,0
+PA008Q10NA,"During <the last academic year>, have you participated in any of the following school-related activities? - Exchanged ideas on parenting, family support, or the child’s development with my child’s teachers",parent questionnaire item,PA008,5656,89.0,3,False,4,55,641,0,0
+PA008Q11DA,"During <the last academic year>, have you participated in any of the following school-related activities? - Shared my own knowledge with students and/or teachers",parent questionnaire item,PA008,5646,88.8,3,False,8,60,642,0,0
+PA008Q12DA,"During <the last academic year>, have you participated in any of the following school-related activities? - Exchanged information on how to use <digital resources> in school and at home with my child’s teachers",parent questionnaire item,PA008,5652,88.9,3,False,4,58,642,0,0
+PA009Q01NA,"During <the last academic year>, has your participation in activities at your child’s school been hindered by any of the following issues? - The meeting times were inconvenient.",parent questionnaire item,PA009,5641,88.8,2,False,1,70,644,0,0
+PA009Q02NA,"During <the last academic year>, has your participation in activities at your child’s school been hindered by any of the following issues? - I was not able to get off from work.",parent questionnaire item,PA009,5636,88.7,2,False,3,71,646,0,0
+PA009Q03NA,"During <the last academic year>, has your participation in activities at your child’s school been hindered by any of the following issues? - I had no one to take care of my child/ children.",parent questionnaire item,PA009,5631,88.6,2,False,1,79,645,0,0
+PA009Q04NA,"During <the last academic year>, has your participation in activities at your child’s school been hindered by any of the following issues? - The way to school is unsafe.",parent questionnaire item,PA009,5638,88.7,2,False,2,70,646,0,0
+PA009Q05NA,"During <the last academic year>, has your participation in activities at your child’s school been hindered by any of the following issues? - I had problems with transportation.",parent questionnaire item,PA009,5640,88.7,2,False,0,71,645,0,0
+PA009Q06NA,"During <the last academic year>, has your participation in activities at your child’s school been hindered by any of the following issues? - I felt unwelcome at my child’s school.",parent questionnaire item,PA009,5638,88.7,2,False,2,70,646,0,0
+PA009Q07NA,"During <the last academic year>, has your participation in activities at your child’s school been hindered by any of the following issues? - I feel generally awkward in a school.",parent questionnaire item,PA009,5634,88.6,2,False,0,77,645,0,0
+PA009Q08NA,"During <the last academic year>, has your participation in activities at your child’s school been hindered by any of the following issues? - My <language skills> were not sufficient.",parent questionnaire item,PA009,5639,88.7,2,False,1,71,645,0,0
+PA009Q09NA,"During <the last academic year>, has your participation in activities at your child’s school been hindered by any of the following issues? - I think participation is not relevant for my child’s development.",parent questionnaire item,PA009,5611,88.3,2,False,2,98,645,0,0
+PA009Q10NA,"During <the last academic year>, has your participation in activities at your child’s school been hindered by any of the following issues? - I do not know how I could participate in school activities.",parent questionnaire item,PA009,5631,88.6,2,False,1,79,645,0,0
+PA009Q11NA,"During <the last academic year>, has your participation in activities at your child’s school been hindered by any of the following issues? - My child does not want me to participate.",parent questionnaire item,PA009,5623,88.5,2,False,2,86,645,0,0
+PA009Q12DA,"During <the last academic year>, has your participation in activities at your child’s school been hindered by any of the following issues? - I believed the school was unsafe.",parent questionnaire item,PA009,5633,88.6,2,False,1,76,646,0,0
+PA009Q13DA,"During <the last academic year>, has your participation in activities at your child’s school been hindered by any of the following issues? - I could not go to the school because of the COVID-19 pandemic.",parent questionnaire item,PA009,5624,88.5,2,False,1,85,646,0,0
+PA007Q01TA,How much do you agree or disagree with the following statements? - Most of my child’s school teachers seem competent and dedicated.,parent questionnaire item,PA007,5667,89.2,4,False,4,44,641,0,0
+PA007Q02TA,How much do you agree or disagree with the following statements? - Standards of achievement are high in my child’s school.,parent questionnaire item,PA007,5647,88.8,4,False,6,62,641,0,0
+PA007Q23DA,How much do you agree or disagree with the following statements? - I am happy with the content taught at my child’s school.,parent questionnaire item,PA007,5652,88.9,4,False,3,60,641,0,0
+PA007Q16DA,How much do you agree or disagree with the following statements? - I am happy with the instructional methods used in my child’s school.,parent questionnaire item,PA007,5635,88.7,4,False,4,76,641,0,0
+PA007Q04TA,How much do you agree or disagree with the following statements? - I am satisfied with the disciplinary atmosphere in my child’s school.,parent questionnaire item,PA007,5656,89.0,4,False,6,53,641,0,0
+PA007Q05TA,How much do you agree or disagree with the following statements? - My child’s progress is carefully monitored by the school.,parent questionnaire item,PA007,5643,88.8,4,False,9,63,641,0,0
+PA007Q06TA,How much do you agree or disagree with the following statements? - My child’s school provides regular and useful information on my child’s progress.,parent questionnaire item,PA007,5653,88.9,4,False,10,52,641,0,0
+PA007Q07TA,How much do you agree or disagree with the following statements? - My child’s school does a good job in educating students.,parent questionnaire item,PA007,5644,88.8,4,False,7,64,641,0,0
+PA007Q09NA,How much do you agree or disagree with the following statements? - My child’s school provides an inviting atmosphere for parents to get involved.,parent questionnaire item,PA007,5636,88.7,4,False,3,76,641,0,0
+PA007Q11NA,How much do you agree or disagree with the following statements? - My child’s school provides effective communication between the school and families.,parent questionnaire item,PA007,5655,89.0,4,False,3,57,641,0,0
+PA007Q12NA,How much do you agree or disagree with the following statements? - My child’s school involves parents in the school’s decision-making process.,parent questionnaire item,PA007,5620,88.4,4,False,3,91,642,0,0
+PA007Q13NA,"How much do you agree or disagree with the following statements? - My child’s school offers parent education (e.g. <courses on family literacy>) or family support programmes (e.g. <to assist with health, nutrition>).",parent questionnaire item,PA007,5584,87.9,4,False,4,126,642,0,0
+PA007Q14NA,How much do you agree or disagree with the following statements? - My child’s school informs families about how to help students with homework and other school-related activities.,parent questionnaire item,PA007,5651,88.9,4,False,4,60,641,0,0
+PA007Q15NA,How much do you agree or disagree with the following statements? - My child’s school cooperates with <community services> to strengthen school programmes and student development.,parent questionnaire item,PA007,5521,86.9,4,False,4,189,642,0,0
+PA007Q17DA,How much do you agree or disagree with the following statements? - My child’s school provides <school science> achievement data directly to parents or guardians.,parent questionnaire item,PA007,5533,87.1,4,False,7,172,644,0,0
+PA007Q18DA,How much do you agree or disagree with the following statements? - Results from <social and emotional skills> assessments are provided directly to parents or guardians.,parent questionnaire item,PA007,5539,87.1,4,False,8,167,642,0,0
+PA007Q19DA,How much do you agree or disagree with the following statements? - My child's school uses the results from <standardised tests> to inform parents or guardians about their child's progress.,parent questionnaire item,PA007,5609,88.2,4,False,10,95,642,0,0
+PA007Q20DA,How much do you agree or disagree with the following statements? - My child's school uses the results from teacher-developed tests to inform parents or guardians about their child's progress.,parent questionnaire item,PA007,5589,87.9,4,False,5,121,641,0,0
+PA007Q21DA,"How much do you agree or disagree with the following statements? - In my child’s school, <digital reources> are used well to support the students’ learning.",parent questionnaire item,PA007,5620,88.4,4,False,1,94,641,0,0
+PA007Q22DA,"How much do you agree or disagree with the following statements? - In my child’s school, <digital resources> are used well to communicate with parents or guardians.",parent questionnaire item,PA007,5637,88.7,4,False,3,75,641,0,0
+PA006Q01TA,How important are the following reasons for choosing a school for your child? - The school is at a short distance to home.,parent questionnaire item,PA006,5629,88.6,4,False,4,81,642,0,0
+PA006Q02TA,How important are the following reasons for choosing a school for your child? - The school has a good reputation.,parent questionnaire item,PA006,5639,88.7,4,False,3,72,642,0,0
+PA006Q03TA,How important are the following reasons for choosing a school for your child? - The school offers particular courses or school subjects.,parent questionnaire item,PA006,5612,88.3,4,False,3,99,642,0,0
+PA006Q04TA,How important are the following reasons for choosing a school for your child? - The school adheres to a particular <religious philosophy>.,parent questionnaire item,PA006,5627,88.5,4,False,8,79,642,0,0
+PA006Q05TA,"How important are the following reasons for choosing a school for your child? - The school has a particular approach to <pedagogy/didactics, e.g. example>.",parent questionnaire item,PA006,5620,88.4,4,False,3,91,642,0,0
+PA006Q06TA,How important are the following reasons for choosing a school for your child? - Other family members attended the school.,parent questionnaire item,PA006,5634,88.6,4,False,7,72,643,0,0
+PA006Q15DA,How important are the following reasons for choosing a school for your child? - The children of friends or other people we trust attended the school.,parent questionnaire item,PA006,5632,88.6,4,False,4,78,642,0,0
+PA006Q07TA,"How important are the following reasons for choosing a school for your child? - Expenses are low (e.g. tuition, books, room and board).",parent questionnaire item,PA006,5631,88.6,4,False,7,75,643,0,0
+PA006Q08TA,"How important are the following reasons for choosing a school for your child? - The school has financial aid available, such as a school loan, scholarship, or grant.",parent questionnaire item,PA006,5580,87.8,4,False,5,125,646,0,0
+PA006Q09TA,How important are the following reasons for choosing a school for your child? - The school has an active and pleasant school climate.,parent questionnaire item,PA006,5622,88.5,4,False,4,88,642,0,0
+PA006Q10TA,How important are the following reasons for choosing a school for your child? - The academic achievements of students in the school are high.,parent questionnaire item,PA006,5631,88.6,4,False,0,83,642,0,0
+PA006Q11TA,How important are the following reasons for choosing a school for your child? - There is a safe school environment.,parent questionnaire item,PA006,5629,88.6,4,False,7,78,642,0,0
+PA006Q12HA,How important are the following reasons for choosing a school for your child? - The school has an international student body.,parent questionnaire item,PA006,5633,88.6,4,False,3,78,642,0,0
+PA006Q13HA,How important are the following reasons for choosing a school for your child? - The school offers exchange programmes with schools in other countries.,parent questionnaire item,PA006,5623,88.5,4,False,2,89,642,0,0
+PA006Q14HA,How important are the following reasons for choosing a school for your child? - The school has a focus on foreign language instruction.,parent questionnaire item,PA006,5626,88.5,4,False,1,87,642,0,0
+PA006Q16DA,How important are the following reasons for choosing a school for your child? - The school has a focus on digital technologies.,parent questionnaire item,PA006,5623,88.5,4,False,2,89,642,0,0
+PA006Q17DA,How important are the following reasons for choosing a school for your child? - The school has innovative practices using <digital resources>.,parent questionnaire item,PA006,5622,88.5,4,False,1,91,642,0,0
+PA039Q01TA,In what country were the following people in the child’s family born? - Mother,parent questionnaire item,PA039,5654,89.0,2,False,62,0,640,0,0
+PA039Q02TA,In what country were the following people in the child’s family born? - Father,parent questionnaire item,PA039,5613,88.3,2,False,103,0,640,0,0
+PA039Q03TA,In what country were the following people in the child’s family born? - Maternal Grand-mother,parent questionnaire item,PA039,5520,86.8,2,False,196,0,640,0,0
+PA039Q04TA,In what country were the following people in the child’s family born? - Maternal Grand-father,parent questionnaire item,PA039,5518,86.8,2,False,198,0,640,0,0
+PA039Q05TA,In what country were the following people in the child’s family born? - Paternal Grand-mother,parent questionnaire item,PA039,5508,86.7,2,False,208,0,640,0,0
+PA039Q06TA,In what country were the following people in the child’s family born? - Paternal Grand-father,parent questionnaire item,PA039,5511,86.7,2,False,205,0,640,0,0
+PA166Q01HA,"How many languages, including the language(s) you speak at home, do you speak well enough to converse with others?",parent questionnaire item,PA166,5664,89.1,4,False,6,46,640,0,0
+PA183Q01JA,Which qualification do you expect your child to complete? - <ISCED level 2>,parent questionnaire item,PA183,5192,81.7,3,False,11,510,643,0,0
+PA183Q02JA,Which qualification do you expect your child to complete? - <ISCED level 3.3>,parent questionnaire item,PA183,4403,69.3,3,False,36,1274,643,0,0
+PA183Q03JA,Which qualification do you expect your child to complete? - <ISCED level 3.4>,parent questionnaire item,PA183,5129,80.7,3,False,16,568,643,0,0
+PA183Q04JA,Which qualification do you expect your child to complete? - <ISCED level 4>,parent questionnaire item,PA183,4682,73.7,3,False,12,1019,643,0,0
+PA183Q05JA,Which qualification do you expect your child to complete? - <ISCED level 5>,parent questionnaire item,PA183,4753,74.8,3,False,23,937,643,0,0
+PA183Q06JA,Which qualification do you expect your child to complete? - <ISCED level 6>,parent questionnaire item,PA183,5213,82.0,3,False,9,491,643,0,0
+PA183Q07JA,Which qualification do you expect your child to complete? - <ISCED level 7>,parent questionnaire item,PA183,4924,77.5,3,False,14,775,643,0,0
+PA183Q08JA,Which qualification do you expect your child to complete? - <ISCED level 8>,parent questionnaire item,PA183,4633,72.9,3,False,11,1069,643,0,0
+PA401Q01DA,To what extent do you agree or disagree with the following statements? - When my child does well I tell them they worked hard.,parent questionnaire item,PA401,5660,89.0,4,False,4,50,642,0,0
+PA401Q02DA,"To what extent do you agree or disagree with the following statements? - If my child does well, I tell them how smart they are.",parent questionnaire item,PA401,5645,88.8,4,False,1,68,642,0,0
+PA401Q03DA,"To what extent do you agree or disagree with the following statements? - Even if my child does poorly in a subject, I would still believe in and respect my child.",parent questionnaire item,PA401,5658,89.0,4,False,5,51,642,0,0
+PA401Q04DA,"To what extent do you agree or disagree with the following statements? - If my child did well, I would be proud of how hard they tried.",parent questionnaire item,PA401,5659,89.0,4,False,5,50,642,0,0
+PA401Q05DA,"To what extent do you agree or disagree with the following statements? - If my child did poorly, I would help them understand what they could do differently to succeed.",parent questionnaire item,PA401,5663,89.1,4,False,2,49,642,0,0
+PA401Q06DA,"To what extent do you agree or disagree with the following statements? - If my child does poorly, it means they didn’t try enough.",parent questionnaire item,PA401,5639,88.7,4,False,13,62,642,0,0
+PA018Q01NA,Did your child regularly attend an arrangement with one of the following main purposes prior to <grade 1 in ISCED 1>? - Supervision and care (e.g. <national examples>),parent questionnaire item,PA018,5435,85.5,2,False,21,257,643,0,0
+PA018Q02NA,Did your child regularly attend an arrangement with one of the following main purposes prior to <grade 1 in ISCED 1>? - Early childhood educational development (e.g. <national examples>),parent questionnaire item,PA018,0,0.0,0,False,0,0,6356,0,0
+PA018Q03NA,Did your child regularly attend an arrangement with one of the following main purposes prior to <grade 1 in ISCED 1>? - Pre-primary education (e.g. <national examples>),parent questionnaire item,PA018,5560,87.5,2,False,6,147,643,0,0
+PA177Q01HA,At what ages did your child attend an <early childhood education and care arrangement> prior to <grade 1 in ISCED 1>? - Up to age 1,parent questionnaire item,PA177,5575,87.7,2,False,5,121,655,0,0
+PA177Q02HA,At what ages did your child attend an <early childhood education and care arrangement> prior to <grade 1 in ISCED 1>? - Age 1,parent questionnaire item,PA177,5571,87.6,2,False,8,122,655,0,0
+PA177Q03HA,At what ages did your child attend an <early childhood education and care arrangement> prior to <grade 1 in ISCED 1>? - Age 2,parent questionnaire item,PA177,5573,87.7,2,False,6,122,655,0,0
+PA177Q04HA,At what ages did your child attend an <early childhood education and care arrangement> prior to <grade 1 in ISCED 1>? - Age 3,parent questionnaire item,PA177,5571,87.6,2,False,8,122,655,0,0
+PA177Q05HA,At what ages did your child attend an <early childhood education and care arrangement> prior to <grade 1 in ISCED 1>? - Age 4,parent questionnaire item,PA177,5570,87.6,2,False,9,122,655,0,0
+PA177Q06HA,At what ages did your child attend an <early childhood education and care arrangement> prior to <grade 1 in ISCED 1>? - Age 5,parent questionnaire item,PA177,5568,87.6,2,False,10,123,655,0,0
+PA177Q07HA,At what ages did your child attend an <early childhood education and care arrangement> prior to <grade 1 in ISCED 1>? - Age 6,parent questionnaire item,PA177,5569,87.6,2,False,8,124,655,0,0
+PA177Q08HA,At what ages did your child attend an <early childhood education and care arrangement> prior to <grade 1 in ISCED 1>? - Age 7,parent questionnaire item,PA177,5567,87.6,2,False,9,125,655,0,0
+PA180Q01HA,What was the most important reason why your child attended an <early childhood education and care arrangement>?,parent questionnaire item,PA180,5145,80.9,4,False,426,126,659,0,0
+PA182Q01HA,How many hours per week did your child attend an <early childhood education and care arrangement> at the age of three years?,parent questionnaire item,PA182,5573,87.7,7,False,14,113,656,0,0
+PA175Q01HA,Did your child attend the following additional instructions during <ISCED 1>? - <Enrichment lessons> in <test language>,parent questionnaire item,PA175,5361,84.3,2,False,4,344,647,0,0
+PA175Q02HA,Did your child attend the following additional instructions during <ISCED 1>? - <Remedial lessons> in <test language>,parent questionnaire item,PA175,5505,86.6,2,False,10,194,647,0,0
+PA175Q03JA,Did your child attend the following additional instructions during <ISCED 1>? - <Enrichment lessons> in mathematics,parent questionnaire item,PA175,5326,83.8,2,False,8,375,647,0,0
+PA175Q04JA,Did your child attend the following additional instructions during <ISCED 1>? - <Remedial lessons> in mathematics,parent questionnaire item,PA175,5442,85.6,2,False,4,263,647,0,0
+PA175Q05DA,Did your child attend the following additional instructions during <ISCED 1>? - <Enrichment lessons> in science,parent questionnaire item,PA175,5302,83.4,2,False,2,405,647,0,0
+PA175Q06DA,Did your child attend the following additional instructions during <ISCED 1>? - <Remedial lessons> in science,parent questionnaire item,PA175,5318,83.7,2,False,3,388,647,0,0
+PA190Q01DA,"Including yourself, how many parents or guardians take care of your child and provide money or resources?",parent questionnaire item,PA190,5651,88.9,3,False,5,58,642,0,0
+PA194Q01JA,How many <digital devices> with screens are there in your home?,parent questionnaire item,PA194,5673,89.3,8,False,3,40,640,0,0
+PA041Q01TA,"In the last twelve months, about how much have you paid to educational providers for services?",parent questionnaire item,PA041,5614,88.3,6,False,7,93,642,0,0
+PA042Q01TA,What is your annual household income?,parent questionnaire item,PA042,0,0.0,0,False,0,0,6356,0,0
+PA201Q01DA,Think about how your child uses <digital resources> outside of school. How much do you agree or disagree with the following statements. - My child turns off notifications from social networks and apps on his/her <digital devices> when he/she goes to sleep.,parent questionnaire item,PA201,5662,89.1,5,False,4,49,641,0,0
+PA201Q02DA,Think about how your child uses <digital resources> outside of school. How much do you agree or disagree with the following statements. - My child feels nervous/anxious when he/she doesn’t have his/her <digital device> nearby.,parent questionnaire item,PA201,5655,89.0,5,False,7,53,641,0,0
+PA201Q03DA,Think about how your child uses <digital resources> outside of school. How much do you agree or disagree with the following statements. - My child uses <digital resources> for learning activities outside of school.,parent questionnaire item,PA201,5652,88.9,5,False,4,59,641,0,0
+PA201Q05DA,Think about how your child uses <digital resources> outside of school. How much do you agree or disagree with the following statements. - My child spends too much time playing videogames.,parent questionnaire item,PA201,5660,89.0,5,False,4,51,641,0,0
+PA201Q06DA,Think about how your child uses <digital resources> outside of school. How much do you agree or disagree with the following statements. - My child spends too much time on social media.,parent questionnaire item,PA201,5658,89.0,5,False,8,49,641,0,0
+PA202Q01DA,Do the following statements apply to you? - I define rules about how long or when my child is allowed to use <digital resources>.,parent questionnaire item,PA202,5641,88.8,2,False,4,70,641,0,0
+PA202Q02DA,Do the following statements apply to you? - I monitor what my child does when using <digital resources>.,parent questionnaire item,PA202,5646,88.8,2,False,3,66,641,0,0
+PA202Q03DA,Do the following statements apply to you? - I set up filters to prevent my child from accessing inappropriate content online.,parent questionnaire item,PA202,5622,88.5,2,False,2,91,641,0,0
+PA202Q04DA,Do the following statements apply to you? - My child can use <digital resources> without any restriction.,parent questionnaire item,PA202,5634,88.6,2,False,2,79,641,0,0
+PA202Q05DA,Do the following statements apply to you? - I talk to my child about what he/she does on the internet.,parent questionnaire item,PA202,5650,88.9,2,False,1,64,641,0,0
+PA202Q06DA,Do the following statements apply to you? - I encourage my child to explore and learn things on the Internet.,parent questionnaire item,PA202,5626,88.5,2,False,7,82,641,0,0
+PA203Q01DA,To what extent do you agree or disagree with the following statements? - Parents should use <digital resources> to communicate with their child's teachers and school.,parent questionnaire item,PA203,5641,88.8,4,False,7,68,640,0,0
+PA203Q02DA,To what extent do you agree or disagree with the following statements? - Schools should allow parents to track the progress of their children at school using <digital resources>.,parent questionnaire item,PA203,5651,88.9,4,False,3,62,640,0,0
+PA203Q03DA,To what extent do you agree or disagree with the following statements? - Schools should put a strong focus on teaching programming and computer science.,parent questionnaire item,PA203,5634,88.6,4,False,2,80,640,0,0
+PA203Q04DA,To what extent do you agree or disagree with the following statements? - Schools should put a strong focus on teaching students how to assess the quality of information online.,parent questionnaire item,PA203,5654,89.0,4,False,1,61,640,0,0
+PA203Q05DA,To what extent do you agree or disagree with the following statements? - Schools should put a strong focus on teaching students how to use <digital resources> safely and ethically.,parent questionnaire item,PA203,5655,89.0,4,False,3,58,640,0,0
+PA204Q01DA,To what extent do you agree or disagree with the following statements about your child? - My child is curious to learn new things on his/her school subjects.,parent questionnaire item,PA204,5646,88.8,4,False,4,65,641,0,0
+PA204Q02DA,To what extent do you agree or disagree with the following statements about your child? - My child is good at learning new things on his/her own.,parent questionnaire item,PA204,5649,88.9,4,False,4,62,641,0,0
+PA204Q03DA,To what extent do you agree or disagree with the following statements about your child? - My child asks questions whenever he/she does not understand something.,parent questionnaire item,PA204,5639,88.7,4,False,5,71,641,0,0
+PA204Q04DA,"To what extent do you agree or disagree with the following statements about your child? - My child is good at managing his/her emotions when learning (e.g., frustration, anxiety, boredom).",parent questionnaire item,PA204,5653,88.9,4,False,3,59,641,0,0
+PA204Q07DA,To what extent do you agree or disagree with the following statements about your child? - My child tries to find solutions to school assignments on his/her own before asking for help.,parent questionnaire item,PA204,5657,89.0,4,False,2,56,641,0,0
+PA204Q08DA,To what extent do you agree or disagree with the following statements about your child? - My child welcomes comments from me on his/her work.,parent questionnaire item,PA204,5641,88.8,4,False,12,62,641,0,0
+PA204Q09DA,To what extent do you agree or disagree with the following statements about your child? - My child is attentive to the feedback he/she receives from teachers.,parent questionnaire item,PA204,5638,88.7,4,False,10,67,641,0,0
+PA205Q01DA,To what extent are you able to do the following tasks using <digital resources>? - Search for and find relevant information online,parent questionnaire item,PA205,5648,88.9,5,False,3,65,640,0,0
+PA205Q02DA,To what extent are you able to do the following tasks using <digital resources>? - Assess the quality of information you find online,parent questionnaire item,PA205,5624,88.5,5,False,0,92,640,0,0
+PA205Q03DA,"To what extent are you able to do the following tasks using <digital resources>? - Write or edit text for a formal document such as a CV (e.g. using <Google® Docs™>, <Microsoft® Word>)",parent questionnaire item,PA205,5636,88.7,5,False,5,75,640,0,0
+PA205Q04DA,"To what extent are you able to do the following tasks using <digital resources>? - Create a multi-media presentation (with sound, pictures, or video)",parent questionnaire item,PA205,5640,88.7,5,False,5,71,640,0,0
+PA205Q05DA,"To what extent are you able to do the following tasks using <digital resources>? - Create or edit videos (e.g. <iMovie, Final Cut Pro, InShot>)",parent questionnaire item,PA205,5635,88.7,5,False,8,73,640,0,0
+PA205Q06DA,"To what extent are you able to do the following tasks using <digital resources>? - Create or edit music (e.g. <Audacity, GarageBand>)",parent questionnaire item,PA205,5625,88.5,5,False,8,83,640,0,0
+PA205Q07DA,"To what extent are you able to do the following tasks using <digital resources>? - Create a computer program (e.g., in <Scratch>, <Python>, <Java>)",parent questionnaire item,PA205,5638,88.7,5,False,6,72,640,0,0
+PA205Q08DA,"To what extent are you able to do the following tasks using <digital resources>? - Collect and record data (e.g., using data loggers, <Microsoft® Access™>, <Google® Form>, <Excel>)",parent questionnaire item,PA205,5641,88.8,5,False,3,72,640,0,0
+PA205Q09DA,To what extent are you able to do the following tasks using <digital resources>? - Build or edit a webpage (e.g. using <WordPress>),parent questionnaire item,PA205,5640,88.7,5,False,4,72,640,0,0
+PA205Q10DA,"To what extent are you able to do the following tasks using <digital resources>? - Create shared documents for collaboration with others (e.g. using <Google® Docs™, Dropbox>)",parent questionnaire item,PA205,5633,88.6,5,False,5,78,640,0,0
+PA205Q11DA,To what extent are you able to do the following tasks using <digital resources>? - Use drawing or graphic software and applications,parent questionnaire item,PA205,5628,88.5,5,False,2,86,640,0,0
+PA205Q12DA,To what extent are you able to do the following tasks using <digital resources>? - Explain how my personal data are being collected and shared by any particular app or website,parent questionnaire item,PA205,5632,88.6,5,False,2,82,640,0,0
+PA205Q13DA,"To what extent are you able to do the following tasks using <digital resources>? - Assess the quality of information generated by Artificial Intelligence chatbots (e.g. <ChatGPT>, <Google Bard>)",parent questionnaire item,PA205,5623,88.5,5,False,4,89,640,0,0
+EFFORT1,How much effort did you put into this test? (after cognitive assessment),ID / admin,,6218,97.8,10,False,0,0,138,0,0
+EFFORT2,How much effort would you have invested? (after cognitive assessment),ID / admin,,6177,97.2,10,False,0,0,179,0,0
+HOMEPOS,Home possessions (WLE),derived variable / index,,6290,99.0,6237,True,0,23,43,0,0
+ICTRES,ICT resources (WLE),derived variable / index,,0,0.0,0,True,0,0,6356,0,0
+BELONG,Sense of belonging (WLE),derived variable / index,,6232,98.0,922,True,0,81,43,0,0
+BULLIED,Student reports on being bullied (WLE),derived variable / index,,6230,98.0,359,True,0,83,43,0,0
+FEELSAFE,Student reports on feeling safe (WLE),derived variable / index,,6257,98.4,132,True,0,56,43,0,0
+DISCLISCI,Disciplinary climate in school science (WLE),derived variable / index,,6168,97.0,998,True,0,145,43,0,0
+TEACHSUP,Teacher support in science classes (WLE),derived variable / index,,6164,97.0,513,True,0,149,43,0,0
+COGACSC,Cognitive activation in science classes (WLE),derived variable / index,,6085,95.7,1586,True,0,228,43,0,0
+SCIECOLLR,Science collaborative reasoning (WLE),derived variable / index,,6083,95.7,571,True,0,230,43,0,0
+JOYSCIE,Students' enjoyment of science (WLE),derived variable / index,,6160,96.9,139,True,0,153,43,0,0
+EFFSCIE,Science self-efficacy (WLE),derived variable / index,,6146,96.7,1215,True,0,167,43,0,0
+STBELSCIE,Students' beliefs about the nature of science (WLE),derived variable / index,,6120,96.3,428,True,0,193,43,0,0
+OPENVLRN,Opportunities for environmental learning in class (WLE),derived variable / index,,6122,96.3,220,True,0,191,43,0,0
+ENVAPART,Students' participation in environment-related activities (WLE),derived variable / index,,6157,96.9,449,True,0,156,43,0,0
+COLLENEFF,Collective environmental efficacy (WLE),derived variable / index,,6155,96.8,197,True,0,158,43,0,0
+ENVCAPCH,Students' beliefs in their capacity to generate environmental change (WLE),derived variable / index,,6143,96.6,210,True,0,170,43,0,0
+ENVAWARE,Students' environmental awareness (WLE),derived variable / index,,6166,97.0,1026,True,0,147,43,0,0
+AIUSESCH,Students' AI use at school (WLE),derived variable / index,,6070,95.5,466,True,0,243,43,0,0
+FAMSUP,Students' perceptions of family support (WLE),derived variable / index,,6108,96.1,1151,True,0,205,43,0,0
+ENGSCIPR,Students' engagement with science practices (WLE),derived variable / index,,5816,91.5,977,True,0,497,43,0,0
+PERSEV,Students' perseverance (WLE),derived variable / index,,5993,94.3,403,True,0,320,43,0,0
+CURIO,Students' curiousity (WLE),derived variable / index,,5983,94.1,299,True,0,330,43,0,0
+ENPROBS,Enjoyment of problem-solving (WLE),derived variable / index,,5968,93.9,200,True,0,345,43,0,0
+COGABIL,Cognitive adaptability (WLE),derived variable / index,,5924,93.2,423,True,0,389,43,0,0
+GOALSET,Goal setting (WLE),derived variable / index,,5872,92.4,265,True,0,441,43,0,0
+SELFREG,Self-regulation (WLE),derived variable / index,,5895,92.7,222,True,0,418,43,0,0
+ICTSCH,ICT availability at school (WLE),derived variable / index,,6010,94.6,409,True,0,279,67,0,0
+ICTHOME,ICT availability outside school (WLE),derived variable / index,,5910,93.0,284,True,0,379,67,0,0
+ICTQUAL,Quality of access to ICT (WLE),derived variable / index,,5910,93.0,1322,True,0,379,67,0,0
+ICTFEED,Support or feedback via ICT (WLE),derived variable / index,,5835,91.8,480,True,0,454,67,0,0
+ICTOUT,Use of ICT for school activities outside of the classroom (WLE),derived variable / index,,5836,91.8,4140,True,0,453,67,0,0
+ICTWKDY,Frequency of ICT activity – Weekday (WLE),derived variable / index,,5838,91.9,2985,True,0,451,67,0,0
+ICTWKEND,Frequency of ICT activity – Weekend (WLE),derived variable / index,,5701,89.7,2951,True,0,588,67,0,0
+ICTREG,Views of regulated ICT use in school (WLE),derived variable / index,,5814,91.5,1310,True,0,475,67,0,0
+ICTINFO,Students’ practices regarding online information (WLE),derived variable / index,,5720,90.0,975,True,0,569,67,0,0
+DIGINTLRN,Interest in learing about digital resources (WLE),derived variable / index,,5735,90.2,492,True,0,554,67,0,0
+INTICT,Interest in ICT (WLE),derived variable / index,,5724,90.1,746,True,0,565,67,0,0
+SOIAICT,ICT as a topic in social interaction (WLE),derived variable / index,,5754,90.5,585,True,0,535,67,0,0
+PRESUPP,Child’s past science activities (WLE),derived variable / index,,5680,89.4,4951,True,0,36,640,0,0
+FSCISUP,Family support for science learning (WLE),derived variable / index,,5685,89.4,506,True,0,31,640,0,0
+FGENSUP,Family support for general learning (WLE),derived variable / index,,5698,89.6,2022,True,0,18,640,0,0
+PQSCAR,Science-related career (WLE),derived variable / index,,5644,88.8,58,True,0,72,640,0,0
+PQGENSCI,Parents' views on broad science (WLE),derived variable / index,,5669,89.2,190,True,0,47,640,0,0
+PQENPERC,Parents concerns regarding environmental topics  (WLE),derived variable / index,,5667,89.2,2001,True,0,49,640,0,0
+PQENVOPT,Parents’ view on future environmental topics (WLE),derived variable / index,,5674,89.3,262,True,0,42,640,0,0
+PARINVOL,Parental involvement (WLE),derived variable / index,,5664,89.1,1023,True,0,52,640,0,0
+PQSCHOOL,Parents' views of school quality (WLE),derived variable / index,,5676,89.3,934,True,0,40,640,0,0
+PQFEED,Positive parental feedback (WLE),derived variable / index,,5668,89.2,249,True,0,48,640,0,0
+PVDRSCUSE,Parental views of digital resource use at school (WLE),derived variable / index,,5661,89.1,308,True,0,55,640,0,0
+PQSELFREG,Parents'perceptions of students' self-regulated learning skills (WLE),derived variable / index,,5663,89.1,1115,True,0,53,640,0,0
+PQDIGEFF,Parents' digital self-efficacy (WLE),derived variable / index,,5651,88.9,4487,True,0,65,640,0,0
+ESCS,"Economic, Social and Cultural Status Index",derived variable / index,,6162,96.9,6162,False,0,0,194,0,0
+BP1MJ,Parent/guardian 1's occupational status (ISEI),derived variable / index,,5624,88.5,308,False,0,613,119,0,0
+BP2MJ,Parent/guardian 2's occupational status (ISEI),derived variable / index,,4864,76.5,315,False,0,935,557,0,0
+BSMJ,Expected occupation status (ISEI),derived variable / index,,4866,76.6,198,False,44,1390,56,0,0
+BICT_P1,Parent/guardian 1 born in country of test,derived variable / index,,6144,96.7,2,False,0,96,43,0,73
+BICT_P2,Parent/guardian 2 born in country of test,derived variable / index,,5723,90.0,2,False,0,85,43,0,505
+BICT_S,Student born in country of test,derived variable / index,,6117,96.2,2,False,0,123,43,0,73
+EXERPRAC,Excersice or practise sport before or after school,derived variable / index,,6194,97.5,11,False,0,119,43,0,0
+EXPECEDU,Highest expected educational level,derived variable / index,,6009,94.5,9,False,0,304,43,0,0
+HISCED,Highest educational level of parent(s)/guardian(s),derived variable / index,,5886,92.6,9,False,0,427,43,0,0
+HISEI,Highest parental occupational status (ISEI),derived variable / index,,5885,92.6,292,False,0,354,117,0,0
+ICTAVHOME,Availability and usage of ICT outside school,derived variable / index,,5936,93.4,11,False,0,353,67,0,0
+ICTAVSCH,Availability and usage of ICT at school,derived variable / index,,6046,95.1,11,False,0,243,67,0,0
+ICTDISTR,Distress from online content and cyberbullying,derived variable / index,,4617,72.6,20,False,0,1672,67,0,0
+IMMIG,Student immigration status,derived variable / index,,6151,96.8,3,False,0,89,43,0,73
+LANGN,Language spoken at home,derived variable / index,,6279,98.8,3,False,0,34,43,0,0
+OCOD3,Expected occupation ISCO code,ID / admin,,6356,100.0,274,False,0,0,0,0,0
+OCOP1,Parent 1 occupational ISCO code (2-digits),derived variable / index,,6356,100.0,48,False,0,0,0,0,0
+OCOP2,Parent 2 occupational ISCO code (2-digits),derived variable / index,,6356,100.0,48,False,0,0,0,0,0
+P1ISCED,Parent/guardian 1 level of education,derived variable / index,,5788,91.1,9,False,163,289,43,0,73
+P2ISCED,Parent/guardian 2's level of education,derived variable / index,,5284,83.1,9,False,175,349,43,0,505
+PAREDINT,Highest education of parents in years,derived variable / index,,5886,92.6,5,False,0,427,43,0,0
+PAREXPT,Parents’ expectations in child’s future educational career,derived variable / index,,5681,89.4,8,False,0,35,640,0,0
+PROGN,Unique national study programme code,ID / admin,,6356,100.0,5,False,0,0,0,0,0
+REPEAT,Grade repetition,derived variable / index,,6246,98.3,2,False,0,67,43,0,0
+SISCO,Clear idea about future job,derived variable / index,,5757,90.6,2,False,0,543,51,5,0
+SKIPPING,Skipping of classes or days of school,derived variable / index,,6217,97.8,2,False,0,96,43,0,0
+TARDYSD,Arriving late for school,derived variable / index,,6156,96.9,3,False,0,157,43,0,0
+WORKPAY,Working for pay before or after school,derived variable / index,,6128,96.4,11,False,0,185,43,0,0
+AGE,Students' age,derived variable / index,,6356,100.0,13,False,0,0,0,0,0
+GRADE,Grade compared to modal grade in country,derived variable / index,,6356,100.0,6,False,0,0,0,0,0
+COBN_S,Student's country of birth,ID / admin,,6356,100.0,9,False,0,0,0,0,0
+COBN_P1,Parent 1's county of birth,derived variable / index,,6356,100.0,9,False,0,0,0,0,0
+COBN_P2,Parent 2's county of birth,derived variable / index,,6356,100.0,9,False,0,0,0,0,0
+W_FSTUWT,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT WEIGHT,weight,,6356,100.0,565,False,0,0,0,0,0
+W_FSTURWT1,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 1,weight,,6356,100.0,568,False,0,0,0,0,0
+W_FSTURWT2,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 2,weight,,6356,100.0,568,False,0,0,0,0,0
+W_FSTURWT3,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 3,weight,,6356,100.0,568,False,0,0,0,0,0
+W_FSTURWT4,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 4,weight,,6356,100.0,568,False,0,0,0,0,0
+W_FSTURWT5,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 5,weight,,6356,100.0,567,False,0,0,0,0,0
+W_FSTURWT6,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 6,weight,,6356,100.0,567,False,0,0,0,0,0
+W_FSTURWT7,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 7,weight,,6356,100.0,567,False,0,0,0,0,0
+W_FSTURWT8,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 8,weight,,6356,100.0,567,False,0,0,0,0,0
+W_FSTURWT9,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 9,weight,,6356,100.0,567,False,0,0,0,0,0
+W_FSTURWT10,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 10,weight,,6356,100.0,568,False,0,0,0,0,0
+W_FSTURWT11,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 11,weight,,6356,100.0,568,False,0,0,0,0,0
+W_FSTURWT12,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 12,weight,,6356,100.0,568,False,0,0,0,0,0
+W_FSTURWT13,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 13,weight,,6356,100.0,567,False,0,0,0,0,0
+W_FSTURWT14,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 14,weight,,6356,100.0,568,False,0,0,0,0,0
+W_FSTURWT15,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 15,weight,,6356,100.0,567,False,0,0,0,0,0
+W_FSTURWT16,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 16,weight,,6356,100.0,567,False,0,0,0,0,0
+W_FSTURWT17,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 17,weight,,6356,100.0,568,False,0,0,0,0,0
+W_FSTURWT18,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 18,weight,,6356,100.0,567,False,0,0,0,0,0
+W_FSTURWT19,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 19,weight,,6356,100.0,568,False,0,0,0,0,0
+W_FSTURWT20,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 20,weight,,6356,100.0,567,False,0,0,0,0,0
+W_FSTURWT21,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 21,weight,,6356,100.0,568,False,0,0,0,0,0
+W_FSTURWT22,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 22,weight,,6356,100.0,568,False,0,0,0,0,0
+W_FSTURWT23,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 23,weight,,6356,100.0,568,False,0,0,0,0,0
+W_FSTURWT24,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 24,weight,,6356,100.0,568,False,0,0,0,0,0
+W_FSTURWT25,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 25,weight,,6356,100.0,567,False,0,0,0,0,0
+W_FSTURWT26,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 26,weight,,6356,100.0,567,False,0,0,0,0,0
+W_FSTURWT27,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 27,weight,,6356,100.0,567,False,0,0,0,0,0
+W_FSTURWT28,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 28,weight,,6356,100.0,567,False,0,0,0,0,0
+W_FSTURWT29,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 29,weight,,6356,100.0,567,False,0,0,0,0,0
+W_FSTURWT30,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 30,weight,,6356,100.0,568,False,0,0,0,0,0
+W_FSTURWT31,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 31,weight,,6356,100.0,568,False,0,0,0,0,0
+W_FSTURWT32,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 32,weight,,6356,100.0,568,False,0,0,0,0,0
+W_FSTURWT33,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 33,weight,,6356,100.0,567,False,0,0,0,0,0
+W_FSTURWT34,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 34,weight,,6356,100.0,568,False,0,0,0,0,0
+W_FSTURWT35,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 35,weight,,6356,100.0,567,False,0,0,0,0,0
+W_FSTURWT36,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 36,weight,,6356,100.0,567,False,0,0,0,0,0
+W_FSTURWT37,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 37,weight,,6356,100.0,568,False,0,0,0,0,0
+W_FSTURWT38,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 38,weight,,6356,100.0,567,False,0,0,0,0,0
+W_FSTURWT39,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 39,weight,,6356,100.0,568,False,0,0,0,0,0
+W_FSTURWT40,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 40,weight,,6356,100.0,567,False,0,0,0,0,0
+W_FSTURWT41,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 41,weight,,6356,100.0,568,False,0,0,0,0,0
+W_FSTURWT42,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 42,weight,,6356,100.0,568,False,0,0,0,0,0
+W_FSTURWT43,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 43,weight,,6356,100.0,568,False,0,0,0,0,0
+W_FSTURWT44,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 44,weight,,6356,100.0,568,False,0,0,0,0,0
+W_FSTURWT45,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 45,weight,,6356,100.0,567,False,0,0,0,0,0
+W_FSTURWT46,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 46,weight,,6356,100.0,567,False,0,0,0,0,0
+W_FSTURWT47,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 47,weight,,6356,100.0,567,False,0,0,0,0,0
+W_FSTURWT48,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 48,weight,,6356,100.0,567,False,0,0,0,0,0
+W_FSTURWT49,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 49,weight,,6356,100.0,567,False,0,0,0,0,0
+W_FSTURWT50,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 50,weight,,6356,100.0,568,False,0,0,0,0,0
+W_FSTURWT51,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 51,weight,,6356,100.0,568,False,0,0,0,0,0
+W_FSTURWT52,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 52,weight,,6356,100.0,568,False,0,0,0,0,0
+W_FSTURWT53,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 53,weight,,6356,100.0,567,False,0,0,0,0,0
+W_FSTURWT54,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 54,weight,,6356,100.0,568,False,0,0,0,0,0
+W_FSTURWT55,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 55,weight,,6356,100.0,567,False,0,0,0,0,0
+W_FSTURWT56,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 56,weight,,6356,100.0,567,False,0,0,0,0,0
+W_FSTURWT57,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 57,weight,,6356,100.0,568,False,0,0,0,0,0
+W_FSTURWT58,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 58,weight,,6356,100.0,567,False,0,0,0,0,0
+W_FSTURWT59,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 59,weight,,6356,100.0,568,False,0,0,0,0,0
+W_FSTURWT60,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 60,weight,,6356,100.0,567,False,0,0,0,0,0
+W_FSTURWT61,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 61,weight,,6356,100.0,568,False,0,0,0,0,0
+W_FSTURWT62,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 62,weight,,6356,100.0,568,False,0,0,0,0,0
+W_FSTURWT63,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 63,weight,,6356,100.0,568,False,0,0,0,0,0
+W_FSTURWT64,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 64,weight,,6356,100.0,568,False,0,0,0,0,0
+W_FSTURWT65,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 65,weight,,6356,100.0,567,False,0,0,0,0,0
+W_FSTURWT66,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 66,weight,,6356,100.0,567,False,0,0,0,0,0
+W_FSTURWT67,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 67,weight,,6356,100.0,567,False,0,0,0,0,0
+W_FSTURWT68,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 68,weight,,6356,100.0,567,False,0,0,0,0,0
+W_FSTURWT69,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 69,weight,,6356,100.0,567,False,0,0,0,0,0
+W_FSTURWT70,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 70,weight,,6356,100.0,568,False,0,0,0,0,0
+W_FSTURWT71,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 71,weight,,6356,100.0,568,False,0,0,0,0,0
+W_FSTURWT72,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 72,weight,,6356,100.0,568,False,0,0,0,0,0
+W_FSTURWT73,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 73,weight,,6356,100.0,567,False,0,0,0,0,0
+W_FSTURWT74,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 74,weight,,6356,100.0,568,False,0,0,0,0,0
+W_FSTURWT75,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 75,weight,,6356,100.0,567,False,0,0,0,0,0
+W_FSTURWT76,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 76,weight,,6356,100.0,567,False,0,0,0,0,0
+W_FSTURWT77,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 77,weight,,6356,100.0,568,False,0,0,0,0,0
+W_FSTURWT78,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 78,weight,,6356,100.0,567,False,0,0,0,0,0
+W_FSTURWT79,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 79,weight,,6356,100.0,568,False,0,0,0,0,0
+W_FSTURWT80,FINAL TRIMMED NONRESPONSE ADJUSTED STUDENT REPLICATE BRR-FAY WEIGHTS 80,weight,,6356,100.0,567,False,0,0,0,0,0
+UNIT,REP_BWGT: RANDOMLY ASSIGNED UNIT NUMBER,variance design,,6356,100.0,3,False,0,0,0,0,0
+WVARSTRR,RANDOMIZED FINAL VARIANCE STRATUM (1-80),variance design,,6356,100.0,80,False,0,0,0,0,0
+PV1SCIE,Plausible Value 1 in Science,plausible value,,6356,100.0,6349,False,0,0,0,0,0
+PV2SCIE,Plausible Value 2 in Science,plausible value,,6356,100.0,6353,False,0,0,0,0,0
+PV3SCIE,Plausible Value 3 in Science,plausible value,,6356,100.0,6347,False,0,0,0,0,0
+PV4SCIE,Plausible Value 4 in Science,plausible value,,6356,100.0,6350,False,0,0,0,0,0
+PV5SCIE,Plausible Value 5 in Science,plausible value,,6356,100.0,6343,False,0,0,0,0,0
+PV6SCIE,Plausible Value 6 in Science,plausible value,,6356,100.0,6344,False,0,0,0,0,0
+PV7SCIE,Plausible Value 7 in Science,plausible value,,6356,100.0,6345,False,0,0,0,0,0
+PV8SCIE,Plausible Value 8 in Science,plausible value,,6356,100.0,6344,False,0,0,0,0,0
+PV9SCIE,Plausible Value 9 in Science,plausible value,,6356,100.0,6345,False,0,0,0,0,0
+PV10SCIE,Plausible Value 10 in Science,plausible value,,6356,100.0,6351,False,0,0,0,0,0
+PV1MATH,Plausible Value 1 in Mathematics,plausible value,,6356,100.0,6349,False,0,0,0,0,0
+PV2MATH,Plausible Value 2 in Mathematics,plausible value,,6356,100.0,6347,False,0,0,0,0,0
+PV3MATH,Plausible Value 3 in Mathematics,plausible value,,6356,100.0,6350,False,0,0,0,0,0
+PV4MATH,Plausible Value 4 in Mathematics,plausible value,,6356,100.0,6352,False,0,0,0,0,0
+PV5MATH,Plausible Value 5 in Mathematics,plausible value,,6356,100.0,6348,False,0,0,0,0,0
+PV6MATH,Plausible Value 6 in Mathematics,plausible value,,6356,100.0,6342,False,0,0,0,0,0
+PV7MATH,Plausible Value 7 in Mathematics,plausible value,,6356,100.0,6348,False,0,0,0,0,0
+PV8MATH,Plausible Value 8 in Mathematics,plausible value,,6356,100.0,6345,False,0,0,0,0,0
+PV9MATH,Plausible Value 9 in Mathematics,plausible value,,6356,100.0,6349,False,0,0,0,0,0
+PV10MATH,Plausible Value 10 in Mathematics,plausible value,,6356,100.0,6346,False,0,0,0,0,0
+PV1READ,Plausible Value 1 in Reading,plausible value,,6356,100.0,6348,False,0,0,0,0,0
+PV2READ,Plausible Value 2 in Reading,plausible value,,6356,100.0,6346,False,0,0,0,0,0
+PV3READ,Plausible Value 3 in Reading,plausible value,,6356,100.0,6346,False,0,0,0,0,0
+PV4READ,Plausible Value 4 in Reading,plausible value,,6356,100.0,6352,False,0,0,0,0,0
+PV5READ,Plausible Value 5 in Reading,plausible value,,6356,100.0,6344,False,0,0,0,0,0
+PV6READ,Plausible Value 6 in Reading,plausible value,,6356,100.0,6346,False,0,0,0,0,0
+PV7READ,Plausible Value 7 in Reading,plausible value,,6356,100.0,6351,False,0,0,0,0,0
+PV8READ,Plausible Value 8 in Reading,plausible value,,6356,100.0,6351,False,0,0,0,0,0
+PV9READ,Plausible Value 9 in Reading,plausible value,,6356,100.0,6348,False,0,0,0,0,0
+PV10READ,Plausible Value 10 in Reading,plausible value,,6356,100.0,6352,False,0,0,0,0,0
+PV1CMPS,Plausible Value 1 in LDW Computational Problem Solving,plausible value,,6356,100.0,6352,False,0,0,0,0,0
+PV2CMPS,Plausible Value 2 in LDW Computational Problem Solving,plausible value,,6356,100.0,6348,False,0,0,0,0,0
+PV3CMPS,Plausible Value 3 in LDW Computational Problem Solving,plausible value,,6356,100.0,6351,False,0,0,0,0,0
+PV4CMPS,Plausible Value 4 in LDW Computational Problem Solving,plausible value,,6356,100.0,6352,False,0,0,0,0,0
+PV5CMPS,Plausible Value 5 in LDW Computational Problem Solving,plausible value,,6356,100.0,6352,False,0,0,0,0,0
+PV6CMPS,Plausible Value 6 in LDW Computational Problem Solving,plausible value,,6356,100.0,6352,False,0,0,0,0,0
+PV7CMPS,Plausible Value 7 in LDW Computational Problem Solving,plausible value,,6356,100.0,6350,False,0,0,0,0,0
+PV8CMPS,Plausible Value 8 in LDW Computational Problem Solving,plausible value,,6356,100.0,6351,False,0,0,0,0,0
+PV9CMPS,Plausible Value 9 in LDW Computational Problem Solving,plausible value,,6356,100.0,6351,False,0,0,0,0,0
+PV10CMPS,Plausible Value 10 in LDW Computational Problem Solving,plausible value,,6356,100.0,6353,False,0,0,0,0,0
+PV1CPPK,Plausible Value 1 in LDW Computational Practices Prior Knowledge,plausible value,,6356,100.0,6351,False,0,0,0,0,0
+PV2CPPK,Plausible Value 2 in LDW Computational Practices Prior Knowledge,plausible value,,6356,100.0,6352,False,0,0,0,0,0
+PV3CPPK,Plausible Value 3 in LDW Computational Practices Prior Knowledge,plausible value,,6356,100.0,6350,False,0,0,0,0,0
+PV4CPPK,Plausible Value 4 in LDW Computational Practices Prior Knowledge,plausible value,,6356,100.0,6350,False,0,0,0,0,0
+PV5CPPK,Plausible Value 5 in LDW Computational Practices Prior Knowledge,plausible value,,6356,100.0,6351,False,0,0,0,0,0
+PV6CPPK,Plausible Value 6 in LDW Computational Practices Prior Knowledge,plausible value,,6356,100.0,6348,False,0,0,0,0,0
+PV7CPPK,Plausible Value 7 in LDW Computational Practices Prior Knowledge,plausible value,,6356,100.0,6352,False,0,0,0,0,0
+PV8CPPK,Plausible Value 8 in LDW Computational Practices Prior Knowledge,plausible value,,6356,100.0,6347,False,0,0,0,0,0
+PV9CPPK,Plausible Value 9 in LDW Computational Practices Prior Knowledge,plausible value,,6356,100.0,6351,False,0,0,0,0,0
+PV10CPPK,Plausible Value 10 in LDW Computational Practices Prior Knowledge,plausible value,,6356,100.0,6354,False,0,0,0,0,0
+PV1SEPS,Plausible Value 1 in Competency Subscale of Science - Explain Phenomena Scientifically,plausible value,,6356,100.0,6345,False,0,0,0,0,0
+PV2SEPS,Plausible Value 2 in Competency Subscale of Science - Explain Phenomena Scientifically,plausible value,,6356,100.0,6344,False,0,0,0,0,0
+PV3SEPS,Plausible Value 3 in Competency Subscale of Science - Explain Phenomena Scientifically,plausible value,,6356,100.0,6342,False,0,0,0,0,0
+PV4SEPS,Plausible Value 4 in Competency Subscale of Science - Explain Phenomena Scientifically,plausible value,,6356,100.0,6349,False,0,0,0,0,0
+PV5SEPS,Plausible Value 5 in Competency Subscale of Science - Explain Phenomena Scientifically,plausible value,,6356,100.0,6348,False,0,0,0,0,0
+PV6SEPS,Plausible Value 6 in Competency Subscale of Science - Explain Phenomena Scientifically,plausible value,,6356,100.0,6348,False,0,0,0,0,0
+PV7SEPS,Plausible Value 7 in Competency Subscale of Science - Explain Phenomena Scientifically,plausible value,,6356,100.0,6347,False,0,0,0,0,0
+PV8SEPS,Plausible Value 8 in Competency Subscale of Science - Explain Phenomena Scientifically,plausible value,,6356,100.0,6345,False,0,0,0,0,0
+PV9SEPS,Plausible Value 9 in Competency Subscale of Science - Explain Phenomena Scientifically,plausible value,,6356,100.0,6351,False,0,0,0,0,0
+PV10SEPS,Plausible Value 10 in Competency Subscale of Science - Explain Phenomena Scientifically,plausible value,,6356,100.0,6345,False,0,0,0,0,0
+PV1SEDE,Plausible Value 1 in Competency Subscale of Science - Evaluate Designs for Scientific Enquiry ,plausible value,,6356,100.0,6348,False,0,0,0,0,0
+PV2SEDE,Plausible Value 2 in Competency Subscale of Science - Evaluate Designs for Scientific Enquiry ,plausible value,,6356,100.0,6344,False,0,0,0,0,0
+PV3SEDE,Plausible Value 3 in Competency Subscale of Science - Evaluate Designs for Scientific Enquiry ,plausible value,,6356,100.0,6345,False,0,0,0,0,0
+PV4SEDE,Plausible Value 4 in Competency Subscale of Science - Evaluate Designs for Scientific Enquiry ,plausible value,,6356,100.0,6351,False,0,0,0,0,0
+PV5SEDE,Plausible Value 5 in Competency Subscale of Science - Evaluate Designs for Scientific Enquiry ,plausible value,,6356,100.0,6346,False,0,0,0,0,0
+PV6SEDE,Plausible Value 6 in Competency Subscale of Science - Evaluate Designs for Scientific Enquiry ,plausible value,,6356,100.0,6339,False,0,0,0,0,0
+PV7SEDE,Plausible Value 7 in Competency Subscale of Science - Evaluate Designs for Scientific Enquiry ,plausible value,,6356,100.0,6350,False,0,0,0,0,0
+PV8SEDE,Plausible Value 8 in Competency Subscale of Science - Evaluate Designs for Scientific Enquiry ,plausible value,,6356,100.0,6352,False,0,0,0,0,0
+PV9SEDE,Plausible Value 9 in Competency Subscale of Science - Evaluate Designs for Scientific Enquiry ,plausible value,,6356,100.0,6350,False,0,0,0,0,0
+PV10SEDE,Plausible Value 10 in Competency Subscale of Science - Evaluate Designs for Scientific Enquiry ,plausible value,,6356,100.0,6341,False,0,0,0,0,0
+PV1SEID,Plausible Value 1 in Competency Subscale of Science - Evaluate Scientific Information for Decision Making,plausible value,,6356,100.0,6348,False,0,0,0,0,0
+PV2SEID,Plausible Value 2 in Competency Subscale of Science - Evaluate Scientific Information for Decision Making,plausible value,,6356,100.0,6344,False,0,0,0,0,0
+PV3SEID,Plausible Value 3 in Competency Subscale of Science - Evaluate Scientific Information for Decision Making,plausible value,,6356,100.0,6342,False,0,0,0,0,0
+PV4SEID,Plausible Value 4 in Competency Subscale of Science - Evaluate Scientific Information for Decision Making,plausible value,,6356,100.0,6344,False,0,0,0,0,0
+PV5SEID,Plausible Value 5 in Competency Subscale of Science - Evaluate Scientific Information for Decision Making,plausible value,,6356,100.0,6350,False,0,0,0,0,0
+PV6SEID,Plausible Value 6 in Competency Subscale of Science - Evaluate Scientific Information for Decision Making,plausible value,,6356,100.0,6348,False,0,0,0,0,0
+PV7SEID,Plausible Value 7 in Competency Subscale of Science - Evaluate Scientific Information for Decision Making,plausible value,,6356,100.0,6349,False,0,0,0,0,0
+PV8SEID,Plausible Value 8 in Competency Subscale of Science - Evaluate Scientific Information for Decision Making,plausible value,,6356,100.0,6342,False,0,0,0,0,0
+PV9SEID,Plausible Value 9 in Competency Subscale of Science - Evaluate Scientific Information for Decision Making,plausible value,,6356,100.0,6349,False,0,0,0,0,0
+PV10SEID,Plausible Value 10 in Competency Subscale of Science - Evaluate Scientific Information for Decision Making,plausible value,,6356,100.0,6348,False,0,0,0,0,0
+PV1SENV,Plausible Value 1 in Environmental Science,plausible value,,6356,100.0,6345,False,0,0,0,0,0
+PV2SENV,Plausible Value 2 in Environmental Science,plausible value,,6356,100.0,6344,False,0,0,0,0,0
+PV3SENV,Plausible Value 3 in Environmental Science,plausible value,,6356,100.0,6348,False,0,0,0,0,0
+PV4SENV,Plausible Value 4 in Environmental Science,plausible value,,6356,100.0,6347,False,0,0,0,0,0
+PV5SENV,Plausible Value 5 in Environmental Science,plausible value,,6356,100.0,6349,False,0,0,0,0,0
+PV6SENV,Plausible Value 6 in Environmental Science,plausible value,,6356,100.0,6350,False,0,0,0,0,0
+PV7SENV,Plausible Value 7 in Environmental Science,plausible value,,6356,100.0,6348,False,0,0,0,0,0
+PV8SENV,Plausible Value 8 in Environmental Science,plausible value,,6356,100.0,6342,False,0,0,0,0,0
+PV9SENV,Plausible Value 9 in Environmental Science,plausible value,,6356,100.0,6345,False,0,0,0,0,0
+PV10SENV,Plausible Value 10 in Environmental Science,plausible value,,6356,100.0,6347,False,0,0,0,0,0
+PV1CMOD,Plausible Value 1 in LDW Subscale - Modelling ,plausible value,,6356,100.0,6347,False,0,0,0,0,0
+PV2CMOD,Plausible Value 2 in LDW Subscale - Modelling ,plausible value,,6356,100.0,6353,False,0,0,0,0,0
+PV3CMOD,Plausible Value 3 in LDW Subscale - Modelling ,plausible value,,6356,100.0,6350,False,0,0,0,0,0
+PV4CMOD,Plausible Value 4 in LDW Subscale - Modelling ,plausible value,,6356,100.0,6351,False,0,0,0,0,0
+PV5CMOD,Plausible Value 5 in LDW Subscale - Modelling ,plausible value,,6356,100.0,6348,False,0,0,0,0,0
+PV6CMOD,Plausible Value 6 in LDW Subscale - Modelling ,plausible value,,6356,100.0,6350,False,0,0,0,0,0
+PV7CMOD,Plausible Value 7 in LDW Subscale - Modelling ,plausible value,,6356,100.0,6351,False,0,0,0,0,0
+PV8CMOD,Plausible Value 8 in LDW Subscale - Modelling ,plausible value,,6356,100.0,6345,False,0,0,0,0,0
+PV9CMOD,Plausible Value 9 in LDW Subscale - Modelling ,plausible value,,6356,100.0,6353,False,0,0,0,0,0
+PV10CMOD,Plausible Value 10 in LDW Subscale - Modelling ,plausible value,,6356,100.0,6349,False,0,0,0,0,0
+PV1CPRO,Plausible Value 1 in LDW Subscale - Programming ,plausible value,,6356,100.0,6353,False,0,0,0,0,0
+PV2CPRO,Plausible Value 2 in LDW Subscale - Programming ,plausible value,,6356,100.0,6349,False,0,0,0,0,0
+PV3CPRO,Plausible Value 3 in LDW Subscale - Programming ,plausible value,,6356,100.0,6354,False,0,0,0,0,0
+PV4CPRO,Plausible Value 4 in LDW Subscale - Programming ,plausible value,,6356,100.0,6348,False,0,0,0,0,0
+PV5CPRO,Plausible Value 5 in LDW Subscale - Programming ,plausible value,,6356,100.0,6348,False,0,0,0,0,0
+PV6CPRO,Plausible Value 6 in LDW Subscale - Programming ,plausible value,,6356,100.0,6347,False,0,0,0,0,0
+PV7CPRO,Plausible Value 7 in LDW Subscale - Programming ,plausible value,,6356,100.0,6352,False,0,0,0,0,0
+PV8CPRO,Plausible Value 8 in LDW Subscale - Programming ,plausible value,,6356,100.0,6350,False,0,0,0,0,0
+PV9CPRO,Plausible Value 9 in LDW Subscale - Programming ,plausible value,,6356,100.0,6351,False,0,0,0,0,0
+PV10CPRO,Plausible Value 10 in LDW Subscale - Programming ,plausible value,,6356,100.0,6351,False,0,0,0,0,0
+SENWT,Senate Weight (sum of 5000 per country),weight,,6356,100.0,565,False,0,0,0,0,0
+VER_DAT,Date of the database creation,ID / admin,,6356,100.0,1,False,0,0,0,0,0

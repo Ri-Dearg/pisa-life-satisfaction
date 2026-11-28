@@ -1,0 +1,3 @@
+set,students,schools,low_ls_students,low_ls_pct,female_other_pct,first_gen_pct,first_gen_low_ls_students,mean_ESCS
+test,1211,34,195,16.1,53.67,8.42,22,0.32
+train,4852,138,782,16.12,50.56,10.12,75,0.34
