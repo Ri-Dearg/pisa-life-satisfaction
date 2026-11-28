@@ -222,7 +222,7 @@ __marimo__/
 # CA1: raw PISA data (too large); processed extracts are tracked
 data/*
 !data/processed/
-data/processed/oof_*.parquet   # drop this line to track the fit caches too
+data/processed/oof_*.parquet
 .DS_Store
 
 # VSCode settings
