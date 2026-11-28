@@ -219,8 +219,11 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 
-# CA1: raw PISA data and extracts (too large)
-data/
+# CA1: raw PISA data (too large); processed extracts are tracked
+data/*
+!data/processed/
+data/processed/oof_*.parquet   # drop this line to track the fit caches too
+.DS_Store
 
 # VSCode settings
 .vscode/settings.json
