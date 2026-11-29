@@ -225,5 +225,12 @@ data/*
 data/processed/oof_*.parquet
 .DS_Store
 
+
+# CA1: caches the notebooks rebuild; 04's and 04b's result CSVs are tracked
+outputs/cache/*
+!outputs/cache/*.csv
+# Backups, until they're deleted
+_backup_*.zip
+
 # VSCode settings
 .vscode/settings.json
