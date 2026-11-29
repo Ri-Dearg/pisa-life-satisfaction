@@ -1,5 +1,5 @@
 index,label,theme,source_question,r2,n,second_question,r2_with_second,next_best_alone,next_best_r2,question_text,how_built
-MALE,Students' gender from sampling data (Male/Other),Background and SES,IC178,0.205,5338,IC171,0.299,PA201,0.199,"During a typical weekend day, how much time do you spend doing the following leisure activities?","not from items in the file (occupation codes, sampling data or other indices)"
+MALE,Students' gender from sampling data (Male/Other),Background and SES,IC178,0.205,5338,IC171,0.299,IC171,0.189,"During a typical weekend day, how much time do you spend doing the following leisure activities?","not from items in the file (occupation codes, sampling data or other indices)"
 ISCEDP,Levels of education programmes (ISCED 2011),Background and SES,ST001,0.848,6356,,,ST003,0.394,"Student International Grade (Derived, 4 categories)",partly from this question
 HOMEPOS,Home possessions (WLE),Background and SES,ST251,0.613,5928,ST254,0.83,ST250,0.51,How many of these items are there at your <home>?,partly from this question
 BELONG,Sense of belonging (WLE),School climate and relationships,ST034,0.849,5991,,,ST265,0.157,Thinking about your school: to what extent do you agree with the following statements?,partly from this question
@@ -49,7 +49,7 @@ PARINVOL,Parental involvement (WLE),Parent questionnaire,PA008,0.871,5479,,,PA00
 PQSCHOOL,Parents' views of school quality (WLE),Parent questionnaire,PA007,0.971,5169,,,PA006,0.12,How much do you agree or disagree with the following statements?,built from this question
 PQFEED,Positive parental feedback (WLE),Parent questionnaire,PA401,0.932,5596,,,PA006,0.097,To what extent do you agree or disagree with the following statements?,built from this question
 PVDRSCUSE,Parental views of digital resource use at school (WLE),Parent questionnaire,PA203,0.922,5591,,,PA006,0.116,To what extent do you agree or disagree with the following statements?,built from this question
-PQSELFREG,Parents'perceptions of students' self-regulated learning skills (WLE),Parent questionnaire,PA204,0.972,5565,,,PA201,0.126,To what extent do you agree or disagree with the following statements about your child?,built from this question
+PQSELFREG,Parents'perceptions of students' self-regulated learning skills (WLE),Parent questionnaire,PA204,0.972,5565,,,PA201,0.113,To what extent do you agree or disagree with the following statements about your child?,built from this question
 PQDIGEFF,Parents' digital self-efficacy (WLE),Parent questionnaire,PA205,0.96,5525,,,PA003,0.072,To what extent are you able to do the following tasks using <digital resources>?,built from this question
 ESCS,"Economic, Social and Cultural Status Index",Background and SES,ST410,0.451,5577,ST251,0.611,ST251,0.321,Which of the following qualifications do your parents or guardians have?,partly from this question
 BP1MJ,Parent/guardian 1's occupational status (ISEI),Background and SES,ST410,0.223,5109,,,PA205,0.114,Which of the following qualifications do your parents or guardians have?,"not from items in the file (occupation codes, sampling data or other indices)"
@@ -64,7 +64,7 @@ HISCED,Highest educational level of parent(s)/guardian(s),Background and SES,ST4
 HISEI,Highest parental occupational status (ISEI),Background and SES,ST410,0.22,5363,,,PA205,0.123,Which of the following qualifications do your parents or guardians have?,"not from items in the file (occupation codes, sampling data or other indices)"
 ICTAVHOME,Availability and usage of ICT outside school,Digital,IC171,0.658,5233,,,IC170,0.13,"This school year, how often did you use the following <digital resources> outside of school (e.g., at home or where you usually access <digital resources>)?",partly from this question
 ICTAVSCH,Availability and usage of ICT at school,Digital,IC170,0.642,5259,ST436,0.692,IC171,0.162,"This school year, how often did you use the following <digital resources> at school?",partly from this question
-ICTDISTR,Distress from online content and cyberbullying,Digital,IC181,1.0,5567,,,ST038,0.104,How upset were you the last time the following situations occurred?,built from this question
+ICTDISTR,Distress from online content and cyberbullying,Digital,IC181,1.0,4483,,,ST038,0.083,How upset were you the last time the following situations occurred?,built from this question
 IMMIG,Student immigration status,Background and SES,ST414,0.823,5645,,,PA039,0.678,In what country were you and your parents or guardians born?,partly from this question
 LANGN,Language spoken at home,Background and SES,ST022,0.992,6279,,,ST414,0.465,What language do you speak at home most of the time?,built from this question
 P1ISCED,Parent/guardian 1 level of education,Background and SES,ST410,0.781,5377,,,PA205,0.103,Which of the following qualifications do your parents or guardians have?,partly from this question
