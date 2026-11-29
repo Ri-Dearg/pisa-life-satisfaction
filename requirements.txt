@@ -15,3 +15,6 @@ matplotlib==3.11.2
 seaborn==0.13.2
 ipykernel
 tabpfn==10.1.0
+
+# This project's own code (settings/), so notebooks and scripts can import it from any folder
+-e .

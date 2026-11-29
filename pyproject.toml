@@ -1,0 +1,16 @@
+# Makes the settings/ package importable from any folder (notebooks/, scripts/, the repo root).
+# Installed once, in editable mode, by requirements.txt:  .venv/bin/pip install -r requirements.txt
+# Editable means Python reads settings/ where it is: edit the code, restart the kernel, done.
+
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ca1"
+version = "0.1.0"
+description = "CA1: low life satisfaction in Irish 15-year-olds (PISA 2025)"
+requires-python = ">=3.13"
+
+[tool.setuptools]
+packages = ["settings"]
