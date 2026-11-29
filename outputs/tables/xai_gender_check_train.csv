@@ -1,0 +1,11 @@
+fold,model,auc
+1,Same curves for everyone,0.8079153988336453
+1,Curves can differ by gender,0.8066547658590706
+2,Same curves for everyone,0.8119044473532895
+2,Curves can differ by gender,0.8121177884998912
+3,Same curves for everyone,0.7852784642278813
+3,Curves can differ by gender,0.7838904246554335
+4,Same curves for everyone,0.7940570916553678
+4,Curves can differ by gender,0.7941013104603867
+5,Same curves for everyone,0.8356950413964851
+5,Curves can differ by gender,0.8364772175501464
