@@ -30,6 +30,20 @@ def brr(
     return float(estimate), float(np.sqrt(variance))
 
 
+def brr_coefficients(
+    fit: Callable[[pd.Series], pd.Series], frame: pd.DataFrame
+) -> tuple[pd.Series, pd.Series]:
+    """Fit coefficients with the final weight, and their standard errors from replicates.
+
+    `fit` takes a column of weights for the rows of `frame` and returns the model's
+    coefficients as a Series.
+    """
+    estimate = fit(frame[config.WEIGHT])
+    replicates = pd.DataFrame([fit(frame[column]) for column in REPLICATES])
+    variance = ((replicates - estimate) ** 2).sum() / (len(REPLICATES) * (1 - FAY) ** 2)
+    return estimate, np.sqrt(variance)
+
+
 def share(flags: pd.Series, frame: pd.DataFrame) -> tuple[float, float]:
     """Weighted percentage of `frame` where `flags` is true, and its standard error."""
     flags = flags.astype(bool)
