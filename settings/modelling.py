@@ -431,22 +431,58 @@ def _pretrained_paths(name, set_name):
     )
 
 
+def pretrained_key(train: pd.DataFrame, cols: list[str], name: str, model: str) -> str:
+    """Return a fingerprint of what a pretrained model's saved results depend on.
+
+    Like `fit_key`, it covers the training students, their schools, the target, the
+    weights and the answers in `cols` (with their types); it adds the folds' count and
+    seed, and `model`, a description of the model (version, package version, seed).
+    Saved results are reused only while it matches.
+    """
+    data = train[[config.STUDENT, config.SCHOOL, "low_ls", config.WEIGHT, *cols]]
+    digest = hashlib.sha1(usedforsecurity=False)
+    digest.update("|".join(data.columns).encode())
+    digest.update("|".join(data.dtypes.astype(str)).encode())
+    digest.update(pd.util.hash_pandas_object(data, index=False).to_numpy().tobytes())
+    folds = f"{config.N_FOLDS}|{config.RANDOM_STATE}"
+    digest.update(f"{name}|{model}|{folds}".encode())
+    return digest.hexdigest()[:12]
+
+
 def run_pretrained(
-    train, name, make_clf, weight_errors=(), log=lambda m: print(m, flush=True)
+    train,
+    name,
+    make_clf,
+    weight_errors=(),
+    log=lambda m: print(m, flush=True),
+    *,
+    model: str,
 ):
     """A pretrained model on every feature set: raw answers (it handles gaps itself), no tuning, same school folds.
     The survey weights are passed when the model accepts them; if it refuses them, it is fitted without, and the
-    results record which. Saves after each feature set; finished sets are skipped."""
+    results record which. Saves after each feature set. A set is skipped only while its
+    saved results carry the current fingerprint (`pretrained_key`; `model` describes the
+    model) and its predictions are for the same students in the same order."""
     import time
 
     (config.OUT / "cache").mkdir(exist_ok=True)
     folds, start = school_folds(train), time.time()
     yy, w = train["low_ls"].astype(int).to_numpy(), train[config.WEIGHT].to_numpy()
+    students = train[config.STUDENT].astype(str).to_numpy()
     for set_name, cols in FEATURE_SETS.items():
         scores_file, preds_file = _pretrained_paths(name, set_name)
+        key = pretrained_key(train, cols, name, model)
         if scores_file.exists() and preds_file.exists():
-            log(f"{name} | {set_name}: already done")
-            continue
+            saved, preds = pd.read_csv(scores_file), pd.read_parquet(preds_file)
+            if (
+                "fit_key" in saved
+                and (saved["fit_key"] == key).all()
+                and name in preds
+                and np.array_equal(preds[config.STUDENT].astype(str).to_numpy(), students)
+            ):
+                log(f"{name} | {set_name}: already done")
+                continue
+            log(f"{name} | {set_name}: saved results lack the current fingerprint")
         X, oof, weighted = train[cols], np.full(len(train), np.nan), []
         for k, (a, b) in enumerate(folds, 1):
             t, clf = time.time(), make_clf()
@@ -469,6 +505,7 @@ def run_pretrained(
         s.insert(0, "feature_set", set_name)
         s["settings"] = "pretrained defaults, no tuning"
         s["survey_weights_in_fit"] = weighted
+        s["fit_key"] = key
         s.to_csv(scores_file, index=False)
         pd.DataFrame({config.STUDENT: train[config.STUDENT].to_numpy(), name: oof}).to_parquet(
             preds_file
@@ -484,11 +521,17 @@ def load_pretrained_scores(name):
     return pd.concat(parts, ignore_index=True) if parts else pd.DataFrame()
 
 
-def compare_with(extra_names):
-    """Notebook 04's results (full run if complete, else quick) next to extra models such as TabPFN.
-    Returns (all fold scores, summary by model and feature set, fold-paired comparisons, label of the 04 run)."""
-    full = cache_complete(quick=False)
-    base = load_scores(quick=not full)
+def compare_with(extra_names, train: pd.DataFrame):
+    """Put notebook 04's full results next to extra models such as TabPFN.
+
+    04's results must carry the fingerprint of `train` (`fit_key`), or this stops.
+    Returns (all fold scores, summary by model and feature set, fold-paired comparisons,
+    label of the 04 run).
+    """
+    if not cache_complete(quick=False, train=train):
+        msg = "Notebook 04's full results are missing or out of date: run notebook 04."
+        raise RuntimeError(msg)
+    base = load_scores(quick=False)
     extra = [load_pretrained_scores(n) for n in extra_names]
     scores = pd.concat([base] + [e for e in extra if len(e)], ignore_index=True)
     summary = (
@@ -545,7 +588,7 @@ def compare_with(extra_names):
                         "folds_better": int((d > 0).sum()),
                     }
                 )
-    return scores, summary, pd.DataFrame(rows), "full" if full else "quick"
+    return scores, summary, pd.DataFrame(rows), "full"
 
 
 def cached(name, compute, folder="misc", recompute=False):
