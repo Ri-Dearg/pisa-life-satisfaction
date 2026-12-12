@@ -1,0 +1,6 @@
+country,EBM AUC (set A),EBM AUC (set A): rank,AUC added by social media time (EBM),AUC added by social media time (EBM): rank,weekend: low LS at 5h+ vs 1-3h,weekend: low LS at 5h+ vs 1-3h: rank,low LS %,expected %,expected minus observed,"boys minus girls/other: low LS, points",boys minus girls/other: AUC,"boys minus girls/other: TPR, points"
+IRL,0.809,3.0,0.001,25.0,1.959,5.0,16.131,13.351,-2.78,-3.198,-0.033,-11.756
+KOR,0.75,26.0,-0.002,37.0,1.181,36.0,18.889,10.163,-8.726,-4.796,-0.014,-1.835
+FIN,0.838,1.0,0.002,11.0,2.121,2.0,9.427,11.65,2.223,-3.803,-0.001,-19.381
+MNG,0.768,16.0,0.006,1.0,1.915,8.0,9.472,12.39,2.918,-1.398,-0.001,-8.19
+Median of the 37,0.763,,0.002,,1.682,,13.908,13.589,0.232,-2.166,-0.021,-9.074
