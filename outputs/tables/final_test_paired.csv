@@ -1,0 +1,25 @@
+comparison,first,second,AUC difference,95% low,95% high,resamples where first is higher %
+model minus logistic regression,Random forest · Core,Logistic regression · Core,0.004084260125554295,-0.011672463567626164,0.019262114510036645,69.89999999999999
+model minus logistic regression,Gradient boosting · Core,Logistic regression · Core,0.007235907180708323,-0.009497765066329256,0.024605223118996992,79.80000000000001
+model minus logistic regression,EBM · Core,Logistic regression · Core,0.01048615225132643,-0.0013078609285468081,0.023515215502545036,95.8
+model minus logistic regression,Random forest · Set A,Logistic regression · Set A,0.006986505242101759,-0.010354698991395241,0.02418072808416773,79.60000000000001
+model minus logistic regression,Gradient boosting · Set A,Logistic regression · Set A,0.006024908109288796,-0.01350197356172158,0.02755299753489006,73.8
+model minus logistic regression,EBM · Set A,Logistic regression · Set A,0.01215082105444576,-0.0030293845001542474,0.028194844925830062,93.5
+model minus logistic regression,Random forest · Set B,Logistic regression · Set B,0.01550838646123287,0.0017226545047128589,0.031596798037224906,98.6
+model minus logistic regression,Gradient boosting · Set B,Logistic regression · Set B,0.01562022339783975,-0.003300053043280751,0.03615904439074828,94.5
+model minus logistic regression,EBM · Set B,Logistic regression · Set B,0.020436311262048146,0.007012012937424245,0.033879002849200986,99.9
+model minus logistic regression,Random forest · Set C,Logistic regression · Set C,0.001995999178973862,-0.01503815601816203,0.019371665136701615,60.3
+model minus logistic regression,Gradient boosting · Set C,Logistic regression · Set C,0.0007717191970941784,-0.017502257202586337,0.020865205473471374,54.900000000000006
+model minus logistic regression,EBM · Set C,Logistic regression · Set C,0.010657473641359827,-0.004443429383194655,0.025797366453195296,91.8
+social media time added to the core,Logistic regression · Set A,Logistic regression · Core,-0.0004392644440034399,-0.008622360065818773,0.009446840526155773,43.7
+set B minus set A,Logistic regression · Set B,Logistic regression · Set A,0.006810723350323067,-0.005206848402580427,0.018612915914296316,85.0
+protected answers left out: set C minus set A,Logistic regression · Set C,Logistic regression · Set A,0.0051456902530180315,-0.0007290614418887925,0.011027324163377665,95.0
+social media time added to the core,Random forest · Set A,Random forest · Core,0.002462980672544024,-0.0036071787005406974,0.009394217019455963,77.5
+set B minus set A,Random forest · Set B,Random forest · Set A,0.015332604569454178,-0.0007531164399627948,0.03293584698082364,96.5
+protected answers left out: set C minus set A,Random forest · Set C,Random forest · Set A,0.00015518418989013405,-0.004141766365930266,0.004772265233401879,55.60000000000001
+social media time added to the core,Gradient boosting · Set A,Gradient boosting · Core,-0.0016502635154229672,-0.00564010276882265,0.0025722333367738286,20.3
+set B minus set A,Gradient boosting · Set B,Gradient boosting · Set A,0.01640603863887402,0.003346114532362749,0.02944983217573676,99.4
+protected answers left out: set C minus set A,Gradient boosting · Set C,Gradient boosting · Set A,-0.00010749865917658585,-0.0036682120901509684,0.0034002151217874914,48.699999999999996
+social media time added to the core,EBM · Set A,EBM · Core,0.0012254043591158892,-0.004211455529850167,0.006298735516939104,63.7
+set B minus set A,EBM · Set B,EBM · Set A,0.015096213557925453,0.00291446081041844,0.02694432230248253,99.7
+protected answers left out: set C minus set A,EBM · Set C,EBM · Set A,0.003652342839932099,-0.000643255473617385,0.008292979090073977,94.6

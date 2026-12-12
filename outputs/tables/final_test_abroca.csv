@@ -1,0 +1,7 @@
+comparison,grouping,ABROCA,typical by chance (95th percentile),p-value
+Boys vs Girls/other,Gender,0.033659836481864526,0.06798489816185224,0.5254745254745254
+Q1 (lowest) vs Q4 (highest),Socio-economic status,0.024202309751044822,0.08689893369703662,0.9560439560439561
+Second-generation vs Native,Immigrant background,0.07444431118478109,0.09959833664673919,0.17382617382617382
+First-generation vs Native,Immigrant background,0.04876421244942031,0.11888279906949589,0.6703296703296703
+Another language vs English,Language at home,0.041444903413117004,0.09733774301248,0.6333666333666333
+Can't afford leisure activities vs Other students,Material deprivation,0.046291770848289567,,0.974025974025974

@@ -1,0 +1,13 @@
+{
+ "date": "2026-12-01T21:00:58+00:00",
+ "code": "22ee3dbd189a",
+ "settings": {
+  "Logistic regression": "{'C': 0.03}",
+  "Random forest": "{'min_samples_leaf': 25}",
+  "Gradient boosting": "{'max_depth': 2, 'learning_rate': 0.03}",
+  "EBM": "{'interactions': 0}"
+ },
+ "test students": 1211,
+ "test schools": 34,
+ "main model test AUC": 0.8114
+}
