@@ -1,0 +1,8 @@
+model,AUC,fold sd,survey weights in fit,in RQ1
+EBM (no interactions),0.8069700886933339,0.01724897955762875,True,True
+Random forest,0.8040183561835887,0.018349976675745373,True,True
+Gradient boosting,0.8029547175045927,0.020004382705349644,True,True
+Logistic regression,0.7971376600007439,0.02256028685466217,True,True
+k nearest neighbours (k = 75),0.7627712269648013,0.02387720149709629,False,False
+Support vector machine (RBF),0.748782337669431,0.021849205579544225,True,False
+"Neural network (one hidden layer, defaults)",0.6919661783417075,0.017901412968363558,True,False

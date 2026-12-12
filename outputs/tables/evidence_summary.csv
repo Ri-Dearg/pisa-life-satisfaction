@@ -1,0 +1,22 @@
+section,decision,kind of evidence,verdict
+1,Keep everything with Irish data for the EDA (29 Oct),Definitional,Holds (checked in notebook 01)
+2.1,ICTDISTR: 'nothing happened' set to 0 (29 Oct; withdrawn 25 Nov),Assumption check,"Facts hold; OECD value kept, students flagged instead (notebook 01)"
+2.2,'Doesn't apply' codes become missing + flag (29–30 Oct),Assumption check,Holds (checked in notebook 01)
+3.1,"Target 0–4 vs 5–10, keeping 5–6 (29 Oct, 11 Nov)",Convention + robustness,Holds
+3.2,0–10 score as a robustness check (11 Nov),"Robustness, first run",Holds: the cut-off doesn't drive the results
+4,Test set and folds grouped by school (29–30 Oct),Assumption check + design,Holds; grouping changes nothing here (split checked in notebook 01)
+5,"Missing data: fill + flag as the main strategy (29 Oct, 16 Nov)",Robustness,Holds
+6,"Not used: ESCS components, parent questionnaire, achievement and others (11 Nov)",Robustness,Holds
+6,"Set B = set A + deprivation, home possessions, skills (11 Nov)",Robustness,"Decision holds; reason reworded 23 Nov (skills add most, not deprivation)"
+6,Attitude items as a sensitivity check only (11 Nov),Validity,Decision holds; reason reworded 23 Nov (they don't restate the outcome)
+6.1,Sets chosen with training-set results in view (30 Oct to 11 Nov),Selection check,Holds: choosing inside the folds changes the mean AUC by -0.0006 to -0.0001
+7,Social media time as the main screen-time definition (14 Nov),Assumption check + robustness,Holds
+8.1,RQ1 model families (16 Nov),Robustness,Holds
+8.2,"Tuning inside the folds, survey weights, full run (16 Nov)",Robustness + convention,Holds
+8.2,Neural network fitted with the weights scaled to average 1 (25 Nov; unweighted from 16 Nov),Fact check,Changed 25 Nov: scikit-learn 1.9.1 takes weights
+8.3,TabPFN as an extra comparison (17 Nov),Robustness,Holds
+9.1,Fairness audit on out-of-fold training predictions (16 Nov),Sample sizes,Holds
+9.2,EBM on set A as the main model for RQ2 and RQ3 (pending),Robustness + design,Supported
+9.3,Flag the top 16% (pending),Robustness,Supported: findings hold from 10% to 25%
+9.4,Set C with the quick settings (pending),Robustness,Supported
+10,Process and scope (14–18 Nov),Process or scope,Nothing to test; the guard works

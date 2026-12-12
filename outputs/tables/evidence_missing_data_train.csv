@@ -1,0 +1,6 @@
+strategy,students scored,"AUC, complete students","AUC, incomplete students","AUC, everyone"
+"A complete cases, logistic regression",81%,0.8088154610520994,,
+"B fill + flag, logistic regression",100%,0.8095105433307674,0.7470763156013982,0.7971376600007439
+"D iterative imputation, logistic regression",100%,0.809744089891781,0.7552623040681983,0.7991217267542599
+"B fill + flag, gradient boosting",100%,0.8121613206293757,0.765045686761789,0.8029547175045927
+"C gaps left as they are, gradient boosting",100%,0.8135195802830408,0.7674025675017988,0.8037515828546014
