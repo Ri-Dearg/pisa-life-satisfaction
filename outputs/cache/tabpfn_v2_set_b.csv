@@ -1,0 +1,6 @@
+feature_set,model,fold,auc,pr_auc,brier,settings,survey_weights_in_fit,fit_key
+Extended (set B),TabPFN v2,0,0.8263297661040199,0.5054689740669536,0.10713531430549458,"pretrained defaults, no tuning",False,5d4f90447e17
+Extended (set B),TabPFN v2,1,0.8149347133490386,0.5048531797286309,0.10771766617441123,"pretrained defaults, no tuning",False,5d4f90447e17
+Extended (set B),TabPFN v2,2,0.8122171715325294,0.49176175691941904,0.10575493617754378,"pretrained defaults, no tuning",False,5d4f90447e17
+Extended (set B),TabPFN v2,3,0.8052749748353978,0.5030570455186166,0.10450452941922542,"pretrained defaults, no tuning",False,5d4f90447e17
+Extended (set B),TabPFN v2,4,0.8461488553763854,0.5797158895698621,0.10193899741270201,"pretrained defaults, no tuning",False,5d4f90447e17

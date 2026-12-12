@@ -1,0 +1,31 @@
+feature_set,model,fold,auc,pr_auc,brier,settings
+Core + social media time (set A),Logistic regression,0,0.8016177675700422,0.4677027405389903,0.1108633470339873,{'C': 0.03}
+Core + social media time (set A),Logistic regression,1,0.802027104825237,0.4888543976662514,0.109279660386147,{'C': 0.03}
+Core + social media time (set A),Logistic regression,2,0.76795133402267,0.4440781081317868,0.1113848938931572,{'C': 0.03}
+Core + social media time (set A),Logistic regression,3,0.7800955291860265,0.4516914016336631,0.1096053218882553,{'C': 0.03}
+Core + social media time (set A),Logistic regression,4,0.8339965643997441,0.580956771288365,0.1037592147756908,{'C': 0.03}
+Core + social media time (set A),Random forest,0,0.7988561352201822,0.4448792934341045,0.1126571637460569,{'min_samples_leaf': 25}
+Core + social media time (set A),Random forest,1,0.8132983953597435,0.4848753612299607,0.1113912813817253,{'min_samples_leaf': 50}
+Core + social media time (set A),Random forest,2,0.794640514499124,0.4654057130008807,0.1100895735716522,{'min_samples_leaf': 50}
+Core + social media time (set A),Random forest,3,0.7821265103690037,0.4488806548759554,0.1107861494842012,{'min_samples_leaf': 25}
+Core + social media time (set A),Random forest,4,0.8352573614466884,0.560207273619036,0.1093400903049162,{'min_samples_leaf': 25}
+Core + social media time (set A),Gradient boosting,0,0.8006992768003054,0.4526516151612427,0.1126331253801089,"{'max_depth': 2, 'learning_rate': 0.03}"
+Core + social media time (set A),Gradient boosting,1,0.8010477274405283,0.4808045748961982,0.1105350690568449,"{'max_depth': 2, 'learning_rate': 0.03}"
+Core + social media time (set A),Gradient boosting,2,0.7889568421667104,0.4696052194500795,0.1067737873914429,"{'max_depth': 2, 'learning_rate': 0.03}"
+Core + social media time (set A),Gradient boosting,3,0.7834751599470916,0.4673556875289559,0.1089916157998214,"{'max_depth': 2, 'learning_rate': 0.03}"
+Core + social media time (set A),Gradient boosting,4,0.8405945811683279,0.5824168791236005,0.1029993769429357,"{'max_depth': 2, 'learning_rate': 0.03}"
+Core + social media time (set A),EBM,0,0.8079153988336453,0.4707653641841779,0.1101280509308771,{'interactions': 0}
+Core + social media time (set A),EBM,1,0.8111838682900863,0.4865344319725945,0.1090629247619055,{'interactions': 5}
+Core + social media time (set A),EBM,2,0.7858532618358163,0.4519333427151044,0.1091651503699075,{'interactions': 5}
+Core + social media time (set A),EBM,3,0.7940570916553678,0.4580709659056362,0.1084278183634616,{'interactions': 0}
+Core + social media time (set A),EBM,4,0.8340381408812731,0.5526854801193988,0.1051702799230031,{'interactions': 5}
+Core + social media time (set A),Neural network (unweighted),0,0.8040667264927277,0.4850837119655367,0.1103288461837839,"{'hidden': (64, 32), 'alpha': 3.0}"
+Core + social media time (set A),Neural network (unweighted),1,0.8026823581197426,0.484339354816392,0.1096486904267064,"{'hidden': (64, 32), 'alpha': 3.0}"
+Core + social media time (set A),Neural network (unweighted),2,0.7650583217913377,0.4232859663407326,0.112793491882704,"{'hidden': (32,), 'alpha': 3.0}"
+Core + social media time (set A),Neural network (unweighted),3,0.7709875274453929,0.4437214180254943,0.1110698645862097,"{'hidden': (32,), 'alpha': 3.0}"
+Core + social media time (set A),Neural network (unweighted),4,0.8312849607665761,0.554293809098612,0.1064595847643673,"{'hidden': (64, 32), 'alpha': 0.3}"
+Core + social media time (set A),Neural network,0,0.8052780589988917,0.48297985872791627,0.10998536915821537,"{'hidden': (64, 32), 'alpha': 3.0}"
+Core + social media time (set A),Neural network,1,0.8008364264765258,0.4816511318949677,0.11008651672770568,"{'hidden': (64, 32), 'alpha': 3.0}"
+Core + social media time (set A),Neural network,2,0.7648137914799308,0.4253768889968382,0.11261505315429438,"{'hidden': (32,), 'alpha': 3.0}"
+Core + social media time (set A),Neural network,3,0.7728732627519854,0.4485587639684899,0.11042904609021839,"{'hidden': (32,), 'alpha': 3.0}"
+Core + social media time (set A),Neural network,4,0.8305408847437934,0.5630991464204492,0.1039767485716339,"{'hidden': (64, 32), 'alpha': 0.3}"

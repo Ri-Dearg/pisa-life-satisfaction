@@ -1,0 +1,6 @@
+feature_set,model,fold,auc,pr_auc,brier,settings,survey_weights_in_fit,fit_key
+Core + social media time (set A),TabPFN v2,0,0.8058361645768097,0.477095893634971,0.11075886710700494,"pretrained defaults, no tuning",False,47ddd61b338a
+Core + social media time (set A),TabPFN v2,1,0.8100231621181023,0.47476065515360416,0.11026876911944625,"pretrained defaults, no tuning",False,47ddd61b338a
+Core + social media time (set A),TabPFN v2,2,0.7932374441539974,0.4704353087213207,0.10726162814087592,"pretrained defaults, no tuning",False,47ddd61b338a
+Core + social media time (set A),TabPFN v2,3,0.786523720878628,0.4726336496680885,0.10799596487947603,"pretrained defaults, no tuning",False,47ddd61b338a
+Core + social media time (set A),TabPFN v2,4,0.8370386229080815,0.5722575130361632,0.10278124109836675,"pretrained defaults, no tuning",False,47ddd61b338a

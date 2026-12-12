@@ -1,0 +1,31 @@
+feature_set,model,fold,auc,pr_auc,brier,settings
+Extended (set B),Logistic regression,0,0.8131274989282513,0.4710016155604059,0.1115599143697124,{'C': 0.03}
+Extended (set B),Logistic regression,1,0.7982673069928725,0.4871080785166677,0.1100048450987,{'C': 0.03}
+Extended (set B),Logistic regression,2,0.7831377055307025,0.453293425475704,0.1114318288978855,{'C': 0.03}
+Extended (set B),Logistic regression,3,0.7884074737519357,0.4647437393227078,0.108559408023863,{'C': 0.03}
+Extended (set B),Logistic regression,4,0.8349776636798568,0.5616039484844466,0.103921725578773,{'C': 0.03}
+Extended (set B),Random forest,0,0.8189947736751026,0.4723131730744173,0.111103472952088,{'min_samples_leaf': 25}
+Extended (set B),Random forest,1,0.8133949694701521,0.5085455187986173,0.1082858969810268,{'min_samples_leaf': 10}
+Extended (set B),Random forest,2,0.8185779297958931,0.4855435648734939,0.1085770417130136,{'min_samples_leaf': 25}
+Extended (set B),Random forest,3,0.7984897386025279,0.5028046987016382,0.1099966275640883,{'min_samples_leaf': 25}
+Extended (set B),Random forest,4,0.843611223390752,0.5825955254515457,0.1099043830121417,{'min_samples_leaf': 25}
+Extended (set B),Gradient boosting,0,0.8240049711259593,0.4874958096344209,0.1080174923445574,"{'max_depth': 2, 'learning_rate': 0.03}"
+Extended (set B),Gradient boosting,1,0.8107698670630812,0.4953792065966831,0.1083196445883673,"{'max_depth': 2, 'learning_rate': 0.03}"
+Extended (set B),Gradient boosting,2,0.8060419260465896,0.5023968451456103,0.1044181270469639,"{'max_depth': 2, 'learning_rate': 0.03}"
+Extended (set B),Gradient boosting,3,0.7980545703596602,0.4813440437456842,0.1063994327303818,"{'max_depth': 2, 'learning_rate': 0.03}"
+Extended (set B),Gradient boosting,4,0.8419009575252586,0.5731896456508808,0.1032297095953792,"{'max_depth': 2, 'learning_rate': 0.03}"
+Extended (set B),EBM,0,0.821901985158433,0.4731128881162564,0.1092846613630286,{'interactions': 5}
+Extended (set B),EBM,1,0.8142407719806947,0.5075701973109693,0.1068482388858691,{'interactions': 0}
+Extended (set B),EBM,2,0.8029555636163257,0.4725027835630451,0.1084990360833495,{'interactions': 5}
+Extended (set B),EBM,3,0.8015535671460867,0.4892187105175373,0.1062642598050717,{'interactions': 5}
+Extended (set B),EBM,4,0.8461639418670343,0.5725416527555359,0.1031761390697632,{'interactions': 5}
+Extended (set B),Neural network (unweighted),0,0.8240986072758087,0.4973857392281627,0.1074707866670589,"{'hidden': (64, 32), 'alpha': 3.0}"
+Extended (set B),Neural network (unweighted),1,0.8048764209753403,0.5047242690887618,0.1076741908295215,"{'hidden': (64, 32), 'alpha': 3.0}"
+Extended (set B),Neural network (unweighted),2,0.7813843573157653,0.4620397308167046,0.1098723594056596,"{'hidden': (32,), 'alpha': 3.0}"
+Extended (set B),Neural network (unweighted),3,0.7965985020565418,0.4816087273454952,0.1076682550187576,"{'hidden': (64, 32), 'alpha': 3.0}"
+Extended (set B),Neural network (unweighted),4,0.8352261273192303,0.5626895840218046,0.1064538043241318,"{'hidden': (64, 32), 'alpha': 3.0}"
+Extended (set B),Neural network,0,0.8243643733315495,0.4992036662694658,0.10699585870243873,"{'hidden': (64, 32), 'alpha': 3.0}"
+Extended (set B),Neural network,1,0.8033684387629654,0.503422844850244,0.10772132418821548,"{'hidden': (64, 32), 'alpha': 3.0}"
+Extended (set B),Neural network,2,0.78695706947957,0.4664994374869749,0.10916380558154867,"{'hidden': (32,), 'alpha': 3.0}"
+Extended (set B),Neural network,3,0.7948938694604986,0.47675807295141187,0.1080962717595382,"{'hidden': (64, 32), 'alpha': 3.0}"
+Extended (set B),Neural network,4,0.8345498476964733,0.5644671206685684,0.1063928902675762,"{'hidden': (64, 32), 'alpha': 3.0}"

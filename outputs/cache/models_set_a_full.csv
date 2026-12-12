@@ -1,0 +1,31 @@
+feature_set,model,fold,auc,pr_auc,brier,settings,fit_key
+Core + social media time (set A),Neural network (unweighted),0,0.8056161730865312,0.4859103076509611,0.1102824928177092,"{'hidden': (64, 32), 'alpha': 3.0}",
+Core + social media time (set A),Neural network (unweighted),1,0.7992089461126378,0.4868107354490699,0.1110533512000036,"{'hidden': (128, 64), 'alpha': 3.0}",
+Core + social media time (set A),Neural network (unweighted),2,0.7664196624610397,0.4467662178918979,0.1117321116408245,"{'hidden': (64, 32), 'alpha': 0.3}",
+Core + social media time (set A),Neural network (unweighted),3,0.7769173357229928,0.4522009833183665,0.1104289045994267,"{'hidden': (128, 64), 'alpha': 3.0}",
+Core + social media time (set A),Neural network (unweighted),4,0.8271477286265074,0.552735302030852,0.1070187002145998,"{'hidden': (64, 32), 'alpha': 0.3}",
+Core + social media time (set A),Logistic regression,0,0.8016177675700422,0.4677027405389903,0.1108633470339943,{'C': 0.03},73f773eb9f99
+Core + social media time (set A),Logistic regression,1,0.802027104825237,0.4888543976662514,0.1092796603861495,{'C': 0.03},73f773eb9f99
+Core + social media time (set A),Logistic regression,2,0.76795133402267,0.4440781081317868,0.1113848938932755,{'C': 0.03},73f773eb9f99
+Core + social media time (set A),Logistic regression,3,0.7800955291860265,0.4516914016336631,0.1096053218829015,{'C': 0.03},73f773eb9f99
+Core + social media time (set A),Logistic regression,4,0.8339965643997441,0.580956771288365,0.1037592147761022,{'C': 0.03},73f773eb9f99
+Core + social media time (set A),Random forest,0,0.7970713991970599,0.4426052218511219,0.1138914339760905,{'min_samples_leaf': 50},0d403871329d
+Core + social media time (set A),Random forest,1,0.8120422670821057,0.4829148824761602,0.1115993865378932,{'min_samples_leaf': 50},0d403871329d
+Core + social media time (set A),Random forest,2,0.7948512242068572,0.4609969991388461,0.1101751908905885,{'min_samples_leaf': 50},0d403871329d
+Core + social media time (set A),Random forest,3,0.7827938760025004,0.4462303034575863,0.1107242833218707,{'min_samples_leaf': 25},0d403871329d
+Core + social media time (set A),Random forest,4,0.8365795079809181,0.5665279247530913,0.1087442835152742,{'min_samples_leaf': 25},0d403871329d
+Core + social media time (set A),Gradient boosting,0,0.8006992768003054,0.4526516151612427,0.1126331253801089,"{'max_depth': 2, 'learning_rate': 0.03}",857b8e68e80a
+Core + social media time (set A),Gradient boosting,1,0.8010477274405283,0.4808045748961982,0.1105350690568449,"{'max_depth': 2, 'learning_rate': 0.03}",857b8e68e80a
+Core + social media time (set A),Gradient boosting,2,0.7889568421667104,0.4696052194500795,0.1067737873914429,"{'max_depth': 2, 'learning_rate': 0.03}",857b8e68e80a
+Core + social media time (set A),Gradient boosting,3,0.7834751599470916,0.4673556875289559,0.1089916157998214,"{'max_depth': 2, 'learning_rate': 0.03}",857b8e68e80a
+Core + social media time (set A),Gradient boosting,4,0.8405945811683279,0.5824168791236005,0.1029993769429357,"{'max_depth': 2, 'learning_rate': 0.03}",857b8e68e80a
+Core + social media time (set A),EBM,0,0.8080846421379194,0.46975492700330457,0.11013782741807081,{'interactions': 0},12e7382b7cbe
+Core + social media time (set A),EBM,1,0.8118790460713405,0.48397252055259704,0.1087703867131964,{'interactions': 0},12e7382b7cbe
+Core + social media time (set A),EBM,2,0.7842509481170958,0.4512368369638725,0.10923487315840893,{'interactions': 0},12e7382b7cbe
+Core + social media time (set A),EBM,3,0.7932295536502767,0.4641080521508288,0.10789342108913973,{'interactions': 0},12e7382b7cbe
+Core + social media time (set A),EBM,4,0.8364933135057344,0.5524542883581965,0.10474056279584516,{'interactions': 5},12e7382b7cbe
+Core + social media time (set A),Neural network,0,0.8055817280370139,0.4834698400824407,0.1098958246128419,"{'hidden': (64, 32), 'alpha': 3.0}",4199c0922ac9
+Core + social media time (set A),Neural network,1,0.7976235767008356,0.4854687501937524,0.11033740323294443,"{'hidden': (128, 64), 'alpha': 3.0}",4199c0922ac9
+Core + social media time (set A),Neural network,2,0.765333725855788,0.4355721405553043,0.11244081426162138,"{'hidden': (64, 32), 'alpha': 1.0}",4199c0922ac9
+Core + social media time (set A),Neural network,3,0.7764778044545367,0.45733928451530403,0.11048944357737349,"{'hidden': (128, 64), 'alpha': 3.0}",4199c0922ac9
+Core + social media time (set A),Neural network,4,0.827607030513867,0.5549546343099052,0.10718485716631852,"{'hidden': (128, 64), 'alpha': 3.0}",4199c0922ac9
