@@ -234,3 +234,6 @@ _backup_*.zip
 
 # VSCode settings
 .vscode/settings.json
+
+# Paper
+paper/sage-latex-template/
