@@ -1,0 +1,52 @@
+\documentclass[Afour,sageh,times]{sagej}
+\usepackage{moreverb,url}
+\usepackage[colorlinks,bookmarksopen,bookmarksnumbered,citecolor=red,urlcolor=red]{hyperref}
+\def\volumeyear{2026}
+\setcounter{secnumdepth}{3}
+
+\begin{document}
+
+\runninghead{Sheridan}
+
+\title{Does screen time predict low life satisfaction? An analysis of Irish 15-year-olds in PISA 2025}
+
+\author{Rory Sheridan\affilnum{1}}
+
+\affiliation{\affilnum{1}Technological University Dublin, Ireland}
+
+\corrauth{Rory Sheridan, Technological University Dublin, Ireland.}
+
+\email{a00082654@mytudublin.ie}
+
+\begin{abstract}
+\end{abstract}
+
+\keywords{Life satisfaction, social media, adolescents, PISA 2025, explainable boosting machine, fairness}
+
+\maketitle
+
+\bibliographystyle{SageH}
+\bibliography{references}
+
+\end{document}
+
+% Notes: ### What to take from this
+Numbers are for the EBM on set A with the top 16% flagged.
+- **One ranking gap stands out: gender.** The model separates girls with and without low life satisfaction better than boys (AUC 0.824 against 0.783; ABROCA 0.042, p = 0.01). It's the only comparison where the ROC curves differ by more than chance, and all four models show it, so it isn't one model's quirk: the set A answers pick up boys' low life satisfaction less well.
+- **The flag follows the base rates.** Where low life satisfaction is more common (girls, the lowest SES quarter, second-generation students, students who can't afford leisure activities), more students are flagged, more of those with low life satisfaction are caught, and more are flagged by mistake. A flag means about the same thing in each group: every PPV gap includes 0 except material deprivation. This is the pattern the impossibility results predict for a calibrated model when base rates differ.
+- **The gap that matters most for a supportive check-in is boys.** 40% of boys with low life satisfaction are flagged against 54% of girls (−14 points, 95% interval −20 to −7). Boys in the upper half of SES fare worst (33%).
+- **The model understates risk for students who can't afford leisure activities**: 50% of them have low life satisfaction, against 35% predicted on average (95% interval for the difference from other students: −24 to −7 points). Material deprivation isn't in set A, it's in set B. They're still flagged far more than others, because their other answers put them high. It's a small group (105 students), but it's a fairness argument for set B.
+- **Leaving the protected answers out doesn't fix the gender gap.** It costs no accuracy (EBM 0.806 both ways) and the boys' TPR gap barely moves (EBM −15.0 to −13.3, change within chance; logistic regression −9.0 to −9.4). The other answers predict gender well (AUC 0.74). It does narrow the second-generation gap and, for logistic regression, the SES gap, but it widens logistic regression's first-generation gap by about 6 points, the knock-on effect Dang et al. (2024) warn about.
+- **Social media time doesn't change who's flagged.** Adding it moves 2.3% of students across the threshold, and only one gap changes by more than chance, slightly: second-generation students are flagged 1.3 points more.
+- **A separate threshold for boys narrows the TPR gap from 14 to 6 points but doesn't close it**, because Dang et al.'s method targets the population's TPR (47.5%), not girls' (53.7%). It flags 1.8 points more students, about two-thirds of the extra flags are false positives, and it uses gender directly in the decision.
+  - **Which gap to prioritise is a value judgement, not a statistical one.** For an offer of support, a missed student (TPR) arguably costs more than an extra check-in; for anything stigmatising or punitive, false positives would weigh more. The write-up should say which use it assumes.
+  - **Changing the model doesn't help.** On core and on set A, every model ranks boys less well than girls/other: within-gender AUC gaps of 0.03–0.04, ABROCA 0.032–0.044, larger than chance for 5 of the 7 models on each set. Logistic regression and the neural network have the smallest ABROCA (0.032 on set A, p = 0.09 for both), but they're also the two least accurate overall. Social media time makes no difference either way (median ABROCA 0.039 on core, 0.038 on set A).
+  - **Set B narrows the ranking gap.** Boys' AUC rises more than girls' (median +0.019 against +0.006), median ABROCA falls from 0.038 to 0.026, and no model's ABROCA is larger than chance on set B (p = 0.07–0.28). Paired against set A, the narrowing of the AUC gap is clear for random forest (+0.022 [+0.002, +0.040]) and gradient boosting (+0.020 [+0.006, +0.033]), but not for the EBM (+0.010 [−0.007, +0.025]) or logistic regression (+0.009 [−0.008, +0.023]). For the main model it's a direction, not an established result.
+  - **The catch.** The block that helps is the one the 11 Nov decision left out of the main set, because self-rated traits can move with mood. Part of what it adds for boys may be the outcome showing up in the inputs: a boy who is struggling may rate his own perseverance or self-regulation lower. That would narrow the gap without the model knowing anything new about boys. This notebook can't separate the two.
+  - **A threshold closes the flagging gap, and it holds on other schools.** The boys' own threshold narrows the TPR gap from −13.2 to −5.7 points [−12.8, +1.1]. Equal TPR at the same capacity closes it (+0.7 [−6.4, +7.3]). Setting the thresholds on other schools moves these by less than a point (section 3), so notebook 06's section 9 wasn't flattered by being set and scored on the same students.
+  - **It can't touch the ranking gap.** Within-gender AUC and ABROCA are the same under every rule (0.783 against 0.824; ABROCA 0.042), because no score changes. The model still separates boys with and without low life satisfaction less well; the threshold only reaches further down the boys' scores to catch the same share.
+
+  **Where it fails**
+  1. **Someone pays for the extra flags.** The boys' own threshold flags 17.9% of students instead of 16.0%. If capacity stays at 16%, girls' TPR falls from 53.5% to 46.6%: about one in eight of the girls with low life satisfaction who were flagged lose their flag.
+  5. **Other gaps move.** Equal TPR between genders widens the gap between the lowest and highest SES quarters (15.1 → 19.8 points) and moves the shortfall onto girls in the middle: girls in Q3 drop from 40% to 30%. Boys in the top SES quarter, the boys notebook 06 found were missed most, reach only 36% even with their own threshold (62 boys, so read it loosely). A gender threshold fixes the gender average, not the boys who are missed most.
+  PISA samples schools first and students within them \citep[Annex A2]{oecdPISA2025Results2026}, so the test set and folds were split by school, as recommended for grouped data \citep{robertsCrossvalidation2017}."
