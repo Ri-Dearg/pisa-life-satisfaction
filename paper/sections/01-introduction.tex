@@ -1,24 +1,18 @@
 \section{Introduction}\label{sec:intro}
-% --- From the structure plan (draft 2, 11 Dec). Delete as you write. ---
-% Budget: About 1.3 pages, 750 words · RM Abstract and Introduction (20) · AI-ML problem,
-%     hypothesis and plan (10)
-% ---
 
 \subsection{Context and motivation}\label{sec:context}
-% --- From the structure plan (draft 2, 11 Dec). Delete as you write. ---
-% Key findings to use:
-% - Ireland is below the OECD average (your Q3: yes, there is an official source, and it's already
-%     in your Zotero). OECD (2026) Vol I, Annex B1, Table I.B1.3.79 "Students' life satisfaction":
-%     mean 6.88 (S.E. 0.04) vs OECD average 7.22; share at 0 to 4: 16.2% vs 13.8%. Ireland is 25th
-%     of the 33 OECD countries with data on the mean, with the 11th-highest share at 0 to 4 (68th
-%     of 85 countries and economies on the mean). The table's Excel (StatLink
-%     https://stat.link/5eaxdr) is attached to the Vol I item in Zotero.
-A higher percentage of Irish 15-year-olds report low life satisfaction (LLS) than the Organisation for Economic Co-operation and Development (OECD) average, at 16.2\% against 13.8\%. In the 2025 Programme for International Student Assessment (PISA), Ireland ranks 25th of 33 countries with data for life satisfaction, averaging 6.88 out of 10, below the OECD 7.22. \citep[Annex B1, Table I.B1.3.79]{oecdPISA2025Results2026}. The gaps for in socio-economic status and immigrant background are wider than the OECD average, while gender is narrower. \cite{oecdPISA2025Results2026}. PISA 2022 had comparable statistics, 18.9\% against 18.0\%, and a mean of 6.6 against 6.7. However, between the two survey waves the gap widened as many other countries improved much more than Ireland \citep[pp.~27--28]{educationalresearchcentre2025}.
+A higher percentage of Irish 15-year-olds report low life satisfaction (LLS) (0 to 4 out of 10) than the Organisation for Economic Co-operation and Development (OECD) average, at 16.2\% against 13.8\%. In the 2025 Programme for International Student Assessment (PISA), Ireland ranks 25th of 33 OECD countries with data for life satisfaction, averaging 6.88 out of 10, below the average of 7.22 \citep[Annex B1, Table I.B1.3.79]{oecdPISA2025Results2026}. Gaps by socio-economic status and immigrant background are wider than the OECD average, while gender is narrower \citep[Annex B1, Table I.B1.3.80]{oecdPISA2025Results2026}. PISA 2022 had comparable statistics, 18.9\% against 18.0\%, and a mean of 6.6 against 6.7 \citep[pp.~27--28]{educationalresearchcentre2025}. However, between the two survey waves the gap widened as many other countries improved much more than Ireland.
 
-In recent years, social media has come under scrutiny for its presence in teen's and children's lives: numerous age-restriction bans, algorithmic targeting and testing, and even AI generated Child Sexual Abuse Material content. This proposes the question: how much should teens use social media, and what is the impact of it on life satisfaction? The examination of this self-reported measure the goal of this study. The Goldilocks hypothesis states that there is an optimal level of use and has been observed in other studies on mental state. \citet{przybylskiLargeScaleTestGoldilocks2017} used a mental well-being scale with English adolescents and \citet{branniganVerificationGoldilocksHypothesis2023} examined symptoms rated by parents in activities in Irish 17-year-olds, both finding that moderate use was associated with better outcome than low or high use.
+In recent years, social media has come under scrutiny for its presence in teen's and children's lives: numerous age-restriction bans \citep{reuters2026bans}, algorithmic targeting and testing \citep{jones2026,reuters2025tiktok}, and even AI generated Child Sexual Abuse Material content \citep{forensicsGrokGeneratingFlood2026,OfcomUpdateInvestigation2026}. This proposes the question: what is the impact of social media use on life satisfaction? The examination of this self-reported measure the goal of this study. The Goldilocks hypothesis states that there is an optimal level of use and has been observed in other studies on mental state. \citet{przybylskiLargeScaleTestGoldilocks2017} used a mental well-being scale with English adolescents and \citet{branniganVerificationGoldilocksHypothesis2023} examined symptoms rated by parents in activities in Irish 17-year-olds, both finding that moderate use was associated with better outcome than non-use or heavy use.
 
 \subsection{Problem, hypotheses and plan}\label{sec:problem}
+The question is if social media usage adds anything to the prediction of LLS after other factors, such as school, family and background, are known. Can it be used of identify students at risk of LLS? The main hypothesis is the null:
 
+\begin{description}
+  \item[H0] Social media time adds nothing to the prediction of low life satisfaction once school, family and background are known.
+\end{description}
+
+H0 was tested as the change in the area under the receiver operating characteristic (ROC) curve (AUC) when four social media items were added to a core set of twelve features, on students from 34 schools on a held-out test set. Two initial hypothesis were considered: the link would be non-linear, as the Goldilocks hypothesis suggests, and that tree ensembles would outperform logistic regression. Section~\ref{sec:discussion} examines the results. The work followed CRISP-DM (Section~\ref{sec:lifecycle}) and the timeline in Section~\ref{sec:timeline}.
 
 \subsection{Research questions}\label{sec:rqs}
 
@@ -28,9 +22,15 @@ In recent years, social media has come under scrutiny for its presence in teen's
   \item[RQ3] Do AUC and error rates differ across groups, and does excluding these attributes reduce the gaps?
 \end{description}
 
+To answer these questions, four survey-weighted models are compared: logistic regression, random forest, gradient boosting, and an explainable boosting machine (EBM). RQ1 tests H0 across these models on the held-out schools. RQ2 uses the EBM to examine how predicted risk changes across social media usage bands and wif it differs by gender. RQ3 evaluates predictive fairness across gender, socio-economic status (SES), and immigrant background, testing whether excluding those attributes narrows group gaps. This is an analysis of what predicts LLS rather than a screening tool.
+
 \subsection{What this paper adds}\label{sec:adds}
-
-
+\begin{itemize}
+  \item A test of whether social media time adds to the prediction of LLS on students from unseen schools using PISA 2025.
+  \item A fairness and privacy audit of that prediction with survey weights: error rates at a fixed flag share, the absolute between-ROC area (ABROCA), leaving sensitive attributes out, and a proxy check.
+  \item An interpretable model (EBM) that splits heavy users' extra risk between social media and the other features.
+  \item An exploratory comparison of 37 countries.
+\end{itemize}
 \subsection{Research process and project life cycle}\label{sec:lifecycle}
 
 \subsection{Structure of the paper}\label{sec:structure}
