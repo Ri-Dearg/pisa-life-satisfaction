@@ -31,6 +31,16 @@ To answer these questions, four survey-weighted models are compared: logistic re
   \item An interpretable model (EBM) that splits heavy users' extra risk between social media and the other features.
   \item An exploratory comparison of 37 countries.
 \end{itemize}
+
 \subsection{Research process and project life cycle}\label{sec:lifecycle}
+The project followed the Cross-Industry Standard Process for Data Mining (CRISP-DM) \citep{chapman2000}. Figure~\ref{fig:crispdm} maps its six phases onto the project. Business understanding examined the topic, the research questions, and the human-centred element. Data understanding and preparation covered the choice of PISA 2025, splitting by school, and the analysis decisions. Modelling and evaluation is the choice of the models, explanation, fairness and the test run. Deployment is the report, video, slides and the code \citep[p.~14]{chapman2000}. It was necessary to return to phases to refine the analysis, re-evaluating the missing-data strategy, the OECD coding rule, the cross-country work, and refitting the models with survey weights.
+
+\begin{figure}[t]
+  \centering
+  \input{figures/crisp-dm}
+  \caption{The project's life cycle, following CRISP-DM. Dashed arrows are the loops back: (1) four missing-data strategies compared, fill + flag chosen; (2) the OECD coding rule adopted and an earlier recode withdrawn; (3) cross-country work cut to future work, then brought back as exploration; (4) the association models refitted with survey weights.}
+  \label{fig:crispdm}
+\end{figure}
 
 \subsection{Structure of the paper}\label{sec:structure}
+The rest of the paper is organised as follows. Section~\ref{sec:related} reviews related work and derives the research questions. Section~\ref{sec:method} describes the data, the split, the features, the models and the evaluation design. Section~\ref{sec:risks} covers the timeline, project risks and ethics. Section~\ref{sec:eval} reports the results for each research question and for the 37 countries. Section~\ref{sec:discussion} discusses results and their limits, Section~\ref{sec:conclusion} concludes, and Section~\ref{sec:contributions} answers the research questions.
