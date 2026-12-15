@@ -25,6 +25,7 @@
     \draw[fwd] (dp) -- (mo);
     \draw[fwd] (mo) -- (ev);
     \draw[fwd] (ev) -- (de);
+    \draw[fwd] (de) -- (bu);
     % loops back (caption explains 1 to 4)
     \draw[back] ([xshift=-5mm]mo.north) to[bend left=25] node[num]{1} ([xshift=-5mm]dp.south);
     \draw[back] (ev.north east) to[bend right=12] node[num, pos=0.55]{2} (dp.south west);
