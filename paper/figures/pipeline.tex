@@ -1,25 +1,38 @@
 % Figure 2: the analysis pipeline (TikZ). Numbers from notebooks 01 and 10.
+\pgfdeclarelayer{bg}
+\pgfsetlayers{bg,main}
 \resizebox{\textwidth}{!}{%
 \begin{tikzpicture}[
   font=\scriptsize,
-  box/.style={draw=black!70, rounded corners=2pt, fill=black!4, align=center,
-              text width=2.35cm, minimum height=1.75cm, inner sep=2.5pt},
-  testbox/.style={box, fill=orange!12, draw=orange!70!black},
+  box/.style={draw=black!70, rounded corners=2.5pt, fill=white, align=center,
+              text width=2.25cm, minimum height=1.75cm, inner sep=3pt},
+  trainbox/.style={box, fill=black!3},
+  testbox/.style={box, fill=orange!12, draw=orange!75!black, thick},
   arr/.style={-{Stealth[length=2mm]}, thick, black!70},
-  testarr/.style={-{Stealth[length=2mm]}, thick, dashed, orange!70!black},
-  node distance=4mm,
+  testarr/.style={-{Stealth[length=2mm]}, thick, dashed, orange!75!black},
+  node distance=4.5mm,
 ]
-\node[box] (data) {\textbf{PISA 2025 student file}\\ Ireland: 6,063 students with the outcome, in 172 schools};
-\node[box, right=of data] (split) {\textbf{Split by school}\\ Training: 4,852 students, 138 schools\\ Test: 1,211 students, 34 schools};
-\node[box, right=of split] (prep) {\textbf{Prepare (training)}\\ OECD coding rule; fill + flag for gaps; feature sets core, A, B, C};
-\node[box, right=of prep] (model) {\textbf{Model and tune}\\ LR, RF, GB, EBM; 5 outer $\times$ 3 inner school folds; survey weights};
-\node[box, right=of model] (audit) {\textbf{Explain and audit}\\ EBM curves, SHAP check; fairness at a 16\% flag share; 37 countries};
-\node[testbox, right=of audit] (test) {\textbf{Test once (1 Dec)}\\ AUC with intervals from resampling schools; fairness gaps};
+\node[box] (data) {\textbf{1. PISA 2025}\\[2pt] Ireland: 6,063\\ 172 schools\\ Target: LLS (0--4)};
+\node[box, right=of data] (split) {\textbf{2. Split by school}\\[2pt] Before exploration\\ Train: 138 schools\\ Test: 34 schools};
+\node[trainbox, right=7.5mm of split] (prep) {\textbf{3. Prepare}\\[2pt] OECD coding rule\\ Fill + flag missing\\ Sets: Core, A, B, C};
+\node[trainbox, right=of prep] (model) {\textbf{4. Model \& tune}\\[2pt] 4 weighted models\\ $5 \times 3$ nested\\ school folds};
+\node[trainbox, right=of model] (audit) {\textbf{5. Explain \& audit}\\[2pt] EBM curves \& SHAP\\ Fairness (16\% flag,\\ ABROCA)};
+\node[testbox, right=12mm of audit] (test) {\textbf{6. Single test run}\\[2pt] Frozen models\\ School-resampled\\ AUC \& fairness};
+
+\begin{pgfonlayer}{bg}
+  \path[draw=blue!45!black!45, dashed, fill=blue!4, rounded corners=3.5pt]
+    ($(prep.north west)+(-2.2mm,5.2mm)$) rectangle ($(audit.south east)+(2.2mm,-2.2mm)$);
+  \node[anchor=north, font=\scriptsize\bfseries, text=blue!45!black!85]
+    at ($(prep.north west)!0.5!(audit.north east)+(0,5.0mm)$)
+    {Training schools only (138 schools, $n = 4{,}852$)};
+\end{pgfonlayer}
+
 \draw[arr] (data) -- (split);
 \draw[arr] (split) -- (prep);
 \draw[arr] (prep) -- (model);
 \draw[arr] (model) -- (audit);
-\draw[arr] (audit) -- node[above, font=\tiny, align=center] {models\\ fixed} (test);
-\draw[testarr] (split.south) -- ++(0,-0.45) -| node[pos=0.25, below, font=\scriptsize]
-  {Test set sealed until 1 December: a code guard, opened once, run fingerprinted} (test.south);
+\draw[arr] (audit) -- node[pos=0.58, above, font=\tiny, align=center] {models\\ fixed} (test);
+\draw[testarr] (split.south) -- ++(0,-0.58) -| (test.south)
+  node[pos=0.25, below, font=\scriptsize, text=orange!60!black]
+  {Held-out test set (34 schools, $n = 1{,}211$): sealed by code guard, scored once, run fingerprinted};
 \end{tikzpicture}}
