@@ -60,11 +60,12 @@ Two mitigation methods are tried on the gender gap in training, each against its
   \label{fig:rq3}
 \end{figure}
 
-\subsection{Beyond Ireland: 37 countries and economies}\label{sec:countries}
+\subsection{Beyond Ireland: 37 countries}\label{sec:countries}
+An exploratory check across 37 countries uses training students only (Figure~\ref{fig:countries}; S-K). Social media time adds to the pooled EBM's AUC in 33 of 37 countries, by 0.002 on average, with the largest gain in Mongolia (\(+0.006\)), so the Irish null result is not an exception. Ireland's AUC (0.809) is the third highest, after Finland (0.838) and Iceland (0.828), while Morocco's is the lowest (0.676). Pooling also helps Ireland: the pooled models rank Irish students slightly better than Ireland's own models (set A: \(+0.0075\) for gradient boosting and \(+0.0024\) for the EBM). The gender ranking gap recurs. The pooled EBM ranks boys less well than girls in 31 of 37 (median AUC gap \(-0.021\), 95\% interval below 0 in 8). It does so even in all five countries where boys report more LLS than girls, so the ranking gap is not explained by base rates alone. Korea shows the largest calibration miss: 18.9\% of its students report LLS, against 10.2\% predicted, although it ranks in the top 8 of 37 for belonging, family support and feeling safe, and reports the least bullying.
 
 \begin{figure}[t]
   \centering
   \includegraphics[width=\columnwidth]{report/countries_strips}
-  \caption{37 countries and economies, set A, training students (exploratory). One dot per country; Ireland in orange. (a)~AUC that social media time adds to the pooled EBM. (b)~The pooled EBM's AUC for boys minus its AUC for girls.}
+  \caption{37 countries, set A, training students (exploratory). One dot per country; Ireland in orange. (a)~AUC that social media time adds to the pooled EBM. (b)~The pooled EBM's AUC for boys minus its AUC for girls.}
   \label{fig:countries}
 \end{figure}
