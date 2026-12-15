@@ -22,7 +22,7 @@ The study draws on three ALTAI requirements \citepalias{europeancommission.direc
 \begin{itemize}
   \item Transparency: the EBM is a glass-box model, and SHAP is used to cross-check gradient boosting.
   \item Diversity, non-discrimination and fairness: error rates at a fixed flag share and ABROCA are compared across groups; three mitigation methods are tried (Section~\ref{sec:evaldesign}).
-  \item Privacy and data governance: set C leaves out gender, SES and immigrant background; a proxy check measures if the remaining answers can predict sensitive attributes.
+  \item Privacy and data governance: set C leaves out gender, SES and immigrant background; a proxy check measures whether the remaining answers can predict sensitive attributes.
 \end{itemize}
 
 Removing sensitive attributes does not guarantee fairness: bias can persist in correlated features, and blanket fixes can worsen disparities elsewhere \citep[pp.~9--10]{dang2024}. The audit therefore reports group gaps both with and without sensitive attributes rather than assuming suppression helps (Section~\ref{sec:rq3}).
