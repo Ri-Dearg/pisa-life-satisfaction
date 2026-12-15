@@ -1,0 +1,18 @@
+% Table 3 (Section 3.4). Item codes from the PISA 2025 codebook.
+\begin{table}[t]
+  \small\sf\centering
+  \caption{Feature sets used in modelling (feature count in parentheses).}
+  \label{tab:features}
+  \begin{tabularx}{\columnwidth}{@{}>{\raggedright\arraybackslash\hsize=0.55\hsize}X
+      >{\raggedright\arraybackslash\hsize=1.65\hsize}X
+    >{\raggedright\arraybackslash\hsize=0.8\hsize}X@{}}
+    \toprule
+    Set & Features & Role \\
+    \midrule
+    Core (12) & School belonging, family support, feeling safe, teacher support (science), bullying, classroom discipline (science), exercise, SES (ESCS), gender, immigrant background, paid work, grade & Baseline for H0 \\
+    A (16) & Core + 4 social media items: browsing and chatting, weekdays and weekends & H0 test: A minus Core \\
+    B (41) & A + 25 items: material deprivation, home possessions, social-emotional skills & Extended benchmark \\
+    C (13) & A minus gender, SES and immigrant background & Privacy test (RQ3) \\
+    \bottomrule
+  \end{tabularx}
+\end{table}
