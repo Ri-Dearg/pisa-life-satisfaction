@@ -1,0 +1,49 @@
+\section{Evaluation and experiments}\label{sec:eval}
+
+\subsection{Model comparison}\label{sec:comparison}
+Table~\ref{tab:models} reports the weighted AUC for each model across the three feature sets. In the training folds on set A, six models finish within 0.017 AUC of each other, whereas KNN and SVM perform worse. TabPFN 3.5 leads the EBM by 0.005 in 4 of 5 folds without tuning, but sits outside RQ1 because it is unweighted. Among the RQ1 models, the EBM leads and reaches 0.811 [0.769, 0.849] on the test set. Every test AUC across the core, set A and set B lies within that model's training-fold range. The EBM is well calibrated on average on the test set (16.4\% mean predicted risk against 16.3\% observed). With 34 test schools, test intervals span about \(\pm 0.04\).
+
+The initial hypothesis that ensembles outperform logistic regression is only partly supported. On set A, the EBM leads by 0.012 [\(-0.003\), \(+0.028\)] (higher in 93.5\% of resamples), and random forest and gradient boosting lead by 0.007 and 0.006, with intervals that include 0. The advantage is clear only on set B: \(+0.020\) [\(+0.007\), \(+0.034\)] for the EBM and \(+0.016\) [\(+0.002\), \(+0.032\)] for random forest.
+
+\input{tables/t7-models}
+
+\subsection{RQ1: does social media add predictive value?}\label{sec:rq1}
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\columnwidth]{report/rq1_auc_change}
+  \caption{Change in test AUC when the four social media items are added to the core (orange), with 95\% intervals from resampling the 34 test schools. Every interval includes 0. Two other differences on the same test set are shown in grey for scale.}
+  \label{fig:rq1}
+\end{figure}
+
+\subsection{RQ2: how does risk vary with hours, and by gender?}\label{sec:rq2}
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\columnwidth]{report/rq2_risk_by_band}
+  \caption{Low life satisfaction by weekday social media browsing time, training students, weighted. Bars: observed. Line: the EBM's average predicted risk with all four social media items set to each band and every other answer unchanged. Arrows: the rise from 1--3 to 7+ hours, in percentage points.}
+  \label{fig:rq2}
+\end{figure}
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\columnwidth]{report/rq2_importance}
+  \caption{Importance of each feature to the EBM (set A, training students): the weighted mean absolute contribution of each answer, missing-value flag included, to the EBM's score in log-odds. Orange: the four social media items. Hatched: their sum.}
+  \label{fig:importance}
+\end{figure}
+\subsection{RQ3: fairness and privacy}\label{sec:rq3}
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\columnwidth]{report/rq3_flags_vs_rates}
+  \caption{Share of students flagged against share with low life satisfaction, by group, when the EBM (set A) flags the top 16\% of risk scores. Training students, out-of-fold predictions. Groups above the dashed line are flagged more often than their share with low life satisfaction. Students who cannot afford leisure activities (2\%) lie off the scale: 49.7\% with low life satisfaction, 52.4\% flagged.}
+  \label{fig:rq3}
+\end{figure}
+
+\subsection{Beyond Ireland: 37 countries and economies}\label{sec:countries}
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\columnwidth]{report/countries_strips}
+  \caption{37 countries and economies, set A, training students (exploratory). One dot per country; Ireland in orange. (a)~AUC that social media time adds to the pooled EBM. (b)~The pooled EBM's AUC for boys minus its AUC for girls.}
+  \label{fig:countries}
+\end{figure}
