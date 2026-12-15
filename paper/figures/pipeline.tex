@@ -1,0 +1,25 @@
+% Figure 2: the analysis pipeline (TikZ). Numbers from notebooks 01 and 10.
+\resizebox{\textwidth}{!}{%
+\begin{tikzpicture}[
+  font=\scriptsize,
+  box/.style={draw=black!70, rounded corners=2pt, fill=black!4, align=center,
+              text width=2.35cm, minimum height=1.75cm, inner sep=2.5pt},
+  testbox/.style={box, fill=orange!12, draw=orange!70!black},
+  arr/.style={-{Stealth[length=2mm]}, thick, black!70},
+  testarr/.style={-{Stealth[length=2mm]}, thick, dashed, orange!70!black},
+  node distance=4mm,
+]
+\node[box] (data) {\textbf{PISA 2025 student file}\\ Ireland: 6,063 students with the outcome, in 172 schools};
+\node[box, right=of data] (split) {\textbf{Split by school}\\ Training: 4,852 students, 138 schools\\ Test: 1,211 students, 34 schools};
+\node[box, right=of split] (prep) {\textbf{Prepare (training)}\\ OECD coding rule; fill + flag for gaps; feature sets core, A, B, C};
+\node[box, right=of prep] (model) {\textbf{Model and tune}\\ LR, RF, GB, EBM; 5 outer $\times$ 3 inner school folds; survey weights};
+\node[box, right=of model] (audit) {\textbf{Explain and audit}\\ EBM curves, SHAP check; fairness at a 16\% flag share; 37 countries};
+\node[testbox, right=of audit] (test) {\textbf{Test once (1 Dec)}\\ AUC with intervals from resampling schools; fairness gaps};
+\draw[arr] (data) -- (split);
+\draw[arr] (split) -- (prep);
+\draw[arr] (prep) -- (model);
+\draw[arr] (model) -- (audit);
+\draw[arr] (audit) -- node[above, font=\tiny, align=center] {models\\ fixed} (test);
+\draw[testarr] (split.south) -- ++(0,-0.45) -| node[pos=0.25, below, font=\scriptsize]
+  {Test set sealed until 1 December: a code guard, opened once, run fingerprinted} (test.south);
+\end{tikzpicture}}
