@@ -20,9 +20,9 @@ The dataset is the OECD's public-use file of anonymised secondary data on minors
 
 The study draws on three ALTAI requirements \citepalias{europeancommission.directorategeneralforcommunicationsnetworkscontentandtechnology.AssessmentListTrustworthy2020}:
 \begin{itemize}
-  \item Transparency: the EBM is a glass-box model, and SHAP explains gradient boosting to cross-check the EBM's feature ranking.
-  \item Diversity, non-discrimination and fairness: error rates at a fixed flag share and ABROCA are compared across groups; three mitigation methods are tried (Section~\ref{sec:evaldesign}).
-  \item Privacy and data governance: set C leaves out gender, SES and immigrant background; a proxy check measures whether the remaining answers can predict sensitive attributes.
+  \item \textbf{Transparency:} the EBM is a glass-box model, and SHAP explains gradient boosting to cross-check the EBM's feature ranking.
+  \item \textbf{Diversity, non-discrimination and fairness:} error rates at a fixed flag share and ABROCA are compared across groups; three mitigation methods are tried (Section~\ref{sec:evaldesign}).
+  \item \textbf{Privacy and data governance:} set C leaves out gender, SES and immigrant background; a proxy check measures whether the remaining answers can predict sensitive attributes.
 \end{itemize}
 
 Removing sensitive attributes does not guarantee fairness: bias can persist in correlated features, and one-size-fits-all fixes can accentuate biases \citep[pp.~9--10]{dang2024}. The audit therefore reports group gaps both with and without sensitive attributes rather than assuming suppression helps (Section~\ref{sec:rq3}).
