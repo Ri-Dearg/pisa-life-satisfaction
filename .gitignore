@@ -219,10 +219,13 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 
-# CA1: raw PISA data (too large); processed extracts are tracked
+# CA1: PISA data. The OECD's terms of use forbid redistributing it, so no
+# student-level file is tracked; download the data from the OECD (see README).
+# Notebook 01 rebuilds data/processed/ and the split file.
 data/*
 !data/processed/
-data/processed/oof_*.parquet
+data/processed/*.parquet
+outputs/tables/split_ireland.csv
 .DS_Store
 
 
