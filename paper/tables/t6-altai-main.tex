@@ -1,0 +1,22 @@
+% ALTAI requirements for the paper's Section 4.3, drafted by Claude, 16 Dec 2026.
+% Main-paper version of tables/t6-altai.tex (which stays in supplement S-N and
+% uses the supplement's \paper{} macro). Say the study drew on ALTAI, not that
+% it completed the checklist.
+\begin{table*}[t]
+\small\sf\centering
+\caption{The three ALTAI requirements this study draws on \citepalias{europeancommission.directorategeneralforcommunicationsnetworkscontentandtechnology.AssessmentListTrustworthy2020}.}
+\label{tab:altai}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash\hsize=0.6\hsize}X
+  >{\raggedright\arraybackslash\hsize=1.2\hsize}X
+  >{\raggedright\arraybackslash\hsize=1.2\hsize}X@{}}
+\toprule
+Requirement & What this study does & What it finds \\
+\midrule
+\textbf{Transparency} & Glass-box EBM curves; SHAP on gradient boosting cross-checks feature ranking & Belonging and family support lead; social media items rank 10th to 13th of 16 (Section~\ref{sec:rq2}) \\
+\addlinespace[4pt]
+\textbf{Diversity, non-discrimination and fairness} & Flag share, error rates, calibration, and ABROCA by group at a fixed flag share; set B and threshold rules tried on the gender gap & Flags follow base rates; the SES gap holds on test; the gender gap is neither confirmed nor ruled out (Section~\ref{sec:rq3}) \\
+\addlinespace[4pt]
+\textbf{Privacy and data governance} & Group results only; set C leaves out gender, SES, and immigrant background; proxy check & No accuracy lost and gaps not closed; other answers predict gender at AUC 0.743 (Section~\ref{sec:rq3}) \\
+\bottomrule
+\end{tabularx}
+\end{table*}
