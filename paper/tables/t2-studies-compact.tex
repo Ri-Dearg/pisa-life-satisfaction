@@ -1,0 +1,26 @@
+% Compact studies table for Section 2 (drafted by Claude, 16 Dec 2026).
+% Cells come from the full table (tables/t2-studies.tex, supplement S-M),
+% shortened to the design choices that define the gap. Sizes and findings
+% stay in the text.
+\begin{table*}[t]
+\small\sf\centering\setlength{\tabcolsep}{3pt}
+\caption{Design of the main studies reviewed. Only this study combines social media time, a test on unseen schools, survey weights, and a fairness check. \checkmark{} yes; \(\times\) no; -- not stated; n/a not applicable.}
+\label{tab:design}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lllllcc@{}}
+\toprule
+Study & Data & Outcome & Exposure & Validation & Weights & Fairness \\
+\midrule
+\citet{przybylskiLargeScaleTestGoldilocks2017} & England, age 15 & Well-being scale & Screen time & None & -- & \(\times\) \\
+\citet{branniganVerificationGoldilocksHypothesis2023} & Ireland, age 17 & Symptoms & Screen time & None & \checkmark & \(\times\) \\
+\citet{orben2019} & UK panel, ages 10--15 & Life satisfaction & Social media & None & -- & \(\times\) \\
+\citet{nennstiel2026} & PISA 2022, 24 countries & Life satisfaction & Social media & None & \checkmark & \(\times\) \\
+\citet{lim2026} & PISA 2022, 10 countries & LIFESAT index & Social media & None & \checkmark & \(\times\) \\
+\citet{twenge2026} & PISA 2022, 47 countries & LLS & Social media & None & -- & \(\times\) \\
+\citet{kingIdentifyingTopPredictors2024} & PISA 2018, 71 countries & Life satisfaction & None & Random folds & -- & \(\times\) \\
+\citet{gardnerEvaluatingFairnessPredictive2019} & 44 online courses & Dropout & None & Later session & n/a & \checkmark \\
+\citet{dang2024} & 4 health datasets & Depression & None & \(k\)-fold CV & -- & \checkmark \\
+\midrule
+This study & PISA 2025, Ireland & LLS & Social media & Unseen schools & \checkmark & \checkmark \\
+\bottomrule
+\end{tabular*}
+\end{table*}
