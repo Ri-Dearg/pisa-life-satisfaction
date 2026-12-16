@@ -187,6 +187,12 @@ def rq3():
         ("Immigrant background", "Second-generation"): ("Second-generation", -1.3, -1.6, "right", True),
         ("Immigrant background", "First-generation"): ("First-generation", -0.45, 0.0, "right", False),
     }
+    highlight = {
+        ("Gender", "Girls/other"),
+        ("Gender", "Boys"),
+        ("Socio-economic status", "Q1 (lowest)"),
+        ("Socio-economic status", "Q4 (highest)"),
+    }
     fig, ax = plt.subplots(figsize=(COL_W, 66 * MM))
     lim = (8, 27)
     ax.plot(lim, lim, color=INK_2, lw=0.6, ls=(0, (3, 2)), zorder=1)
@@ -194,16 +200,24 @@ def rq3():
             rotation_mode="anchor", ha="left", va="top")
     for key, (name, dx, dy, ha, leader) in show.items():
         xv, yv = g.loc[key, "low LS %"], g.loc[key, "Flagged %"]
-        ax.plot(xv, yv, "o", color=INK, ms=4, mec="white", mew=0.6, zorder=3)
+        key_dot = key in highlight
+        dot_col = HIGHLIGHT if key_dot else CONTEXT
+        txt_col = INK if key_dot else INK_2
+        ms = 4.6 if key_dot else 3.8
+        z = 4 if key_dot else 3
+        ax.plot(xv, yv, "o", color=dot_col, ms=ms, mec="white", mew=0.6, zorder=z)
         box = dict(boxstyle="square,pad=0.05", fc="white", ec="none")
         if leader:
-            ax.annotate(name, xy=(xv, yv), xytext=(xv + dx, yv + dy), fontsize=6.3, color=INK,
-                        ha=ha, va="center", zorder=4, bbox=box,
-                        arrowprops=dict(arrowstyle="-", lw=0.5, color=INK_2,
+            ax.annotate(name, xy=(xv, yv), xytext=(xv + dx, yv + dy), fontsize=6.3, color=txt_col,
+                        fontweight="bold" if key_dot else "normal",
+                        ha=ha, va="center", zorder=z + 1, bbox=box,
+                        arrowprops=dict(arrowstyle="-", lw=0.6 if key_dot else 0.5,
+                                        color=HIGHLIGHT if key_dot else CONTEXT,
                                         shrinkA=1, shrinkB=2.5))
         else:
-            ax.text(xv + dx, yv + dy, name, fontsize=6.3, color=INK, ha=ha, va="center",
-                    zorder=4, bbox=box)
+            ax.text(xv + dx, yv + dy, name, fontsize=6.3, color=txt_col,
+                    fontweight="bold" if key_dot else "normal",
+                    ha=ha, va="center", zorder=z + 1, bbox=box)
     ax.set_xlim(*lim)
     ax.set_ylim(*lim)
     ax.set_aspect("equal")
