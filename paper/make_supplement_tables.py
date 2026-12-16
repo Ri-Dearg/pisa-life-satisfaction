@@ -165,7 +165,7 @@ for m in order:
         x = d[(d.model == m) & (d.feature_set == s)].iloc[0]
         r += [f"{num(x['auc'])} ({num(x['auc_fold_sd'])})", num(x['pr_auc']), num(x['brier'])]
     rows.append(r)
-table('sg_models', 'Every model on each feature set: AUC (fold standard deviation), PR-AUC and Brier score '
+table('sg_models', 'Every model on each feature set: AUC (fold standard deviation), PR-AUC, and Brier score '
       '(five school folds, training students, weighted scoring).', 'tab:s-models', 'lrrrrrrrrr',
       r' & \multicolumn{3}{c}{Core} & \multicolumn{3}{c}{Set A} & \multicolumn{3}{c}{Set B} \\'
       r' \cmidrule(lr){2-4}\cmidrule(lr){5-7}\cmidrule(lr){8-10}'
@@ -343,7 +343,7 @@ for (m, comp), gg in d.groupby(['model', 'comparison'], sort=False):
                  num(gg.loc['AUC', 'gap before'], 3, True), num(gg.loc['AUC', 'gap after'], 3, True),
                  num(gg.loc['TPR', 'gap before'], 1, True), num(gg.loc['TPR', 'gap after'], 1, True),
                  f"{num(gg.loc['TPR', 'change'], 1, True)} {ci(gg.loc['TPR', 'ci_low'], gg.loc['TPR', 'ci_high'], 1)}"])
-table('sj_setc', 'Leaving out the protected answers (set C against set A): AUC and TPR gaps before and after '
+table('sj_setc', 'Excluding sensitive attributes (set C against set A): AUC and TPR gaps before and after '
       '(training students, quick settings).', 'tab:s-setc', 'llrrrrr',
       r'Model & Comparison & \multicolumn{2}{c}{AUC gap} & \multicolumn{2}{c}{TPR gap (pp)} & TPR change \\'
       r' \cmidrule(lr){3-4}\cmidrule(lr){5-6} & & Set A & Set C & Set A & Set C & [95\% interval]', rows,
@@ -432,7 +432,7 @@ for _, r in d.iterrows():
             s += f' ({int(rk)})'
         cells.append(s)
     rows.append(cells)
-table('sk_profiles', 'Profiles of Ireland, Korea, Finland and Mongolia against the median of the 37 countries.',
+table('sk_profiles', 'Profiles of Ireland, Korea, Finland, and Mongolia against the median of the 37 countries.',
       'tab:s-profiles', 'lrrrrrrr', 'Country & ' + ' & '.join(heads), rows, size=r'\scriptsize',
       note='Ranks out of 37 (1 = highest). The weekend column is the ratio of LLS rates. Source: notebook 09.')
 

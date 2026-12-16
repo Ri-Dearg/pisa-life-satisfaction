@@ -3,7 +3,7 @@
 % 13 Dec); the last column uses this study's own checks.
 \begin{table}[htbp]
 \centering\footnotesize
-\caption{Best practice for machine learning on survey data: practice in the studies reviewed, this study's choice and the evidence from this study's checks.}
+\caption{Best practice for machine learning on survey data: practice in the studies reviewed, this study's choice, and the evidence from this study's checks.}
 \label{tab:practice}
 \begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash\hsize=0.55\hsize}X
   >{\raggedright\arraybackslash\hsize=1.1\hsize}X
@@ -15,7 +15,7 @@ Choice & Practice in the studies reviewed & This study & Evidence from checks \\
 Validation & Random ten-fold cross-validation, 10 repeats; nesting modelled in a second step \citep{kingIdentifyingTopPredictors2024} & Test set and folds split by school \citep{roberts2017} & Ireland's school intraclass correlation 0.007; school and random folds both AUC 0.797; \(+0.0004\) across 34 countries \\
 Survey design & Weights not mentioned \citep{kingIdentifyingTopPredictors2024}; weighted \citep{branniganVerificationGoldilocksHypothesis2023} & Final student weight in every fit and score; 80 BRR replicates for standard errors \citep{oecd2024} & Reproduces OECD Table I.B1.3.79; weights run from 7.2 to 24.6 per student \\
 Outcome & 0--10 score \citep{kingIdentifyingTopPredictors2024}; 14-item scale \citep{przybylskiLargeScaleTestGoldilocks2017} & OECD's 0--4 band \citep{oecd2019}, middle band kept \citep{preacher2005}; 0--10 as a check & Dropping the 5--6 band would inflate AUC from 0.797 to 0.836 \\
-Metrics & \(R^2\) and mean squared error \citep{kingIdentifyingTopPredictors2024} & Weighted AUC, PR-AUC and Brier score; paired differences & 95\% intervals from 1,000 resamples of the 34 test schools \\
+Metrics & \(R^2\) and mean squared error \citep{kingIdentifyingTopPredictors2024} & Weighted AUC, PR-AUC, and Brier score; paired differences & 95\% intervals from 1,000 resamples of the 34 test schools \\
 Class imbalance & Resampling such as the synthetic minority oversampling technique (SMOTE), a common approach \citep{vandengoorbergh2022} & None; a fixed top-16\% flag & Section~\paper{sec:models} \\
 Missing data & missForest \citep{kingIdentifyingTopPredictors2024}; full-information maximum likelihood \citep{branniganVerificationGoldilocksHypothesis2023} & Fill + flag for prediction; complete cases for the odds ratios \citep{groenwold2012}; four strategies compared & Complete cases keep 81\% and drop more of the poorer students and boys; AUC equal on complete students \\
 Explanation & SHAP on LightGBM \citep{kingIdentifyingTopPredictors2024} & EBM, whose curves are the model \citep{nori2019}; SHAP on gradient boosting as a check \citep{lundberg2017} & Top three predictors agree (rank correlation 0.86) \\
