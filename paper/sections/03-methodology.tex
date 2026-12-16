@@ -1,13 +1,6 @@
 \section{Methodology}\label{sec:method}
 Figure~\ref{fig:pipeline} shows the analysis pipeline. The test schools are split first, and every later choice is made only on the training schools.
 
-\begin{figure*}[t]
-  \centering
-  \input{figures/pipeline}
-  \caption{The analysis pipeline. The 34 test schools are split before any link with the outcome is explored and scored once. Everything before scoring uses only the 138 training schools.}
-  \label{fig:pipeline}
-\end{figure*}
-
 \subsection{Data}\label{sec:data}
 The dataset is the PISA 2025 student file \citep{PISA2025Student}. In Ireland, 6,063 students in 172 schools answered the life satisfaction question (0--10). LLS is defined as 0--4, the OECD's ``not satisfied'' band \citep[p.~154]{oecd2019}. Students who answered 5--6 stay in the comparison group since comparing extreme groups alone overstates effects \citep{preacher2005}. The final student weight is used in every fit and score of the main models, and standard errors use the 80 replicate weights with Fay's BRR \citep[pp.~188, 196--197]{oecd2024}. The sampling variable for gender is used as Ireland's gender item is empty. Groups are reported as girls/other (referred to as ``girls'') and boys. The weighted estimates reproduce the OECD's published figures for Ireland (S-A).
 
@@ -31,6 +24,13 @@ No resampling is used for the 16.1\% training class imbalance. AUC is the probab
 \input{tables/t4-tuning}
 
 \subsection{Evaluation design}\label{sec:evaldesign}
+% Placed in Section 3.6 (Page 5) so this two-column figure lands at the top of Page 6 (start of Section 4)
+\begin{figure*}[t]
+  \centering
+  \input{figures/timeline}
+  \caption{Planned and actual timeline. Planned dates are from the assignment brief; actual dates are from the project's decision log. The 1--28 October gap is compressed; orange diamonds highlight scope changes and the single test run.}
+  \label{fig:timeline}
+\end{figure*}
 The primary metric is the weighted AUC (Section~\ref{sec:models}). The area under the precision--recall curve (PR-AUC) and the Brier score are also reported. Because PISA samples schools, test-set 95\% intervals use 1,000 whole-school resamples of the 34 test schools \citep[section 7.11]{hastie2009}. All comparisons are paired on the same resamples, reporting each difference, its 95\% interval, and the share of resamples in which it is positive. A 95\% interval that excludes 0 corresponds to a two-sided significance test at the 5\% level.
 
 To separate association from predictive value, a supporting check on the training students fits survey-weighted logistic regressions with BRR 95\% intervals, estimating odds ratios for LLS across social media browsing bands relative to 1--3 hours. Three models are fitted sequentially: unadjusted, adding background controls, then adding school and family controls. For RQ2, the EBM's average predicted risk is calculated with one or all four social media items set to each band, and every other answer left unchanged. Gender moderation is tested by letting the EBM's curve for each social media item differ by gender, then comparing AUC across the same school folds. EBM feature rankings are cross-checked against SHAP values from gradient boosting, and curve stability is checked across five refits.

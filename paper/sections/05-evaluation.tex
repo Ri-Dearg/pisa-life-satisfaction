@@ -12,7 +12,7 @@ Adding the four social media items to the core (set A) changes test AUC by \(-0.
 
 The supporting association check highlights that a link can exist without improving prediction. Relative to 1--3 hours, browsing for 7+ hours on weekdays carries an unadjusted LLS odds ratio of 2.60 [1.85, 3.65], falling to 2.12 [1.50, 2.99] with background controls and 1.19 [0.82, 1.72] once school and family factors are included. At weekends, the corresponding odds ratios are 2.92 [2.16, 3.93], 2.51 [1.86, 3.37], and 1.55 [1.11, 2.17]. Although the unadjusted link is clear, most of it is shared with school and family factors. Any remaining risk moves few predictions overall, as only 4.7\% of students browse for 7+ hours on weekdays and 6.7\% at weekends. The weekend estimate remains tentative, as the ten band comparisons are not corrected for multiple testing.
 
-\begin{figure}[t]
+\begin{figure}[tb]
   \centering
   \includegraphics[width=\columnwidth]{report/rq1_auc_change}
   \caption{Change in test AUC when the four social media items are added to the core (orange), with 95\% intervals from resampling the 34 test schools. Every interval includes 0. Two other differences on the same test set are shown in grey for scale.}
@@ -22,7 +22,7 @@ The supporting association check highlights that a link can exist without improv
 \subsection{RQ2: how does risk vary with hours, and by gender?}\label{sec:rq2}
 Figure~\ref{fig:rq2} shows LLS by weekday browsing time. Observed LLS rises from 13.8\% at 1--3 hours to 30.7\% at 7+ hours, an increase of 16.9 percentage points (pp). The pattern is similar for weekend browsing, rising from 12.6\% to 30.6\%. With all four social media items set to each band and every other answer unchanged, the EBM's predicted risk rises from 15.1\% to 23.4\%, an increase of 8.3~pp, approximately half the observed rise. Changing weekday browsing alone moves predicted risk only from 16.0\% to 17.6\% because the EBM splits social media's signal across all four correlated items.
 
-\begin{figure}[t]
+\begin{figure}[tb]
   \centering
   \includegraphics[width=\columnwidth]{report/rq2_risk_by_band}
   \caption{Low life satisfaction by weekday social media browsing time, training students, weighted. Bars: observed. Line: the EBM's average predicted risk with all four social media items set to each band and every other answer unchanged. Arrows: the rise from 1--3 to 7+ hours, in percentage points.}
@@ -31,7 +31,7 @@ Figure~\ref{fig:rq2} shows LLS by weekday browsing time. Observed LLS rises from
 
 The remaining risk for heavy users is in their other responses. The EBM's log-odds differ by 1.34 between 7+ hour and 1--3 hour weekday browsers. The four social media items account for 37\% of that difference, belonging 27\%, family support 10\%, and other responses 26\%. Across all students, belonging and family support lead the EBM, while the four social media items rank 10th to 13th of 16 (0.14 combined; Figure~\ref{fig:importance}), with belonging 15 times as important as the highest-ranked social media item. SHAP values for gradient boosting produce the same top three features, with a rank correlation of 0.86. Across five refits, the rise at 7+ hours appears every time, but the higher risk for weekday non-users appears in only three.
 
-\begin{figure}[t]
+\begin{figure}[tb]
   \centering
   \includegraphics[width=\columnwidth]{report/rq2_importance}
   \caption{Importance of each feature to the EBM (set A, training students): the weighted mean absolute contribution of each answer, missing-value flag included, to the EBM's score in log-odds. Orange: the four social media items. Hatched: their sum.}
@@ -43,9 +43,23 @@ No gender moderation is found. Observed LLS rises by 16.4~pp for girls and 16.6~
 \subsection{RQ3: fairness and privacy}\label{sec:rq3}
 Figure~\ref{fig:rq3} plots each group's flag share against its LLS rate in training (full tables in S-J). Flags follow base rates, and gaps are wider than the underlying LLS gaps. Groups with more LLS have higher TPR and FPR, while the PPV gap includes 0 for every grouping except material deprivation. This follows the expected calibration--error-rate trade-off under differing base rates \citep[p.~155]{chouldechova2017}. Across all test students, flagging the top 16\% catches 48.2\% of those with LLS (TPR) at a PPV of 49.2\%.
 
+\begin{figure}[tb]
+  \centering
+  \includegraphics[width=\columnwidth]{report/rq3_flags_vs_rates}
+  \caption{Share of students flagged against share with low life satisfaction, by group, when the EBM (set A) flags the top 16\% of risk scores. Training students, out-of-fold predictions. Groups above the dashed line are flagged more often than their share with low life satisfaction. Students who cannot afford leisure activities (2\%) lie off the scale: 49.7\% with low life satisfaction, 52.4\% flagged.}
+  \label{fig:rq3}
+\end{figure}
+
 The SES gap follows this pattern and holds on the test set (Figure~\ref{fig:rq3-test}). In training, 22.1\% of the lowest SES quarter report LLS against 12.9\% of the highest. The lowest quarter is flagged 15.3~pp more often [\(+12.1\), \(+18.4\)] with equal ranking (AUC gap 0.000) and calibration (\(+0.2\)~pp). On the test set, this flagging gap holds at \(+15.0\)~pp [\(+10.3\), \(+19.3\)] with a TPR gap of \(+28.9\)~pp [\(+9.1\), \(+47.2\)] and an FPR gap of \(+9.5\)~pp [\(+5.4\), \(+13.7\)].
 
 However, the test set does not confirm the gender gap (Figure~\ref{fig:rq3-test}). In training, the TPR for boys is 39.7\% against 53.7\% for girls, a gap of \(-14.0\)~pp [\(-20.4\), \(-6.9\)]. Part of this gap is ranking: the AUC for boys is 0.041 lower [\(-0.079\), \(-0.008\), schools resampled], and ABROCA (0.042) is larger than chance. On the test set, the TPR gap is \(-3.2\)~pp [\(-23.7\), \(+17.3\)], ABROCA (0.034) is within chance, and the AUC is higher for boys (0.828 against 0.800). With only 87 boys and 108 girls with LLS in the test set, the gender gap remains unsettled and is discussed further in Section~\ref{sec:discussion}.
+
+\begin{figure}[tb]
+  \centering
+  \includegraphics[width=\columnwidth]{report/rq3_gaps_train_test}
+  \caption{Fairness gaps of the EBM (set A, top 16\% flagged) in training and on the test set, with 95\% intervals from resampling schools. The SES flagging gap holds on the test set; the gender gaps are not confirmed.}
+  \label{fig:rq3-test}
+\end{figure}
 
 Students who cannot afford leisure activities show the opposite problem: in training, their flagging gap is \(+37.2\)~pp [\(+28.0\), \(+45.7\)], yet the model understates their risk (49.7\% observed against 35.0\% predicted, \(n = 105\); calibration gap \(-15.1\)~pp [\(-23.6\), \(-6.8\)]), as material deprivation sits in set B rather than set A.
 
@@ -55,24 +69,10 @@ Two mitigation methods are tried on the gender gap in training, each against its
 
 \input{tables/t9-thresholds}
 
-\begin{figure}[t]
-  \centering
-  \includegraphics[width=\columnwidth]{report/rq3_flags_vs_rates}
-  \caption{Share of students flagged against share with low life satisfaction, by group, when the EBM (set A) flags the top 16\% of risk scores. Training students, out-of-fold predictions. Groups above the dashed line are flagged more often than their share with low life satisfaction. Students who cannot afford leisure activities (2\%) lie off the scale: 49.7\% with low life satisfaction, 52.4\% flagged.}
-  \label{fig:rq3}
-\end{figure}
-
-\begin{figure}[t]
-  \centering
-  \includegraphics[width=\columnwidth]{report/rq3_gaps_train_test}
-  \caption{Fairness gaps of the EBM (set A, top 16\% flagged) in training and on the test set, with 95\% intervals from resampling schools. The SES flagging gap holds on the test set; the gender gaps are not confirmed.}
-  \label{fig:rq3-test}
-\end{figure}
-
 \subsection{Beyond Ireland: 37 countries}\label{sec:countries}
 An exploratory check across 37 countries uses training students only (Figure~\ref{fig:countries}; S-K). Social media time adds to the pooled EBM's AUC in 33 of 37 countries, by 0.002 on average, with the largest gain in Mongolia (\(+0.006\)), so the Irish null result is not an exception. Ireland's AUC (0.809) is the third highest, after Finland (0.838) and Iceland (0.828), while Morocco's is the lowest (0.676). Pooling also helps Ireland: the pooled models rank Irish students slightly better than Ireland's own models (set A: \(+0.0075\) for gradient boosting and \(+0.0024\) for the EBM). The gender ranking gap recurs. The pooled EBM ranks boys less well than girls in 31 of 37 countries (median AUC gap \(-0.021\), 95\% interval below 0 in 8). It does so even in all five countries where boys report more LLS than girls, so the ranking gap is not explained by base rates alone. Korea shows the largest calibration miss: 18.9\% of its students report LLS, against 10.2\% predicted, although it ranks in the top 8 of 37 for belonging, family support, and feeling safe, and reports the least bullying.
 
-\begin{figure}[t]
+\begin{figure}[tb]
   \centering
   \includegraphics[width=\columnwidth]{report/countries_strips}
   \caption{37 countries, set A, training students (exploratory). One dot per country; Ireland in orange. (a)~AUC that social media time adds to the pooled EBM. (b)~The pooled EBM's AUC for boys minus its AUC for girls.}

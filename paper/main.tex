@@ -24,6 +24,20 @@
 
 \setcounter{secnumdepth}{3}
 
+% Float layout limits to prevent multi-float pile-ups in two-column mode
+\setcounter{topnumber}{2}
+\setcounter{bottomnumber}{1}
+\setcounter{totalnumber}{3}
+\setcounter{dbltopnumber}{2}
+\renewcommand{\topfraction}{0.8}
+\renewcommand{\bottomfraction}{0.45}
+\renewcommand{\dbltopfraction}{0.65}
+\renewcommand{\textfraction}{0.15}
+\renewcommand{\floatpagefraction}{0.75}
+\renewcommand{\dblfloatpagefraction}{0.7}
+\setlength{\textfloatsep}{14pt plus 2pt minus 3pt}
+\setlength{\dbltextfloatsep}{14pt plus 2pt minus 3pt}
+
 \begin{document}
 
 \runninghead{Sheridan}

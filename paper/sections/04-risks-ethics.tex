@@ -3,13 +3,6 @@
 \subsection{Project timeline}\label{sec:timeline}
 Figure~\ref{fig:timeline} shows planned milestones alongside steps completed. PISA 2025 was released 16 days before the proposal, so scope was defined early: data preparation ran from late October through November, followed by modelling and training-only fairness audits in mid-November. Cross-country validation was deferred to future work and later restored as an exploratory check to test whether the Irish findings hold elsewhere. The test set was scored only after all exploration was completed, ahead of the presentation and report.
 
-\begin{figure*}[t]
-  \centering
-  \input{figures/timeline}
-  \caption{Planned and actual timeline. Planned dates are from the assignment brief; actual dates are from the project's decision log. The 1--28 October gap is compressed; orange diamonds highlight scope changes and the single test run.}
-  \label{fig:timeline}
-\end{figure*}
-
 \subsection{Project risks}\label{sec:projectrisks}
 Time was the primary constraint as the dataset was released close to the proposal. It was managed by scoping early and deferring cross-country examination (Section~\ref{sec:timeline}). Survey complexity and adherence to standards were key risks, handled by weighting every fit and score, grouping folds by school, and calculating BRR intervals; refitting the association models with weights moved the weekend 7+ hours odds ratio from 1.58 to 1.55 without changing conclusions. The PISA 2025 technical report is not yet published, so weighting and the 80 BRR replicates follow the PISA 2022 report \citep{oecd2024}. OECD values are kept as published, and each forced deviation is tested (S-A). Missing fields required two adjustments: Ireland's empty gender item is replaced by the sampling variable (Section~\ref{sec:data}), and Iceland, Luxembourg, and Macao are split by student and marked in the cross-country tables (S-K) because they lack school identifiers. Leakage is controlled by the early test split, code guard, and dated decision log; selecting features inside each fold rather than across all training data changes AUC by \(-0.0006\) to \(-0.0001\) (S-E). Models run locally to avoid compute limits, and caches are keyed to data and settings so stale results cannot be reused (summary table in S-N).
 
