@@ -1,6 +1,6 @@
 % Table 5 (Section 4.2). Source: the decision log (decisions.md).
-\begin{table*}[t]
-\small\sf\centering
+\begin{table}[htbp]
+\centering\footnotesize
 \caption{Project risks, how they were handled, and what happened.}
 \label{tab:risks}
 \begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash\hsize=0.95\hsize}X
@@ -9,14 +9,14 @@
 \toprule
 Risk & Mitigation & What happened \\
 \midrule
-Time: a workload budget of about 76 hours; the data came out 16 days before the proposal & Scope fixed early; cross-country work cut to future work & Brought back on 25 November as exploration only; test set run on 1 December, before the slides \\
-Complexity: the survey design (weights, 80 replicates, schools) & Weights in every fit; BRR helpers; folds by school & The association models were refitted with weights on 29 November; conclusions unchanged (weekend 7h+ odds ratio 1.58 to 1.55) \\
-Compute: full runs too slow for a sandbox & Full runs on a local machine; caches keyed to the data and settings, so stale results can't be reused & Caches keyed on 29 November and 1 December \\
-Dataset: brand-new data, no technical report yet & OECD values kept as published; deviations only when forced, each tested (S-A) & Reproduces OECD Table I.B1.3.79; how ICTDISTR codes ``nothing happened'' can't be checked yet \\
-Dataset: Ireland's gender item is empty; no school IDs for Iceland, Luxembourg and Macao & MALE used; those three split by student and marked & Folding by student changed AUC little where it could be checked \\
-Leakage and researcher choices & Test set split first and opened once; dated decision log & Selection check: $-$0.0006 to $-$0.0001 AUC \\
-Scope: the proposal's research questions and models changed & Each change recorded with its reason & Section~\ref{sec:projectrisks} \\
-Deliverable: the full data file (about 2.2 GB) is too big for the code zip & The OECD file is linked, not submitted & The zip holds the code; the paper links the data \\
+Time: a workload budget of approximately 76 hours; the data came out 16 days before the proposal & Scope fixed early; cross-country work cut to future work & Brought back on 25 November as exploration only; test set run on 1 December, before the slides \\
+Complexity: the survey design (weights, 80 replicates, schools) & Weights in every fit; BRR helpers; folds by school & The association models were refitted with weights on 29 November; conclusions unchanged (weekend 7+ hours odds ratio 1.58 to 1.55) \\
+Compute: full runs too slow for a sandbox & Full runs on a local machine; caches keyed to the data and settings, so stale results cannot be reused & Caches keyed on 29 November and 1 December \\
+Dataset: brand-new data, no technical report yet & OECD values kept as published; deviations only when forced, each tested (S-A) & Reproduces OECD Table I.B1.3.79; how \texttt{ICTDISTR} codes ``nothing happened'' cannot be checked yet \\
+Dataset: Ireland's gender item is empty; no school IDs for Iceland, Luxembourg and Macao & \texttt{MALE} used; those three split by student and marked & Folding by student changed AUC little where it could be checked \\
+Leakage and researcher choices & Test set split first and opened once; dated decision log & Selection check: \(-0.0006\) to \(-0.0001\) AUC \\
+Scope: the proposal's research questions and models changed & Each change recorded with its reason & Section~\paper{sec:projectrisks} \\
+Deliverable: the full data file (approximately 2.2 GB) is too big for the code zip & The OECD file is linked, not submitted & The zip holds the code; the paper links the data \\
 \bottomrule
 \end{tabularx}
-\end{table*}
+\end{table}

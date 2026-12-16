@@ -19,8 +19,9 @@
 \usepackage{tocloft}
 \usepackage[section]{placeins} % keeps each part's tables inside its part
 \usepackage{xr-hyper}
-\externaldocument{main}
+\externaldocument[main-]{main}
 \setlength{\cftsecnumwidth}{3em} % room for S-A, S-B, ... in the contents
+\setlength{\cftbeforesecskip}{4pt} % keep the full contents on page 1
 \usepackage[colorlinks,citecolor=red,urlcolor=red,linkcolor=blue]{hyperref}
 \defcitealias{europeancommission.directorategeneralforcommunicationsnetworkscontentandtechnology.EthicsGuidelinesTrustworthy2019}{European Commission, 2019}
 \defcitealias{europeancommission.directorategeneralforcommunicationsnetworkscontentandtechnology.AssessmentListTrustworthy2020}{European Commission, 2020}
@@ -29,7 +30,7 @@
 \renewcommand{\thesection}{S-\Alph{section}}
 \renewcommand{\thetable}{S\arabic{table}}
 \renewcommand{\thefigure}{S\arabic{figure}}
-\newcommand{\paper}[1]{\ref{#1}} % a section or table number in the paper (from main.aux)
+\newcommand{\paper}[1]{\ref{main-#1}} % a section or table number in the paper (from main.aux)
 \setlength{\tabcolsep}{4pt}
 
 \title{Supplementary material for ``Does social media time predict low life satisfaction? An analysis of Irish 15-year-olds in PISA 2025''}
@@ -40,10 +41,10 @@
 \maketitle
 
 \begin{center}
-  \fbox{\parbox{0.94\linewidth}{\small\textbf{AI-generated document.} This supplement, and the script \texttt{make\_supplement\_tables.py} that builds its data tables, were written by Claude, Anthropic's AI model, at the author's request. The paper's acknowledgements describe how AI tools were used across the project.}}
+  \fbox{\parbox{0.94\linewidth}{\small\textbf{AI assistance note.} This supplement, and the script \texttt{make\_supplement\_tables.py} that builds its data tables, were drafted with AI assistance (Claude Opus 5.5 and Gemini Neon) from the saved outputs at the author's request, then reviewed, verified and approved by the author. The paper's acknowledgements detail how AI tools were used across the project.}}
 \end{center}
 
-\noindent This supplement holds the checks and full tables behind the paper. Every number comes from the notebooks and saved outputs in the code repository (S-L): no analysis was run for this document. Unless a table says otherwise, numbers are for the 4,852 training students in 138 schools, weighted with the final student weight, with AUC and its changes from five school-grouped folds. Test-set numbers come from notebook 10's test run. In line with the OECD's terms of use, results are reported only for groups: groups with fewer than 30 students are not shown, and no student-level data is included. Abbreviations follow the paper: low life satisfaction (LLS), area under the ROC curve (AUC), explainable boosting machine (EBM), true and false positive rate (TPR, FPR), positive predictive value (PPV), percentage points (pp). As in the paper, girls/other are referred to as ``girls''. Table~\ref{tab:s-map} at the end lists each part and where the paper uses it.
+\noindent This supplement holds the checks and full tables behind the paper. Every number comes from the notebooks and saved outputs in the code repository (S-L): no analysis was run for this document. Unless a table says otherwise, numbers are for the 4,852 training students in 138 schools, weighted with the final student weight, with AUC and its changes from five school-grouped folds. Test-set numbers come from notebook 10's test run. In line with the OECD's terms of use, results are reported only for groups, per-group tables omit groups with fewer than 30 students, and no student-level data are included. Abbreviations follow the paper: low life satisfaction (LLS), area under the ROC curve (AUC), balanced repeated replication (BRR), explainable boosting machine (EBM), true and false positive rate (TPR, FPR), positive predictive value (PPV), percentage points (pp). As in the paper, girls/other are referred to as ``girls''. Table~\ref{tab:s-map} at the end lists each part and where the paper uses it.
 
 \tableofcontents
 
@@ -81,7 +82,7 @@ Each OECD value is kept as published, with the OECD's missing codes treated as m
     Online distress (\texttt{ICTDISTR}) & Kept as published; a 0/1 flag marks students who said none of the five events happened & The OECD codes these 1,084 students (17\%) as ``no response''. A 29 Oct recode to 0 was withdrawn on 25 Nov to keep the published value. The 828 training students among them have the lowest LLS (10.5\%). With the recode, the ``feelings'' definition scored \(+0.005\) AUC alone (higher in 3 of 5 folds) and \(+0.0002\) with the core. No main model uses the index. \\
     Parent questionnaire (\texttt{PA201}) & Kept as published since 25 Nov & Converted from 30 Oct to 25 Nov; no analysis uses raw parent items, so the conversion changed nothing. \\
     Weights and standard errors & Final student weight in every fit and score; 80 replicate weights with Fay's method & The PISA 2025 technical report is not yet published, so the PISA 2022 report is followed \citep[pp.~188, 196--197]{oecd2024}. \\
-    Neural network weights & Scaled to an average of 1 & scikit-learn divides the weight decay by the sum of the weights, so raw weights (average about 11) would weaken the tuned decay about elevenfold. The unweighted fit is kept for comparison (S-G). \\
+    Neural network weights & Scaled to an average of 1 & scikit-learn divides the weight decay by the sum of the weights, so raw weights (average approximately 11) would weaken the tuned decay approximately elevenfold. The unweighted fit is kept for comparison (S-G). \\
     Association models (notebook 03) & Refitted with weights and replicate-weight intervals on 29 Nov & Conclusions unchanged: weekend 7+ hours adjusted odds ratio 1.58 [1.09, 2.27] to 1.55 [1.11, 2.17]; weekday 1.24 [0.84, 1.82] to 1.19 [0.82, 1.72]. \\
     Iceland, Luxembourg and Macao & Split and folded by student, and marked & The public file has no school IDs for them. In the 34 countries with IDs, student folds changed AUC by \(+0.0004\) on average (S-E). \\
     \bottomrule
@@ -102,7 +103,7 @@ Every choice that changes the data or the results is logged with its date and re
     Date & Decision & Reason & Agreed \\
     \midrule
     29 Oct & LLS = 0--4 against 5--10; students who answered 5--6 kept & OECD band; dropping the middle inflates AUC (S-D) & Rory \\
-    29 Oct & Test set (about 20\%) split off by school before any look at links with life satisfaction & Keeps the test free of choices made from the data & Rory \\
+    29 Oct & Test set (approximately 20\%) split off by school before any look at links with life satisfaction & Keeps the test free of choices made from the data & Rory \\
     29--30 Oct & ``Doesn't apply'' codes become missing plus a flag & The code is not a point on the scale (S-A) & Rory \\
     29 Oct & Four missing-data strategies compared & Test rather than assume (S-C) & Rory \\
     30 Oct & Test set = fold 1 of a school-grouped, stratified five-fold split, seed 2026: 1,211 students, 34 schools & The same students in every notebook & Rory \\
@@ -115,7 +116,7 @@ Every choice that changes the data or the results is logged with its date and re
     16 Nov & RQ1 models: logistic regression, random forest, gradient boosting, EBM; tuned inside the folds; fitted and scored with the final weight & A baseline, bagging, boosting and a glass-box model & Rory \\
     16 Nov & Fairness audit on out-of-fold training predictions & Test groups are too small alone & Rory \\
     17 Nov & TabPFN 3.5 and v2 as a comparison outside RQ1 & A strong published option, but untuned and unweighted (S-G) & Rory \\
-    18 Nov & Flag the top 16\% of predicted risk; set C to test leaving the protected answers out & The share of students with LLS (S-D); set C (S-J) & Proposed by Claude \\
+    18 Nov & Flag the top 16\% of predicted risk; set C to test leaving the protected answers out & The share of students with LLS (S-D); set C (S-J) & Rory (1 Dec) \\
     25 Nov & \texttt{ICTDISTR} kept as published, with a flag & Change the data as little as possible (S-A) & Rory \\
     25 Nov & Neural network fitted with weights scaled to average 1 & Weight decay scales with the weights' sum (S-A) & Rory \\
     25 Nov & Standard errors from the 80 replicate weights & The OECD's method \citep{oecd2024} & Rory \\
@@ -143,7 +144,7 @@ Students who skip a social media item are filled at the middle band (1--3 hours)
 % ---------------------------------------------------------------------
 \section{Outcome and cut-off}\label{sup:outcome}
 
-\textbf{Cut-off.} LLS is the OECD's ``not satisfied'' band, 0--4 \citep[p.~154]{oecd2019}; 16.1\% of training students fall in it. \textbf{Keeping the 5--6 band.} Dropping the students who answered 5 or 6 would raise the set A AUC from 0.797 to 0.836, and keeping only the extremes would take it to 0.881. The task gets easier, but the model would be no better at separating struggling students from everyone else \citep{preacher2005}. \textbf{The 0--10 score.} On the full score, social media time adds about 0.003 to the \(R^2\) (0.258 to 0.261 for linear regression; 0.293 to 0.296 for gradient boosting), about 1\% of what the model explains. The same questions matter as for the cut-off (rank agreement 0.99), with belonging first. \textbf{Flag share.} Table~\ref{tab:s-flagshare} moves the flag share from 10\% to 25\%. Boys' TPR stays 12--16 pp below girls', and the lowest SES quarter's stays 15--23 pp above the highest. Source: notebook 07, section 3.
+\textbf{Cut-off.} LLS is the OECD's ``not satisfied'' band, 0--4 \citep[p.~154]{oecd2019}; 16.1\% of training students fall in it. \textbf{Keeping the 5--6 band.} Dropping the students who answered 5 or 6 would raise the set A AUC from 0.797 to 0.836, and keeping only the extremes would take it to 0.881. The task gets easier, but the model would be no better at separating struggling students from everyone else \citep{preacher2005}. \textbf{The 0--10 score.} On the full score, social media time adds approximately 0.003 to the \(R^2\) (0.258 to 0.261 for linear regression; 0.293 to 0.296 for gradient boosting), approximately 1\% of what the model explains. The same questions matter as for the cut-off (rank agreement 0.99), with belonging first. \textbf{Flag share.} Table~\ref{tab:s-flagshare} moves the flag share from 10\% to 25\%. Boys' TPR stays 12--16~pp below girls', and the lowest SES quarter's stays 15--23~pp above the highest. Source: notebook 07, section 3.
 
 \input{supplement-tables/sd_flagshare}
 
@@ -179,7 +180,7 @@ All 752 variables with Irish answers are explored before modelling; the 24 with 
     Set B adds: social-emotional skills & \texttt{PERSEV}, \texttt{CURIO}, \texttt{SELFREG}, \texttt{GOALSET}, \texttt{ENPROBS}, \texttt{COGABIL}; \texttt{ST434Q02DA}, \texttt{Q03DA} & Perseverance, curiosity, self-regulation, goal setting, enjoyment of problem-solving, cognitive adaptability; evaluating one's learning, asking for feedback \\
     Set C & Set A without \texttt{MALE}, \texttt{ESCS}, \texttt{IMMIG} & Leaves out the protected answers (S-J) \\
     Sensitivity only & \texttt{ST420Q01DA}, \texttt{Q02DA}; \texttt{ST493Q01DA}; \texttt{ST324Q10JA}, \texttt{Q11JA}, \texttt{Q13JA} & Fixed intelligence and science ability; fixed social status; school as preparation for adult life, a waste of time, useful for a job \\
-    Fairness groupings & \texttt{MALE}, \texttt{ESCS} quarters, \texttt{IMMIG}, \texttt{LANGN}, \texttt{ST401Q04DA} & Gender, SES, immigrant background, language at home, can't afford leisure activities \\
+    Fairness groupings & \texttt{MALE}, \texttt{ESCS} quarters, \texttt{IMMIG}, \texttt{LANGN}, \texttt{ST401Q04DA} & Gender, SES, immigrant background, language at home, cannot afford leisure activities \\
     \bottomrule
   \end{tabularx}
   \par\smallskip\parbox{\linewidth}{\footnotesize Trees and the EBM get the answer codes as they are; logistic regression gets one column per answer for the time bands. Source: \texttt{settings/features.py}.}
@@ -221,7 +222,7 @@ Observed LLS rises from 13.8\% at 1--3 hours of weekday browsing to 30.7\% at 7+
 
 The audit uses the EBM on set A and flags the top 16\% of predicted risk, the share of students with LLS. TPR and FPR gaps follow \citet{hardt2016}. Training results use out-of-fold predictions (Tables~\ref{tab:s-sj_train} and \ref{tab:s-gaps-train}); test results come from notebook 10 (Tables~\ref{tab:s-sj_test} and \ref{tab:s-gaps-test}). ABROCA measures the area between two groups' ROC curves \citep{gardnerEvaluatingFairnessPredictive2019}.
 
-\textbf{Proxy check.} Leaving the protected answers out (set C) costs no accuracy, but it closes no gap (Table~\ref{tab:s-setc}). For the EBM, the boys' TPR gap moves from \(-15.0\) to \(-13.3\) pp, a change of \(+1.7\) [\(-1.1\), \(+4.4\)]. For logistic regression, the first-generation gap widens by \(+6.4\) pp [\(+0.9\), \(+13.1\)], the knock-on effect on untreated groups that \citet[p.~10]{dang2024} warn about. One reason is that the other answers recover the protected ones (Table~\ref{tab:s-proxy}).
+\textbf{Proxy check.} Leaving the protected answers out (set C) costs no accuracy, but it closes no gap (Table~\ref{tab:s-setc}). For the EBM, the boys' TPR gap moves from \(-15.0\) to \(-13.3\)~pp, a change of \(+1.7\) [\(-1.1\), \(+4.4\)]. For logistic regression, the first-generation gap widens by \(+6.4\)~pp [\(+0.9\), \(+13.1\)], the knock-on effect on untreated groups that \citet[p.~10]{dang2024} warn about. One reason is that the other answers recover the protected ones (Table~\ref{tab:s-proxy}).
 
 \begin{table}[htbp]
   \centering\small
@@ -234,7 +235,7 @@ The audit uses the EBM on set A and flags the top 16\% of predicted risk, the sh
     Lowest SES quarter & 25.2 & 0.651 \\
     Immigrant background (first or second generation) & 22.9 & 0.662 \\
     Another language at home (against English) & 14.1 & 0.647 \\
-    Can't afford leisure activities & 2.2 & 0.732 \\
+    Cannot afford leisure activities & 2.2 & 0.732 \\
     \bottomrule
   \end{tabular}
   \par\smallskip\parbox{0.85\linewidth}{\footnotesize Source: notebook 06, section 7.}
@@ -242,7 +243,7 @@ The audit uses the EBM on set A and flags the top 16\% of predicted risk, the sh
 
 \textbf{The gender gap across models (notebook 06b).} On the core and set A, every model ranks boys less well than girls (Table~\ref{tab:s-gender-models}). Set B narrows the ranking gap: median ABROCA falls from 0.038 to 0.026. Paired against set A, the narrowing of the AUC gap is clear for random forest (\(+0.022\) [\(+0.002\), \(+0.040\)]) and gradient boosting (\(+0.020\) [\(+0.006\), \(+0.033\)]), but not for the EBM (\(+0.010\) [\(-0.007\), \(+0.025\)]) or logistic regression (\(+0.009\) [\(-0.008\), \(+0.023\)]). The block that helps is the social-emotional skills (Table~\ref{tab:s-gender-blocks}), which may partly carry the outcome itself (S-F).
 
-\textbf{Thresholds (notebook 06c).} Table~\ref{tab:s-rules} sets the thresholds on the other four school folds. A separate threshold for boys narrows the TPR gap from \(-13.2\) to \(-5.7\) pp [\(-12.8\), \(+1.1\)] but flags 17.9\% of students instead of 16.0\%. Equal TPR at the same capacity closes it (\(+0.7\) [\(-6.4\), \(+7.3\)]), but girls' TPR falls from 53.5\% to 46.6\%. Thresholds set on the same students instead move these results by less than 1 pp. No threshold changes the ranking gap, because no score changes. Other gaps move (Table~\ref{tab:s-knockon}): equal TPR between genders widens the SES gap from 15.1 to 19.8 pp.
+\textbf{Thresholds (notebook 06c).} Table~\ref{tab:s-rules} sets the thresholds on the other four school folds. A separate threshold for boys narrows the TPR gap from \(-13.2\) to \(-5.7\)~pp [\(-12.8\), \(+1.1\)] but flags 17.9\% of students instead of 16.0\%. Equal TPR with the same number flagged closes it (\(+0.7\) [\(-6.4\), \(+7.3\)]), but girls' TPR falls from 53.5\% to 46.6\%. Thresholds set on the same students instead move these results by less than 1~pp. No threshold changes the ranking gap, because no score changes. Other gaps move (Table~\ref{tab:s-knockon}): equal TPR between genders widens the SES gap from 15.1 to 19.8~pp.
 
 \input{supplement-tables/sj_train}
 \input{supplement-tables/sj_gaps_train}
@@ -315,6 +316,7 @@ These two tables support the paper's Section~\paper{sec:risks}: the project risk
 \input{tables/t5-risks}
 \input{tables/t6-altai}
 
+\clearpage
 % ---------------------------------------------------------------------
 \section*{Where each part is used}
 \addcontentsline{toc}{section}{Where each part is used}
@@ -326,26 +328,26 @@ These two tables support the paper's Section~\paper{sec:risks}: the project risk
     \toprule
     Part & Contents & Cited in the paper & Sources \\
     \midrule
-    S-A & OECD alignment and deviations & Sections \paper{sec:data}, \paper{sec:prep}, \paper{sec:projectrisks} & Notebooks 01, 03, 07 \\
+    S-A & OECD alignment and deviations & Sections~\paper{sec:data}, \paper{sec:prep}, \paper{sec:projectrisks} & Notebooks 01, 03, 07 \\
     S-B & Decision log & Not cited; background & \texttt{decisions.md} \\
-    S-C & Missing data strategies & Section \paper{sec:prep} & Notebooks 05, 07 \\
-    S-D & Outcome and cut-off & Not cited; checks behind Section \paper{sec:data} & Notebook 07 \\
-    S-E & Validation design & Section \paper{sec:projectrisks} & Notebooks 01, 07, 09 \\
-    S-F & Variables and feature sets & Not cited; detail for Section \paper{sec:features} & Notebooks 02, 07 \\
-    S-G & Additional models & Section \paper{sec:models} & Notebooks 04, 04b, 07 \\
-    S-H & Reverse direction & Section \paper{sec:disc-rq1} & Notebook 03b \\
-    S-I & Explainability details & Not cited; detail for Section \paper{sec:rq2} & Notebook 05 \\
-    S-J & Fairness, full tables & Section \paper{sec:rq3} & Notebooks 06, 06b, 06c, 10 \\
-    S-K & 37 countries & Section \paper{sec:countries} & Notebooks 08, 09 \\
+    S-C & Missing data strategies & Section~\paper{sec:prep} & Notebooks 05, 07 \\
+    S-D & Outcome and cut-off & Not cited; checks behind Section~\paper{sec:data} & Notebook 07 \\
+    S-E & Validation design & Section~\paper{sec:projectrisks} & Notebooks 01, 07, 09 \\
+    S-F & Variables and feature sets & Section~\paper{sec:prep} (detail for Section~\paper{sec:features}) & Notebooks 02, 07 \\
+    S-G & Additional models & Section~\paper{sec:models} & Notebooks 04, 04b, 07 \\
+    S-H & Reverse direction & Section~\paper{sec:disc-rq1} & Notebook 03b \\
+    S-I & Explainability details & Not cited; detail for Section~\paper{sec:rq2} & Notebook 05 \\
+    S-J & Fairness, full tables & Section~\paper{sec:rq3} & Notebooks 06, 06b, 06c, 10 \\
+    S-K & 37 countries & Sections~\paper{sec:projectrisks}, \paper{sec:countries} & Notebooks 08, 09 \\
     S-L & Reproducibility and the code archive & Statements & Notebook 10, \texttt{requirements.txt} \\
-    S-M & Literature tables & Not cited; support Section \paper{sec:related} & Reading \\
-    S-N & Risks and the ALTAI requirements & Not cited; support Section \paper{sec:risks} & \texttt{decisions.md} \\
+    S-M & Literature tables & Section~\paper{sec:gap} & Reading \\
+    S-N & Risks and the ALTAI requirements & Sections~\paper{sec:projectrisks}, \paper{sec:ethics} & \texttt{decisions.md} \\
     \bottomrule
   \end{tabularx}
 \end{table}
 
 \FloatBarrier
-\bibliographystyle{plainnat}
+\bibliographystyle{SageH}
 \bibliography{references}
 
 \end{document}

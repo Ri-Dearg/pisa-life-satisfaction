@@ -23,11 +23,11 @@ def num(x, nd=3, sign=False):
     """Number with a real minus sign; '+' on request."""
     if pd.isna(x):
         return '--'
+    if abs(round(float(x), nd)) == 0:
+        return f'{0.0:.{nd}f}'
     s = f'{x:+.{nd}f}' if sign else f'{x:.{nd}f}'
     if s.startswith('-'):
         s = '$-$' + s[1:]
-    if sign and s.lstrip('+').replace('0', '').replace('.', '') == '':
-        s = s.replace('+', '').replace('$-$', '')
     return s
 
 
@@ -44,14 +44,38 @@ def esc(s):
             .replace('<', r'$<$').replace('>', r'$>$').replace('#', r'\#'))
 
 
+def clean_group(s):
+    return {'Girls/other': 'Girls',
+            "Can't afford leisure activities": 'Cannot afford leisure activities'}.get(s, s)
+
+
+def clean_comp(s):
+    return {
+        'Boys vs girls/other': 'Boys vs girls',
+        'Boys vs Girls/other': 'Boys vs girls',
+        'Lowest vs highest SES quarter': 'Lowest vs highest SES',
+        'Q1 (lowest) vs Q4 (highest)': 'Lowest vs highest SES',
+        'Second-generation vs native': 'Second-generation vs native',
+        'Second-generation vs Native': 'Second-generation vs native',
+        'First-generation vs native': 'First-generation vs native',
+        'First-generation vs Native': 'First-generation vs native',
+        'Other home language vs English': 'Another language vs English',
+        'Another language vs English': 'Another language vs English',
+        "Can't afford leisure vs others": 'Cannot afford leisure vs others',
+        "Can't afford leisure activities vs Other students": 'Cannot afford leisure vs others',
+    }.get(s, s)
+
+
 def band(s):
     return {'None': 'None', '<1h': '$<$1 h', '1-3h': '1--3 h', '3-5h': '3--5 h',
             '5-7h': '5--7 h', '7h+': '7+ h', '5h+': '5+ h'}.get(s, s)
 
 
-def table(name, caption, label, colspec, header, rows, note=None, size=r'\small', sep=None):
-    body = '\n'.join(' & '.join(r) + r' \\' if not r[0].startswith(r'\midrule') else r'\midrule'
-                     for r in rows)
+def table(name, caption, label, colspec, header, rows, note=None, size=r'\small', sep=None, rowsep=None):
+    end = rf' \\[{rowsep}]' if rowsep else r' \\'
+    body = '\n'.join(' & '.join(r) + (end if i < len(rows) - 1 else r' \\')
+                     if not r[0].startswith(r'\midrule') else r'\midrule'
+                     for i, r in enumerate(rows))
     env = 'tabularx' if 'X' in colspec else 'tabular'
     width = '{\\textwidth}' if env == 'tabularx' else ''
     tex = [r'\begin{table}[htbp]', r'\centering', size] + ([rf'\setlength{{\tabcolsep}}{{{sep}}}'] if sep else []) + [
@@ -246,7 +270,7 @@ def by_group(name, label, caption, src):
     rows = []
     for gname, g in d.groupby('grouping', sort=False):
         for _, r in g.iterrows():
-            rows.append([esc(gname) if r.name == g.index[0] else '', esc(r['group']), f"{r['students']:,}",
+            rows.append([esc(gname) if r.name == g.index[0] else '', esc(clean_group(r['group'])), f"{r['students']:,}",
                          pct(r['low LS %']), pct(r['mean predicted %']), num(r['AUC']), pct(r['Flagged %']),
                          pct(r['TPR %']), pct(r['FPR %']), pct(r['PPV %'])])
     table(label, caption, f'tab:s-{label}', 'llrrrrrrrr',
@@ -260,12 +284,32 @@ by_group('fairness_by_group_ebm_set_a_top16_train.csv', 'sj_train',
 by_group('final_test_fairness_by_group.csv', 'sj_test',
          'Fairness by group, test students (EBM, set A, top 16\\% of test students flagged).', 'notebook 10')
 
+GAP_COLS = r'>{\raggedright\arraybackslash}p{2.05cm}rrrrrrr'
+
+
+def stack_cell(val, sub):
+    return rf'\begin{{tabular}}[t]{{@{{}}r@{{}}}}{val}\\[1pt]{{{sub}}}\end{{tabular}}'
+
+
 d = rd('fairness_summary_ebm_set_a_top16_train.csv').rename(columns={'Unnamed: 0': 'comparison'})
-rows = [[esc(r['comparison'])] + [esc(r[c]).replace('-', '$-$').replace(' [', r'\newline [').replace(' (p', r'\newline (p') for c in d.columns[1:]] for _, r in d.iterrows()]
+rows = []
+for _, r in d.iterrows():
+    cells = [esc(clean_comp(r['comparison']))]
+    for c in d.columns[1:]:
+        s = esc(r[c]).replace('+0.000', '0.000').replace('-0.000', '0.000').replace('-', '$-$')
+        if ' [' in s:
+            v, sub = s.split(' [', 1)
+            cells.append(stack_cell(v, '[' + sub))
+        elif ' (p' in s:
+            v, sub = s.split(' (p', 1)
+            cells.append(stack_cell(v, '(p' + sub))
+        else:
+            cells.append(s)
+    rows.append(cells)
 table('sj_gaps_train', 'Gaps between groups with 95\\% intervals, training students (EBM, set A, top 16\\% '
       'flagged). Rates in percentage points.', 'tab:s-gaps-train',
-      '>{\\raggedright\\arraybackslash}p{2.5cm}' + '>{\\raggedleft\\arraybackslash}p{1.6cm}' * 7,
-      'Comparison & AUC & ABROCA (p) & Flagged & TPR & FPR & PPV & Calibration', rows, size=r'\scriptsize', sep='3pt',
+      GAP_COLS,
+      'Comparison & AUC & ABROCA (p) & Flagged & TPR & FPR & PPV & Calibration', rows, size=r'\scriptsize', sep='2.5pt', rowsep='3pt',
       note='Intervals from resampling schools. ABROCA p from permutation. Calibration = mean predicted minus '
       'observed. Source: notebook 06.')
 
@@ -275,25 +319,27 @@ rows = []
 for comp, gg in g.groupby('comparison', sort=False):
     gg = gg.set_index('metric')
     ab = a.set_index('comparison').loc[comp]
-    cells = [esc(comp)]
+    cells = [esc(clean_comp(comp))]
     for m in ['AUC', 'Flagged', 'TPR', 'FPR', 'PPV', 'Calibration']:
         k = 1 if m == 'AUC' else 100
         nd = 3 if m == 'AUC' else 1
-        cells.append(f"{num(gg.loc[m, 'gap'] * k, nd, True)}\\newline {ci(gg.loc[m, 'ci_low'] * k, gg.loc[m, 'ci_high'] * k, nd)}")
+        cells.append(stack_cell(num(gg.loc[m, 'gap'] * k, nd, True),
+                                ci(gg.loc[m, 'ci_low'] * k, gg.loc[m, 'ci_high'] * k, nd)))
     cells.insert(2, num(ab['ABROCA']))
     rows.append(cells)
 table('sj_gaps_test', 'Gaps between groups with 95\\% intervals, test students (EBM, set A, top 16\\% flagged). '
-      'Rates in percentage points.', 'tab:s-gaps-test', '>{\\raggedright\\arraybackslash}p{2.5cm}' + '>{\\raggedleft\\arraybackslash}p{1.6cm}' * 7,
-      'Comparison & AUC & ABROCA & Flagged & TPR & FPR & PPV & Calibration', rows, size=r'\scriptsize', sep='3pt',
+      'Rates in percentage points.', 'tab:s-gaps-test', GAP_COLS,
+      'Comparison & AUC & ABROCA & Flagged & TPR & FPR & PPV & Calibration', rows, size=r'\scriptsize', sep='2.5pt', rowsep='3pt',
       note='Intervals from resampling the 34 test schools. No test ABROCA is larger than chance (permutation '
-      'p 0.17--0.97). Source: notebook 10.')
+      'p 0.17--0.97). The material-deprivation row has $n = 20$ test students who cannot afford leisure '
+      'activities and carries wide uncertainty. Source: notebook 10.')
 
 d = rd('fairness_suppression_top16_train.csv')
 d = d[d.metric.isin(['AUC', 'TPR'])]
 rows = []
 for (m, comp), gg in d.groupby(['model', 'comparison'], sort=False):
     gg = gg.set_index('metric')
-    rows.append([esc(m) if comp.startswith('Boys') else '', esc(comp),
+    rows.append([esc(m) if comp.startswith('Boys') else '', esc(clean_comp(comp)),
                  num(gg.loc['AUC', 'gap before'], 3, True), num(gg.loc['AUC', 'gap after'], 3, True),
                  num(gg.loc['TPR', 'gap before'], 1, True), num(gg.loc['TPR', 'gap after'], 1, True),
                  f"{num(gg.loc['TPR', 'change'], 1, True)} {ci(gg.loc['TPR', 'ci_low'], gg.loc['TPR', 'ci_high'], 1)}"])
@@ -340,7 +386,7 @@ table('sj_rules', 'Three threshold rules for the gender gap, thresholds set on t
       'common threshold. Source: notebook 06c.')
 
 d = rd('fairness_gender_threshold_knock_on_train.csv')
-rows = [[esc(r['comparison'])] + [num(r[c], 1, True) for c in d.columns[1:]] for _, r in d.iterrows()]
+rows = [[esc(clean_comp(r['comparison']))] + [num(r[c], 1, True) for c in d.columns[1:]] for _, r in d.iterrows()]
 table('sj_knockon', 'Knock-on effects: TPR gaps (pp) for each grouping under the three threshold rules.',
       'tab:s-knockon', 'lrrr', 'Comparison & Common & Boys\' own & Equal TPR', rows,
       note='Source: notebook 06c, section 4.')
