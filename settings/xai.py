@@ -1,8 +1,8 @@
 """Explainability for RQ2 (notebook 05). Training set only.
 
-Two routes, following the reading list:
+Two routes:
 - an interpretable-by-design model, read directly: the Explainable Boosting Machine
-  (Rudin, 2019);
+  (Nori et al., 2019);
 - a post-hoc explanation of a black-box model: SHAP values for gradient boosting
   (Lundberg & Lee, 2017).
 

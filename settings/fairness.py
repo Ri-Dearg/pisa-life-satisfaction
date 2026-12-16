@@ -1,11 +1,9 @@
 """Fairness audit for RQ3 (notebook 06), on out-of-fold predictions for the training students.
 
-Follows the reading list: slicing analysis and ABROCA (Gardner, Brooks & Baker, 2019); groups that matter in
-education (Baker & Hawn, 2022; Kizilcec & Lee, 2022); three families of criteria - independence, separation and
-sufficiency (Barocas, Hardt & Narayanan, 2023); why they conflict when base rates differ (Chouldechova, 2017;
-Kleinberg et al., 2017); why leaving protected attributes out isn't enough, because other answers encode them
-(Dwork et al., 2012; Kusner et al., 2017); and two fixes tested on depression prediction, suppression and
-sensitivity-matched thresholds (Dang et al., 2024).
+Sources: slicing analysis and ABROCA (Gardner, Brooks & Baker, 2019); equal opportunity and equalised odds
+(Hardt, Price & Srebro, 2016); why the criteria conflict when base rates differ (Chouldechova, 2017); and two fixes
+tested on depression prediction, suppression and sensitivity-matched thresholds, where suppression only partly
+closed the gaps, which suggests other features carried bias too (Dang et al., 2024).
 """
 import numpy as np
 import pandas as pd
@@ -259,7 +257,7 @@ def auc_change_with_ci(y, p_before, p_after, w, schools, n_boot=500, seed=config
 
 def proxy_strength(train, cols, targets, folds):
     """How well the remaining answers reveal each protected attribute. If they reveal it well, leaving the attribute
-    out doesn't remove its information ('redundant encoding': Dwork et al., 2012; Barocas, Hardt & Narayanan, 2023)."""
+    out doesn't remove its information."""
     w, rows = train[config.WEIGHT].to_numpy(), []
     for name, target in targets.items():
         ok = target.notna().to_numpy()

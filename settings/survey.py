@@ -3,7 +3,7 @@
 The OECD estimates sampling errors with 80 replicate weights: each statistic is
 computed with the final student weight and again with every replicate weight, and the
 spread of the replicates gives the standard error (balanced repeated replication with
-Fay's adjustment, k = 0.5; PISA Data Analysis Manual, 2nd edition, chapter 4).
+Fay's adjustment, k = 0.5; OECD, 2024, PISA 2022 Technical Report, pp. 196-197).
 """
 
 from collections.abc import Callable
