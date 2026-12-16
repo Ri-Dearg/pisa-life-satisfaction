@@ -16,7 +16,7 @@ section,decision,kind of evidence,verdict
 8.2,Neural network fitted with the weights scaled to average 1 (25 Nov; unweighted from 16 Nov),Fact check,Changed 25 Nov: scikit-learn 1.9.1 takes weights
 8.3,TabPFN as an extra comparison (17 Nov),Robustness,Holds
 9.1,Fairness audit on out-of-fold training predictions (16 Nov),Sample sizes,Holds
-9.2,EBM on set A as the main model for RQ2 and RQ3 (pending),Robustness + design,Supported
-9.3,Flag the top 16% (pending),Robustness,Supported: findings hold from 10% to 25%
-9.4,Set C with the quick settings (pending),Robustness,Supported
+9.2,EBM on set A as the main model for RQ2 and RQ3 (agreed 28 Nov),Robustness + design,Supported
+9.3,Flag the top 16% (fixed 1 Dec),Robustness,Supported: findings hold from 10% to 25%
+9.4,Set C with the quick settings (agreed 16 Dec),Robustness,Supported
 10,Process and scope (14–18 Nov),Process or scope,Nothing to test; the guard works
