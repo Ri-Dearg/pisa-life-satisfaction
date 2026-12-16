@@ -1,0 +1,17 @@
+\begin{table}[htbp]
+\centering
+\small
+\caption{Four missing-data strategies, set A, five school folds (training students, weighted).}\label{tab:s-missing}
+\begin{tabular}{lrrrr}
+\toprule
+Strategy and model & Scored & AUC, complete & AUC, with gaps & AUC, all \\
+\midrule
+A complete cases, logistic regression & 81\% & 0.809 & -- & -- \\
+B fill + flag, logistic regression & 100\% & 0.810 & 0.747 & 0.797 \\
+D iterative imputation, logistic regression & 100\% & 0.810 & 0.755 & 0.799 \\
+B fill + flag, gradient boosting & 100\% & 0.812 & 0.765 & 0.803 \\
+C gaps left as they are, gradient boosting & 100\% & 0.814 & 0.767 & 0.804 \\
+\bottomrule
+\end{tabular}
+\par\smallskip\parbox{\linewidth}{\footnotesize Complete students answered every set A question. Complete cases score only them. Source: notebook 07, section 5.}
+\end{table}

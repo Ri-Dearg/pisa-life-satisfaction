@@ -1,0 +1,35 @@
+\begin{table}[htbp]
+\centering
+\scriptsize
+\caption{The gender gap across models and feature sets (training students, out-of-fold, top 16\% flagged).}\label{tab:s-gender-models}
+\begin{tabular}{llrrrrrr}
+\toprule
+Set & Model & AUC & AUC girls & AUC boys & ABROCA & Chance (95th) & TPR gap (pp) \\
+\midrule
+Core & Logistic regression & 0.796 & 0.810 & 0.776 & 0.034 & 0.036 & $-$10.6 \\
+ & Random forest & 0.805 & 0.821 & 0.781 & 0.043 & 0.035 & $-$11.7 \\
+ & Gradient boosting & 0.801 & 0.819 & 0.776 & 0.043 & 0.035 & $-$10.4 \\
+ & EBM & 0.805 & 0.823 & 0.781 & 0.042 & 0.035 & $-$13.3 \\
+ & Neural network & 0.789 & 0.804 & 0.768 & 0.037 & 0.038 & $-$12.0 \\
+ & TabPFN v2 & 0.806 & 0.822 & 0.785 & 0.037 & 0.035 & $-$9.8 \\
+ & TabPFN 3.5 & 0.812 & 0.827 & 0.789 & 0.039 & 0.034 & $-$10.2 \\
+\midrule
+Set A & Logistic regression & 0.797 & 0.810 & 0.778 & 0.032 & 0.037 & $-$9.0 \\
+ & Random forest & 0.804 & 0.820 & 0.782 & 0.040 & 0.035 & $-$13.3 \\
+ & Gradient boosting & 0.802 & 0.820 & 0.776 & 0.044 & 0.036 & $-$11.0 \\
+ & EBM & 0.806 & 0.824 & 0.783 & 0.042 & 0.035 & $-$14.0 \\
+ & Neural network & 0.791 & 0.804 & 0.773 & 0.032 & 0.039 & $-$10.0 \\
+ & TabPFN v2 & 0.806 & 0.822 & 0.785 & 0.037 & 0.034 & $-$11.7 \\
+ & TabPFN 3.5 & 0.811 & 0.827 & 0.789 & 0.038 & 0.036 & $-$11.4 \\
+\midrule
+Set B & Logistic regression & 0.803 & 0.813 & 0.790 & 0.024 & 0.034 & $-$9.2 \\
+ & Random forest & 0.819 & 0.826 & 0.809 & 0.021 & 0.035 & $-$12.2 \\
+ & Gradient boosting & 0.816 & 0.826 & 0.801 & 0.026 & 0.033 & $-$7.5 \\
+ & EBM & 0.817 & 0.831 & 0.799 & 0.032 & 0.033 & $-$10.4 \\
+ & Neural network & 0.807 & 0.818 & 0.791 & 0.027 & 0.033 & $-$11.8 \\
+ & TabPFN v2 & 0.821 & 0.830 & 0.807 & 0.024 & 0.033 & $-$10.5 \\
+ & TabPFN 3.5 & 0.825 & 0.836 & 0.810 & 0.028 & 0.032 & $-$11.4 \\
+\bottomrule
+\end{tabular}
+\par\smallskip\parbox{\linewidth}{\footnotesize Chance = 95th percentile of ABROCA under permutation. Source: notebook 06b.}
+\end{table}

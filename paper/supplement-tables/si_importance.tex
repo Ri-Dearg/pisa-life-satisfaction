@@ -1,0 +1,28 @@
+\begin{table}[htbp]
+\centering
+\small
+\caption{Importance of the 16 set A features: EBM term importance and mean absolute SHAP value for gradient boosting, with ranks (training students).}\label{tab:s-importance}
+\begin{tabular}{lrrrr}
+\toprule
+Feature & EBM & Rank & SHAP & Rank \\
+\midrule
+Sense of belonging at school & 0.608 & 1 & 0.687 & 1 \\
+Family support & 0.281 & 2 & 0.271 & 2 \\
+Feeling safe at school & 0.113 & 3 & 0.083 & 3 \\
+Teacher support (science) & 0.109 & 4 & 0.062 & 6 \\
+Being bullied & 0.105 & 5 & 0.079 & 5 \\
+Classroom discipline (science) & 0.102 & 6 & 0.081 & 4 \\
+Exercise & 0.073 & 7 & 0.023 & 9 \\
+Socio-economic status & 0.058 & 8 & 0.041 & 8 \\
+Gender (boy) & 0.047 & 9 & 0.001 & 14 \\
+Social media browsing, weekend & 0.040 & 10 & 0.022 & 10 \\
+Social media browsing, weekday & 0.034 & 11 & 0.000 & 15 \\
+Chatting and sharing, weekend & 0.033 & 12 & 0.046 & 7 \\
+Chatting and sharing, weekday & 0.030 & 13 & 0.008 & 12 \\
+Immigrant background & 0.023 & 14 & 0.014 & 11 \\
+Paid work & 0.014 & 15 & 0.006 & 13 \\
+Grade & 0.011 & 16 & 0.000 & 15 \\
+\bottomrule
+\end{tabular}
+\par\smallskip\parbox{\linewidth}{\footnotesize Rank agreement 0.86. Ties in the SHAP ranks are features gradient boosting does not use. Source: notebook 05, section 2.}
+\end{table}

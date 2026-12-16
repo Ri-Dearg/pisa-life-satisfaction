@@ -1,0 +1,30 @@
+% Table 2 (Section 2.7): studies reviewed and the gap, in the style of
+% Gouliev and Perez-Tellez's literature tables. Add rows only for papers
+% Rory has read. Rows for Nennstiel and Ullrich, Lim and Kreijkes (2026) and
+% Twenge et al. added 13 Dec (all in the Zotero folder, so read).
+\begin{table*}[t]
+\small\sf\centering
+\caption{Studies reviewed and the gap this study addresses.}
+\label{tab:studies}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash\hsize=1.0\hsize}X
+  >{\raggedright\arraybackslash\hsize=1.15\hsize}X
+  >{\raggedright\arraybackslash\hsize=0.95\hsize}X
+  >{\raggedright\arraybackslash\hsize=1.1\hsize}X
+  >{\raggedright\arraybackslash\hsize=1.1\hsize}X
+  >{\raggedright\arraybackslash\hsize=0.8\hsize}X
+  >{\raggedright\arraybackslash\hsize=0.9\hsize}X@{}}
+\toprule
+Study & Data & Outcome & Method & Validation & Survey weights & Fairness checked \\
+\midrule
+\citet{przybylskiLargeScaleTestGoldilocks2017} & 120,115 English 15-year-olds & Mental well-being (14-item scale) & Linear and quadratic regression, preregistered & None (association study) & Not mentioned & No \\
+\citet{branniganVerificationGoldilocksHypothesis2023} & Growing Up in Ireland at 17 ($n$ = 6,216) & Parent-rated psychiatric symptoms & Regression with full-information maximum likelihood & None (association study) & Yes & No \\
+\citet{nennstiel2026} & PISA 2022: 159,185 students in 24 OECD countries, Ireland included & Life satisfaction (0 to 10) & Regression with country fixed effects; SES and bullying as controls; curves by gender & None (association study) & Yes & No \\
+\citet{lim2026} & PISA 2022: 87,962 students in 10 countries, Ireland included & Satisfaction across ten areas of life (LIFESAT index) & Regression with time as a straight line; many controls; by gender & None (association study) & Yes (senate and replicate weights) & No \\
+\citet{twenge2026} & PISA 2022: up to 270,096 students in 47 countries & Low life satisfaction (0 to 4) and the mean & Comparisons by band of use and gender; no controls & None (descriptive) & Not mentioned & No \\
+\citet{kingIdentifyingTopPredictors2024} & PISA 2018: 522,836 students in 71 countries and regions & Life satisfaction (0 to 10) & Five tree ensembles (LightGBM best), SHAP; then hierarchical linear models & Random ten-fold cross-validation, 10 repeats & Not mentioned & No \\
+\citet{gardnerEvaluatingFairnessPredictive2019} & 44 massive open online courses, over 4 million learners & Course dropout & Five replicated models; slicing analysis (ABROCA) & Trained on earlier sessions, tested on the final session & Not applicable & Yes (gender) \\
+\midrule
+This study & PISA 2025 Ireland: 6,063 students in 172 schools; 37 countries (exploratory) & Low life satisfaction (0 to 4) & Logistic regression, random forest, gradient boosting, EBM; nested cross-validation & Folds and test set split by school; test set opened once & Yes (final weight; BRR) & Yes (gender, SES, immigrant background, language, deprivation) \\
+\bottomrule
+\end{tabularx}
+\end{table*}

@@ -1,0 +1,23 @@
+% Table 4 (Section 3.5). Source: settings/modelling.py, notebook 04.
+\begin{table}[t]
+\small\sf\centering
+\caption{RQ1 models, inner-fold hyperparameter grids, and the setting chosen most often across 15 outer fits (5 folds $\times$ 3 feature sets).}
+\label{tab:tuning}
+\begin{tabularx}{\columnwidth}{@{}>{\raggedright\arraybackslash\hsize=0.95\hsize}X
+  >{\raggedright\arraybackslash\hsize=1.15\hsize}X
+  >{\raggedright\arraybackslash\hsize=0.90\hsize}X@{}}
+\toprule
+Model & Hyperparameter grid & Chosen most often \\
+\midrule
+Logistic regression & $C$: 0.03, 0.3, 3.0 & $C = 0.03$ (13/15) \\
+\addlinespace[3pt]
+Random forest (500 trees) & Minimum leaf size: 10, 25, 50 & 25 (9/15) \\
+\addlinespace[3pt]
+Gradient boosting (200 rounds, min.\ leaf 40) & Max depth: 2, 3; learning rate: 0.03, 0.1 & Depth 2, rate 0.03 (15/15) \\
+\addlinespace[3pt]
+EBM (14 outer bags) & Pairwise interactions: 0, 5, 10 & 0 (10/15) \\
+\bottomrule
+\end{tabularx}
+\end{table}
+% The neural network (5 settings of size and weight decay) is an extra
+% comparison, not an RQ1 model: its settings go in S-G.

@@ -1,0 +1,26 @@
+\begin{table}[htbp]
+\centering
+\footnotesize
+\caption{TabPFN against the RQ1 models, paired on the same folds (AUC difference).}\label{tab:s-tabpfn}
+\begin{tabularx}{\textwidth}{ll>{\raggedright\arraybackslash}Xrrr}
+\toprule
+Set & Model & Comparison & Difference & Fold range & Folds higher \\
+\midrule
+Core & TabPFN 3.5 & minus logistic regression & +0.0162 & +0.0110 to +0.0213 & 5/5 \\
+Core & TabPFN 3.5 & minus best RQ1 model (EBM) & +0.0065 & +0.0012 to +0.0112 & 5/5 \\
+Core & TabPFN v2 & minus logistic regression & +0.0112 & +0.0055 to +0.0207 & 5/5 \\
+Core & TabPFN v2 & minus best RQ1 model (EBM) & +0.0016 & $-$0.0043 to +0.0107 & 2/5 \\
+Set A & TabPFN 3.5 & minus logistic regression & +0.0142 & +0.0100 to +0.0252 & 5/5 \\
+Set A & TabPFN 3.5 & minus best RQ1 model (EBM) & +0.0045 & $-$0.0031 to +0.0089 & 4/5 \\
+Set A & TabPFN 3.5 & social media time added to the core & $-$0.0006 & $-$0.0017 to +0.0003 & 2/5 \\
+Set A & TabPFN v2 & minus logistic regression & +0.0094 & +0.0030 to +0.0253 & 5/5 \\
+Set A & TabPFN v2 & minus best RQ1 model (EBM) & $-$0.0003 & $-$0.0067 to +0.0090 & 2/5 \\
+Set A & TabPFN v2 & social media time added to the core & $-$0.0005 & $-$0.0036 to +0.0031 & 2/5 \\
+Set B & TabPFN 3.5 & minus logistic regression & +0.0221 & +0.0138 to +0.0340 & 5/5 \\
+Set B & TabPFN 3.5 & minus best RQ1 model (Random forest) & +0.0059 & $-$0.0019 to +0.0115 & 4/5 \\
+Set B & TabPFN v2 & minus logistic regression & +0.0174 & +0.0112 to +0.0291 & 5/5 \\
+Set B & TabPFN v2 & minus best RQ1 model (Random forest) & +0.0012 & $-$0.0069 to +0.0095 & 3/5 \\
+\bottomrule
+\end{tabularx}
+\par\smallskip\parbox{\linewidth}{\footnotesize Source: notebook 04b.}
+\end{table}

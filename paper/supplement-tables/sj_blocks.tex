@@ -1,0 +1,22 @@
+\begin{table}[htbp]
+\centering
+\scriptsize
+\caption{Each set B block added to set A on its own: the gender gap (training students, quick settings).}\label{tab:s-gender-blocks}
+\begin{tabular}{llrrrrr}
+\toprule
+Model & Features & AUC & AUC gap & ABROCA & TPR gap (pp) & AUC gap change [95\%] \\
+\midrule
+EBM & Set A & 0.806 & $-$0.041 & 0.042 & $-$13.5 &  \\
+ & + material deprivation & 0.809 & $-$0.040 & 0.040 & $-$11.1 & [$-$0.008, +0.011] \\
+ & + home possessions & 0.805 & $-$0.040 & 0.040 & $-$11.4 & [$-$0.008, +0.010] \\
+ & + social-emotional skills & 0.817 & $-$0.031 & 0.032 & $-$16.6 & [$-$0.003, +0.022] \\
+ & Set B (all three) & 0.817 & $-$0.028 & 0.029 & $-$9.3 & [$-$0.004, +0.029] \\
+Logistic regression & Set A & 0.797 & $-$0.032 & 0.032 & $-$9.0 &  \\
+ & + material deprivation & 0.799 & $-$0.029 & 0.029 & $-$7.7 & [$-$0.007, +0.014] \\
+ & + home possessions & 0.795 & $-$0.029 & 0.029 & $-$9.4 & [$-$0.005, +0.011] \\
+ & + social-emotional skills & 0.805 & $-$0.027 & 0.029 & $-$11.7 & [$-$0.008, +0.017] \\
+ & Set B (all three) & 0.803 & $-$0.022 & 0.024 & $-$9.2 & [$-$0.008, +0.023] \\
+\bottomrule
+\end{tabular}
+\par\smallskip\parbox{\linewidth}{\footnotesize Source: notebook 06b, section 4.}
+\end{table}

@@ -1,0 +1,24 @@
+\begin{table}[htbp]
+\centering
+\footnotesize
+\caption{EBM curve for each social media item under three ways of handling skipped answers (log-odds, relative to 1--3 hours; training students).}\label{tab:s-skipped}
+\begin{tabular}{llrrrrr}
+\toprule
+Item & Skipped answers & None & $<$1 h & 3--5 h & 5--7 h & 7+ h \\
+\midrule
+Social media browsing, weekday & fill + flag & +0.013 & $-$0.005 & +0.031 & +0.083 & +0.145 \\
+ & skippers left out & +0.022 & $-$0.004 & +0.025 & +0.073 & +0.152 \\
+ & own missing bin & $-$0.034 & $-$0.014 & +0.025 & +0.068 & +0.119 \\
+Social media browsing, weekend & fill + flag & +0.050 & $-$0.001 & +0.034 & +0.098 & +0.191 \\
+ & skippers left out & +0.048 & +0.004 & +0.044 & +0.114 & +0.201 \\
+ & own missing bin & +0.030 & +0.004 & +0.032 & +0.088 & +0.172 \\
+Chatting and sharing, weekday & fill + flag & +0.024 & $-$0.001 & +0.041 & +0.080 & +0.118 \\
+ & skippers left out & +0.016 & $-$0.008 & +0.044 & +0.091 & +0.123 \\
+ & own missing bin & +0.005 & $-$0.009 & +0.031 & +0.068 & +0.085 \\
+Chatting and sharing, weekend & fill + flag & +0.040 & +0.005 & +0.043 & +0.142 & +0.219 \\
+ & skippers left out & +0.050 & +0.007 & +0.047 & +0.135 & +0.215 \\
+ & own missing bin & +0.020 & +0.002 & +0.040 & +0.143 & +0.216 \\
+\bottomrule
+\end{tabular}
+\par\smallskip\parbox{\linewidth}{\footnotesize Fill + flag is the main strategy. Against it, no point from $<$1 hour to 7+ hours moves by more than 0.033, and ``None by no more than 0.047. Source: notebook 05, section 4.1.}
+\end{table}

@@ -1,0 +1,89 @@
+% Figure 3: compact two-track planned vs actual timeline (TikZ).
+% Planned: CA1 brief. Actual: decisions.md. Oct 1--28 compressed with axis break.
+\resizebox{\textwidth}{!}{%
+\begin{tikzpicture}[
+  font=\scriptsize,
+  pbar/.style={fill=blue!28, draw=blue!60!black, rounded corners=1.5pt, minimum height=3.8mm, inner sep=0pt},
+  abar/.style={fill=black!14, draw=black!65, rounded corners=1.5pt, minimum height=3.8mm, inner sep=0pt},
+  rbar/.style={fill=blue!12, draw=blue!55!black, rounded corners=1.5pt, minimum height=3.8mm, inner sep=0pt},
+  pdot/.style={diamond, fill=blue!65!black, draw=blue!65!black, inner sep=1.5pt},
+  adot/.style={circle, fill=black!75, draw=black!75, inner sep=1.3pt},
+  odot/.style={diamond, fill=orange!85!black, draw=orange!80!black, inner sep=1.7pt},
+]
+% Subtle track bands
+\fill[blue!4, rounded corners=2pt] (-2.15, 0.30) rectangle (15.75, 1.68);
+\fill[black!3, rounded corners=2pt] (-2.15, -2.25) rectangle (15.75, -0.30);
+
+% Vertical month dividers
+\draw[black!15, densely dotted] (3.85, -2.25) -- (3.85, 1.68);
+\draw[black!15, densely dotted] (4.70, -2.25) -- (4.70, 1.68);
+\draw[black!15, densely dotted] (10.90, -2.25) -- (10.90, 1.68);
+
+% Track labels (left column, aligned identically)
+\node[align=right, anchor=east, text width=1.75cm, font=\scriptsize\bfseries, text=blue!55!black] at (-0.25, 0.99) {Planned\\{\normalfont\tiny (CA1 brief)}};
+\node[align=right, anchor=east, text width=1.75cm, font=\scriptsize\bfseries, text=black!80] at (-0.25, -1.28) {Actual\\{\normalfont\tiny (decision log)}};
+
+% Central timeline axis (with compressed Oct 1--28 break)
+\draw[black!60, thick] (0.0, 0) -- (4.10, 0);
+\draw[black!60, thick] (4.45, 0) -- (15.65, 0);
+% Axis break slashes
+\draw[black!60, thick] (4.03, -0.13) -- (4.18, 0.13);
+\draw[black!60, thick] (4.38, -0.13) -- (4.53, 0.13);
+% Month labels on axis
+\node[fill=white, inner sep=1.5pt, font=\scriptsize\bfseries, text=black!75] at (1.92, 0) {September};
+\node[fill=white, inner sep=1pt, font=\tiny, text=black!55] at (4.28, -0.21) {1--28 Oct};
+\node[fill=white, inner sep=1.5pt, font=\scriptsize\bfseries, text=black!75] at (7.80, 0) {Late Oct -- November};
+\node[fill=white, inner sep=1.5pt, font=\scriptsize\bfseries, text=black!75] at (13.30, 0) {December};
+
+% ==================== PLANNED TRACK (TOP) ====================
+% Proposal due (24 Sep)
+\node[pdot] (p_prop) at (2.08, 0.72) {};
+\node[above=2pt of p_prop, anchor=south, align=center, text=blue!55!black] {Proposal\\24 Sep};
+
+% Feedback (28--30 Sep)
+\draw[pbar] (2.95, 0.54) rectangle (3.55, 0.90);
+\node[above=1pt, align=center, text=blue!55!black] at (3.25, 0.90) {Feedback\\28--30 Sep};
+
+% Presentation (first week of Dec)
+\draw[pbar] (11.15, 0.54) rectangle (12.95, 0.90);
+\node[font=\scriptsize, text=blue!65!black] at (12.05, 0.72) {Presentation};
+\node[above=2pt, font=\tiny, text=blue!55!black] at (12.05, 0.90) {1st wk Dec};
+
+% Report window (2nd week, due 16 Dec)
+\draw[rbar] (13.25, 0.54) rectangle (15.45, 0.90);
+\node[pdot] (p_rep) at (15.45, 0.72) {};
+\node[font=\scriptsize, text=blue!65!black] at (14.30, 0.72) {Report};
+\node[above=2pt, font=\tiny, text=blue!55!black] at (14.35, 0.90) {due 16 Dec};
+
+% ==================== ACTUAL TRACK (BOTTOM) ====================
+% Sub-row 1 (y = -0.68): Early milestones, Data prep, Test once, Slides, Report
+\node[adot] (a_rel) at (0.60, -0.68) {};
+\node[below=2pt of a_rel, anchor=north, align=center] {PISA released\\8 Sep};
+
+\node[adot] (a_dat) at (1.98, -0.68) {};
+\node[below=2pt of a_dat, xshift=10pt, anchor=north, align=center] {Dataset chosen\\23 Sep};
+
+\draw[abar] (4.95, -0.86) rectangle (9.65, -0.50);
+\node[font=\scriptsize\bfseries, text=black!85] at (7.30, -0.68) {Data preparation (29 Oct--25 Nov)};
+
+\node[odot] (a_test) at (11.25, -0.68) {};
+\node[right=2pt of a_test, anchor=west, align=left, font=\scriptsize\bfseries, text=orange!75!black] {Test once\\1 Dec};
+
+\draw[abar] (12.60, -0.86) rectangle (13.15, -0.50);
+\node[anchor=west, align=left] at (13.25, -0.68) {Slides \& video\\4--5 Dec};
+
+% Sub-row 2 (y = -1.30): Modelling & training audit, Report
+\draw[abar] (6.95, -1.48) rectangle (10.65, -1.12);
+\node[font=\scriptsize\bfseries, text=black!85] at (8.80, -1.30) {Modelling \& audit (16--29 Nov)};
+
+\draw[abar] (11.25, -1.48) rectangle (15.45, -1.12);
+\node[font=\scriptsize\bfseries, text=black!85] at (13.35, -1.30) {Report (1--16 Dec)};
+
+% Sub-row 3 (y = -1.90): Scope change callout (cross-country)
+\node[odot] (a_cc1) at (7.55, -1.90) {};
+\node[odot] (a_cc2) at (9.65, -1.90) {};
+\draw[-{Stealth[length=1.8mm]}, dashed, thick, orange!80!black] (a_cc1) -- (a_cc2);
+\node[anchor=east, font=\scriptsize, text=orange!75!black] at (7.38, -1.90) {Cross-country deferred (16 Nov)};
+\node[anchor=west, font=\scriptsize, text=orange!75!black] at (9.82, -1.90) {Restored as exploration (25 Nov)};
+
+\end{tikzpicture}}

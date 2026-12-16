@@ -1,0 +1,24 @@
+\begin{table}[htbp]
+\centering
+\scriptsize
+\caption{Leaving out the protected answers (set C against set A): AUC and TPR gaps before and after (training students, quick settings).}\label{tab:s-setc}
+\begin{tabular}{llrrrrr}
+\toprule
+Model & Comparison & \multicolumn{2}{c}{AUC gap} & \multicolumn{2}{c}{TPR gap (pp)} & TPR change \\ \cmidrule(lr){3-4}\cmidrule(lr){5-6} & & Set A & Set C & Set A & Set C & [95\% interval] \\
+\midrule
+EBM & Boys vs Girls/other & $-$0.042 & $-$0.037 & $-$15.0 & $-$13.3 & +1.7 [$-$1.1, +4.4] \\
+ & Q1 (lowest) vs Q4 (highest) & $-$0.000 & $-$0.001 & +13.9 & +14.5 & +0.5 [$-$3.0, +3.8] \\
+ & Second-generation vs Native & $-$0.022 & $-$0.023 & +11.3 & +5.6 & $-$5.7 [$-$10.4, $-$1.6] \\
+ & First-generation vs Native & $-$0.053 & $-$0.045 & +4.0 & +2.9 & $-$1.1 [$-$4.9, +2.9] \\
+ & Another language vs English & $-$0.043 & $-$0.041 & +1.8 & +0.1 & $-$1.6 [$-$4.6, +1.4] \\
+ & Can't afford leisure activities vs Other students & $-$0.059 & $-$0.070 & +19.5 & +20.1 & +0.6 [$-$3.5, +5.8] \\
+Logistic regression & Boys vs Girls/other & $-$0.032 & $-$0.025 & $-$9.0 & $-$9.4 & $-$0.4 [$-$3.4, +2.6] \\
+ & Q1 (lowest) vs Q4 (highest) & +0.008 & +0.009 & +21.0 & +14.5 & $-$6.5 [$-$10.8, $-$3.0] \\
+ & Second-generation vs Native & $-$0.022 & $-$0.020 & +11.3 & +3.0 & $-$8.3 [$-$14.3, $-$3.2] \\
+ & First-generation vs Native & $-$0.049 & $-$0.038 & $-$0.9 & +5.5 & +6.4 [+0.9, +13.1] \\
+ & Another language vs English & $-$0.024 & $-$0.021 & +1.7 & +0.4 & $-$1.3 [$-$7.0, +4.4] \\
+ & Can't afford leisure activities vs Other students & $-$0.074 & $-$0.077 & +24.4 & +18.6 & $-$5.8 [$-$11.8, $-$1.1] \\
+\bottomrule
+\end{tabular}
+\par\smallskip\parbox{\linewidth}{\footnotesize Source: notebook 06, section 8.}
+\end{table}

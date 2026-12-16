@@ -1,0 +1,22 @@
+% Table 8 (Section 8): each research question's answer, key number and section.
+% Updated 15 Dec 23:15 (Claude): seven models, pp, no contractions, three decimals,
+% RQ2 and RQ3 answers matched to the RQ wording in 1.3, Discussion sections added.
+\begin{table*}[t]
+\small\sf\centering
+\caption{Answers to the research questions.}
+\label{tab:answers}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash\hsize=0.3\hsize}X
+  >{\raggedright\arraybackslash\hsize=1.55\hsize}X
+  >{\raggedright\arraybackslash\hsize=1.45\hsize}X
+  >{\raggedright\arraybackslash\hsize=0.7\hsize}X@{}}
+\toprule
+RQ & Answer & Key number & Section \\
+\midrule
+\textbf{RQ1} & No measurable gain from social media time; on set A the models perform similarly & EBM +0.001 [$-$0.004, +0.006] on test; seven models within 0.017 in training & \ref{sec:comparison}, \ref{sec:rq1}, \ref{sec:disc-rq1}, \ref{sec:disc-models} \\
+\addlinespace[4pt]
+\textbf{RQ2} & Predicted risk rises with heavy use, by about half the observed rise; no gender moderation & EBM 15.1\% to 23.4\%, observed 13.8\% to 30.7\%; observed rise 16.4~pp (girls), 16.6~pp (boys) & \ref{sec:rq2}, \ref{sec:disc-rq2} \\
+\addlinespace[4pt]
+\textbf{RQ3} & Error rates follow base rates; the SES gap holds on test, and the gender ranking gap is neither confirmed nor ruled out; excluding sensitive attributes does not close the gaps & SES flagging gap +15.0~pp on test; gender AUC gap $-$0.041 in training; other answers predict gender (AUC 0.743) & \ref{sec:rq3}, \ref{sec:disc-rq3} \\
+\bottomrule
+\end{tabularx}
+\end{table*}

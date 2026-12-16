@@ -1,0 +1,18 @@
+\begin{table}[htbp]
+\centering
+\small
+\caption{Irish students scored by Ireland's own models and by the pooled models (AUC, Irish training folds).}\label{tab:s-pooled}
+\begin{tabular}{llrrrrr}
+\toprule
+Set & Model & Ireland only & Pooled & Change & Fold range & Folds \\
+\midrule
+Core & EBM & 0.805 & 0.808 & +0.0027 & $-$0.0080 to +0.0111 & 3/5 \\
+Core & Random forest & 0.806 & 0.806 & $-$0.0001 & $-$0.0028 to +0.0048 & 2/5 \\
+Core & Gradient boosting & 0.802 & 0.809 & +0.0069 & $-$0.0010 to +0.0133 & 4/5 \\
+Set A & EBM & 0.807 & 0.809 & +0.0024 & $-$0.0129 to +0.0112 & 4/5 \\
+Set A & Random forest & 0.805 & 0.805 & +0.0004 & $-$0.0063 to +0.0062 & 3/5 \\
+Set A & Gradient boosting & 0.803 & 0.810 & +0.0075 & $-$0.0014 to +0.0149 & 4/5 \\
+\bottomrule
+\end{tabular}
+\par\smallskip\parbox{\linewidth}{\footnotesize Source: notebook 09.}
+\end{table}
