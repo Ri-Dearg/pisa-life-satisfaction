@@ -6,11 +6,12 @@ Reads only the saved CSVs in outputs/tables (written by notebooks 05, 06,
 Usage:
     python make_report_figures.py <outputs/tables folder> <output folder>
 
-Writes five vector PDFs, one message each:
+Writes six vector PDFs, one message each:
     rq1_auc_change.pdf   social media's change in test AUC, against other gains
     rq2_risk_by_band.pdf observed LLS and the EBM's risk by weekday browsing time
     rq2_importance.pdf   the EBM's importance by feature, social media in orange
     rq3_flags_vs_rates.pdf  flag share against LLS share, by group (training)
+    rq3_gaps_train_test.pdf  gender and SES gaps, training against the test set
     countries_strips.pdf  37 countries: AUC added by social media; gender AUC gap
 """
 import sys
@@ -214,6 +215,53 @@ def rq3():
     save(fig, "rq3_flags_vs_rates")
 
 
+def rq3_gaps():
+    """Gender and SES gaps of the EBM (set A, top 16% flagged): training against test."""
+    tr = pd.read_csv(TABLES / "fairness_gaps_ebm_set_a_top16_train.csv")
+    te = pd.read_csv(TABLES / "final_test_fairness_gaps.csv")
+    gender, ses = "Boys vs Girls/other", "Q1 (lowest) vs Q4 (highest)"
+
+    def gap(d, comp, metric, scale):
+        r = d[(d["comparison"] == comp) & (d["metric"] == metric)].iloc[0]
+        return r["gap"] * scale, r["ci_low"] * scale, r["ci_high"] * scale
+
+    panels = [
+        ("(a) Ranking: AUC gap", 1,
+         [("Boys \u2212 girls", gender, "AUC"), ("Lowest \u2212 highest SES", ses, "AUC")],
+         [-0.1, -0.05, 0, 0.05, 0.1], ["\u22120.10", "\u22120.05", "0", "+0.05", "+0.10"]),
+        ("(b) Flags: gap in percentage points", 100,
+         [("Boys \u2212 girls, TPR", gender, "TPR"),
+          ("Lowest \u2212 highest SES, flagged", ses, "Flagged"),
+          ("Lowest \u2212 highest SES, TPR", ses, "TPR")],
+         [-20, 0, 20, 40], ["\u221220", "0", "+20", "+40"]),
+    ]
+    sets = [(0.17, tr, CONTEXT, "Training (138 schools)"), (-0.17, te, HIGHLIGHT, "Test (34 schools)")]
+    fig, axes = plt.subplots(2, 1, figsize=(COL_W, 69 * MM), gridspec_kw={"height_ratios": [2, 3]})
+    fig.get_layout_engine().set(hspace=0.12)
+    for ax, (title, scale, rows, ticks, ticklabels) in zip(axes, panels):
+        n = len(rows)
+        for i, (_, comp, metric) in enumerate(rows):
+            yi = n - 1 - i
+            for dy, d, col, name in sets:
+                est, lo, hi = gap(d, comp, metric, scale)
+                ax.plot([lo, hi], [yi + dy] * 2, color=col, lw=1.4, solid_capstyle="round", zorder=2)
+                ax.plot(est, yi + dy, "o", ms=4.2, color=col, mec="white", mew=0.6, zorder=3,
+                        label=name if i == 0 else None)
+        ax.axvline(0, color=INK_2, lw=0.6, zorder=1)
+        ax.set_yticks(range(n), [r[0] for r in rows][::-1])
+        ax.tick_params(axis="y", length=0, pad=3, labelcolor=INK)
+        ax.spines["left"].set_visible(False)
+        ax.set_ylim(-0.6, n - 0.4)
+        ax.set_xticks(ticks, ticklabels)
+        ax.grid(axis="x", color=GRID, lw=0.5, zorder=0)
+        ax.set_title(title, loc="left", fontsize=7, fontweight="bold", color=INK, pad=4)
+    handles, labels = axes[0].get_legend_handles_labels()
+    fig.legend(handles, labels, loc="outside upper left", ncol=2, frameon=False,
+               fontsize=6.3, handletextpad=0.3, columnspacing=1.0, borderaxespad=0.1)
+    axes[1].set_xlabel("Gap with 95% interval (pp)")
+    save(fig, "rq3_gaps_train_test")
+
+
 # ---------------------------------------------------------------- 37 countries
 def beeswarm_y(x, width, step):
     """Stack points that would overlap at the same x (simple column swarm)."""
@@ -289,5 +337,6 @@ if __name__ == "__main__":
     rq2()
     rq2_importance()
     rq3()
+    rq3_gaps()
     countries()
     print("written to", OUT)
