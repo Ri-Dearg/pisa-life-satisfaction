@@ -43,9 +43,9 @@ No gender moderation is found. Observed LLS rises by 16.4~pp for girls and 16.6~
 \subsection{RQ3: fairness and privacy}\label{sec:rq3}
 Figure~\ref{fig:rq3} plots each group's flag share against its LLS rate in training (full tables in S-J). Flags follow base rates, and gaps are wider than the underlying LLS gaps. Groups with more LLS have higher TPR and FPR, while the PPV gap includes 0 for every grouping except material deprivation. This follows the expected calibration--error-rate trade-off under differing base rates \citep[p.~155]{chouldechova2017}. Across all test students, flagging the top 16\% catches 48.2\% of those with LLS (TPR) at a PPV of 49.2\%.
 
-The SES gap follows this pattern and holds on the test set. In training, 22.1\% of the lowest SES quarter report LLS against 12.9\% of the highest. The lowest quarter is flagged 15.3~pp more often [\(+12.1\), \(+18.4\)] with equal ranking (AUC gap 0.000) and calibration (\(+0.2\)~pp). On the test set, this flagging gap holds at \(+15.0\)~pp [\(+10.3\), \(+19.3\)] with a TPR gap of \(+28.9\)~pp [\(+9.1\), \(+47.2\)] and an FPR gap of \(+9.5\)~pp [\(+5.4\), \(+13.7\)].
+The SES gap follows this pattern and holds on the test set (Figure~\ref{fig:rq3-test}). In training, 22.1\% of the lowest SES quarter report LLS against 12.9\% of the highest. The lowest quarter is flagged 15.3~pp more often [\(+12.1\), \(+18.4\)] with equal ranking (AUC gap 0.000) and calibration (\(+0.2\)~pp). On the test set, this flagging gap holds at \(+15.0\)~pp [\(+10.3\), \(+19.3\)] with a TPR gap of \(+28.9\)~pp [\(+9.1\), \(+47.2\)] and an FPR gap of \(+9.5\)~pp [\(+5.4\), \(+13.7\)].
 
-However, the test set does not confirm the gender gap. In training, the TPR for boys is 39.7\% against 53.7\% for girls, a gap of \(-14.0\)~pp [\(-20.4\), \(-6.9\)]. Part of this gap is ranking: the AUC for boys is 0.041 lower [\(-0.079\), \(-0.008\), schools resampled], and ABROCA (0.042) is larger than chance. On the test set, the TPR gap is \(-3.2\)~pp [\(-23.7\), \(+17.3\)], ABROCA (0.034) is within chance, and the AUC is higher for boys (0.828 against 0.800). With only 87 boys and 108 girls with LLS in the test set, the gender gap remains unsettled and is discussed further in Section~\ref{sec:discussion}.
+However, the test set does not confirm the gender gap (Figure~\ref{fig:rq3-test}). In training, the TPR for boys is 39.7\% against 53.7\% for girls, a gap of \(-14.0\)~pp [\(-20.4\), \(-6.9\)]. Part of this gap is ranking: the AUC for boys is 0.041 lower [\(-0.079\), \(-0.008\), schools resampled], and ABROCA (0.042) is larger than chance. On the test set, the TPR gap is \(-3.2\)~pp [\(-23.7\), \(+17.3\)], ABROCA (0.034) is within chance, and the AUC is higher for boys (0.828 against 0.800). With only 87 boys and 108 girls with LLS in the test set, the gender gap remains unsettled and is discussed further in Section~\ref{sec:discussion}.
 
 Students who cannot afford leisure activities show the opposite problem: in training, their flagging gap is \(+37.2\)~pp [\(+28.0\), \(+45.7\)], yet the model understates their risk (49.7\% observed against 35.0\% predicted, \(n = 105\); calibration gap \(-15.1\)~pp [\(-23.6\), \(-6.8\)]), as material deprivation sits in set B rather than set A.
 
@@ -58,6 +58,13 @@ Two mitigation methods are tried on the gender gap in training, each against its
   \includegraphics[width=\columnwidth]{report/rq3_flags_vs_rates}
   \caption{Share of students flagged against share with low life satisfaction, by group, when the EBM (set A) flags the top 16\% of risk scores. Training students, out-of-fold predictions. Groups above the dashed line are flagged more often than their share with low life satisfaction. Students who cannot afford leisure activities (2\%) lie off the scale: 49.7\% with low life satisfaction, 52.4\% flagged.}
   \label{fig:rq3}
+\end{figure}
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\columnwidth]{report/rq3_gaps_train_test}
+  \caption{Fairness gaps of the EBM (set A, top 16\% flagged) in training and on the test set, with 95\% intervals from resampling schools. The SES flagging gap holds on the test set; the gender gaps are not confirmed.}
+  \label{fig:rq3-test}
 \end{figure}
 
 \subsection{Beyond Ireland: 37 countries}\label{sec:countries}
