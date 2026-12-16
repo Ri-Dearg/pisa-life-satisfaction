@@ -61,7 +61,7 @@ However, the test set does not confirm the gender gap (Figure~\ref{fig:rq3-test}
   \label{fig:rq3-test}
 \end{figure}
 
-Students who cannot afford leisure activities show the opposite problem: in training, their flagging gap is \(+37.2\)~pp, yet the model understates their risk (49.7\% observed against 35.0\% predicted, \(n = 105\); calibration gap \(-15.1\)~pp [\(-23.6\), \(-6.8\)]), likely because material deprivation sits in set B rather than set A.
+Students who cannot afford leisure activities show the opposite problem: in training, their flagging gap is \(+37.2\)~pp, yet the model understates their risk (49.7\% observed against 35.0\% predicted, \(n = 105\); calibration gap \(-15.1\)~pp \mbox{[\(-23.6\), \(-6.8\)]}), likely because material deprivation sits in set B rather than set A.
 
 Excluding sensitive attributes (set C) costs no accuracy: the EBM's test AUC is 0.815, against 0.811 with them (\(+0.004\) [\(-0.001\), \(+0.008\)]). The remaining answers still predict gender with an AUC of 0.743 (and 0.65--0.73 for the other attributes), so suppression does not close the gaps. On the test set, the SES TPR gap moves from 28.9 to 27.4~pp, and the gender gap from \(-3.2\) to \(-0.3\)~pp.
 
