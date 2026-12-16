@@ -1,0 +1,25 @@
+% Threshold rules for the gender gap (Section 5.4), drafted by Claude, 16 Dec 2026.
+% Sources: outputs/tables/fairness_gender_threshold_vs_features_train.csv
+% (cut-offs set on the other folds) and fairness_gender_threshold_knock_on_train.csv
+% (SES row). Rounded from full precision.
+\begin{table}[t]
+\small\sf\centering\setlength{\tabcolsep}{2.5pt}
+\caption{Threshold rules for the gender gap (EBM, set A, training students, cut-offs set on the other folds). Gender TPR gap is boys minus girls with 95\% intervals; SES TPR gap is lowest minus highest quarter. Decided by gender: share of students whose flag depends on gender alone.}
+\label{tab:thresholds}
+\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}lccc@{}}
+\toprule
+ & Single cut-off & Boys' cut-off & Equal TPR \\
+\midrule
+Flagged (\%) & 16.0 & 17.9 & 15.9 \\
+TPR, boys (\%) & 40.3 & 47.8 & 47.2 \\
+TPR, girls (\%) & 53.5 & 53.5 & 46.6 \\
+\addlinespace[3pt]
+Gender TPR gap (pp) & $-$13.2 & $-$5.7 & +0.7 \\[-1pt]
+ & {\footnotesize[$-$19.8, $-$6.0]} & {\footnotesize[$-$12.8, +1.1]} & {\footnotesize[$-$6.4, +7.3]} \\
+\addlinespace[3pt]
+SES TPR gap (pp) & +15.1 & +16.7 & +19.8 \\
+\addlinespace[3pt]
+Decided by gender (\%) & 0.0 & 4.5 & 7.3 \\
+\bottomrule
+\end{tabular*}
+\end{table}
